@@ -1,0 +1,90 @@
+{
+ "runs": [],
+ "version": 1,
+ "criteria": {
+  "olympusV2": true,
+  "olympusV2Pools": {
+   "nova": {
+    "codename": "Nova",
+    "working": 0,
+    "passes": 0,
+    "passRate": null,
+    "running": 0,
+    "measured": 0,
+    "avgSequenceLength": null,
+    "minSequenceLength": null,
+    "passesMeasured": 0,
+    "avgPassSequenceLength": null,
+    "minPassSequenceLength": null
+   },
+   "strong": [
+    {
+     "codename": "Orion",
+     "working": 0,
+     "passes": 0,
+     "passRate": null,
+     "running": 0,
+     "measured": 0,
+     "avgSequenceLength": null,
+     "minSequenceLength": null,
+     "passesMeasured": 0,
+     "avgPassSequenceLength": null,
+     "minPassSequenceLength": null
+    },
+    {
+     "codename": "Vega",
+     "working": 0,
+     "passes": 0,
+     "passRate": null,
+     "running": 0,
+     "measured": 0,
+     "avgSequenceLength": null,
+     "minSequenceLength": null,
+     "passesMeasured": 0,
+     "avgPassSequenceLength": null,
+     "minPassSequenceLength": null
+    }
+   ]
+  },
+  "criteria": [
+   {
+    "id": "fair",
+    "label": "Fair task",
+    "status": "pending"
+   },
+   {
+    "id": "solvable",
+    "label": "Solvable",
+    "status": "pending"
+   },
+   {
+    "id": "codenameCoverage",
+    "label": "Rollouts on Orion and Vega",
+    "status": "pending"
+   },
+   {
+    "id": "orionPassRate",
+    "label": "Orion rarely solves it",
+    "status": "pending"
+   },
+   {
+    "id": "passSequenceLength",
+    "label": "Long Orion runs",
+    "status": "pending"
+   },
+   {
+    "id": "noCheating",
+    "label": "No cheating",
+    "status": "pending"
+   },
+   {
+    "id": "noEnvBlocker",
+    "label": "No environment blockers",
+    "status": "pending"
+   }
+  ]
+ },
+ "_expect": "FIRST",
+ "_name": "the v2/v3 pool shape {nova, strong[]} is still read",
+ "_expectPlan": "1 Orion"
+}

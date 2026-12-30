@@ -1,0 +1,92 @@
+{
+ "runs": [],
+ "version": 1,
+ "criteria": {
+  "olympusV2": true,
+  "olympusV2Pools": {
+   "nova": {
+    "codename": "Nova",
+    "working": 0,
+    "passes": 0,
+    "passRate": null,
+    "running": 0,
+    "measured": 0,
+    "avgSequenceLength": null,
+    "minSequenceLength": null,
+    "passesMeasured": 0,
+    "avgPassSequenceLength": null,
+    "minPassSequenceLength": null
+   },
+   "orion": {
+    "codename": "Orion",
+    "working": 4,
+    "passes": 0,
+    "passRate": 0,
+    "running": 0,
+    "measured": 4,
+    "avgSequenceLength": 2261000,
+    "minSequenceLength": 1819000,
+    "passesMeasured": 0,
+    "avgPassSequenceLength": null,
+    "minPassSequenceLength": null
+   },
+   "vega": {
+    "codename": "Vega",
+    "working": 4,
+    "passes": 4,
+    "passRate": 1,
+    "running": 0,
+    "measured": 4,
+    "avgSequenceLength": 913250,
+    "minSequenceLength": 675000,
+    "passesMeasured": 4,
+    "avgPassSequenceLength": 913250,
+    "minPassSequenceLength": 675000
+   }
+  },
+  "criteria": [
+   {
+    "id": "fair",
+    "label": "Fair task",
+    "status": "pass"
+   },
+   {
+    "id": "solvable",
+    "label": "Solvable",
+    "status": "pass",
+    "detail": "Orion 0/4, Vega 4/4 solved"
+   },
+   {
+    "id": "codenameCoverage",
+    "label": "Rollouts on Orion and Vega",
+    "status": "pass",
+    "detail": "Orion 4/4 · Vega 4/4"
+   },
+   {
+    "id": "orionPassRate",
+    "label": "Orion rarely solves it",
+    "status": "pass",
+    "detail": "0/4 solved"
+   },
+   {
+    "id": "passSequenceLength",
+    "label": "Long Orion runs",
+    "status": "pass",
+    "detail": "shortest run 1.82M · 4/4 run(s) measured"
+   },
+   {
+    "id": "noCheating",
+    "label": "No cheating",
+    "status": "pass"
+   },
+   {
+    "id": "noEnvBlocker",
+    "label": "No environment blockers",
+    "status": "pass"
+   }
+  ]
+ },
+ "_expect": "FULL",
+ "_name": "Orion 0/4 all long (shortest 1.82M), Vega 4/4: Vega has no cap - every row passes (the final pools of InvokeAI #9738, accepted 7 Dec 2026)",
+ "_expectPlan": ""
+}

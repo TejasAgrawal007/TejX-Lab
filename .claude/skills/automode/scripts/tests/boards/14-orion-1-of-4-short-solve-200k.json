@@ -1,0 +1,93 @@
+{
+ "runs": [],
+ "version": 1,
+ "criteria": {
+  "olympusV2": true,
+  "olympusV2Pools": {
+   "nova": {
+    "codename": "Nova",
+    "working": 0,
+    "passes": 0,
+    "passRate": null,
+    "running": 0,
+    "measured": 0,
+    "avgSequenceLength": null,
+    "minSequenceLength": null,
+    "passesMeasured": 0,
+    "avgPassSequenceLength": null,
+    "minPassSequenceLength": null
+   },
+   "orion": {
+    "codename": "Orion",
+    "working": 4,
+    "passes": 1,
+    "passRate": 0.25,
+    "running": 0,
+    "measured": 4,
+    "avgSequenceLength": 275000,
+    "minSequenceLength": 200000,
+    "passesMeasured": 1,
+    "avgPassSequenceLength": 200000,
+    "minPassSequenceLength": 200000
+   },
+   "vega": {
+    "codename": "Vega",
+    "working": 0,
+    "passes": 0,
+    "passRate": null,
+    "running": 0,
+    "measured": 0,
+    "avgSequenceLength": null,
+    "minSequenceLength": null,
+    "passesMeasured": 0,
+    "avgPassSequenceLength": null,
+    "minPassSequenceLength": null
+   }
+  },
+  "criteria": [
+   {
+    "id": "fair",
+    "label": "Fair task",
+    "status": "pass"
+   },
+   {
+    "id": "solvable",
+    "label": "Solvable",
+    "status": "pass",
+    "detail": "Orion 1/4, Vega 0/0 solved"
+   },
+   {
+    "id": "codenameCoverage",
+    "label": "Rollouts on Orion and Vega",
+    "status": "pending",
+    "detail": "Orion 4/4 · Vega 0/4"
+   },
+   {
+    "id": "orionPassRate",
+    "label": "Orion rarely solves it",
+    "status": "pass",
+    "detail": "1/4 solved"
+   },
+   {
+    "id": "passSequenceLength",
+    "label": "Long Orion runs",
+    "status": "fail",
+    "detail": "shortest solving run 200K · 1/1 solving run(s) measured"
+   },
+   {
+    "id": "noCheating",
+    "label": "No cheating",
+    "status": "pass"
+   },
+   {
+    "id": "noEnvBlocker",
+    "label": "No environment blockers",
+    "status": "pass"
+   }
+  ]
+ },
+ "_expect": "CONTEXT_SHORT",
+ "_name": "Orion 1/4, the solve at 200K: permanent",
+ "_expectPlan": "",
+ "_expectKind": "solve"
+}

@@ -1,0 +1,31 @@
+#!/bin/sh
+# Installs the newest Olympus skills in ~/.olympus/skills. Run it at the start of every session, in the cloud or on your
+# own computer (Mac or Linux).
+set -eu
+root=$(cd "$(dirname "$0")/.." && pwd)
+base=${HOME:?HOME is not set}/.olympus
+from=HEAD
+if GIT_TERMINAL_PROMPT=0 git -C "$root" fetch -q origin main 2>/dev/null; then
+    from=FETCH_HEAD
+    # A folder that stays on a computer: bring main up to date too, but only when nothing in it was changed.
+    if [ "$(git -C "$root" symbolic-ref -q --short HEAD)" = main ] && [ -z "$(git -C "$root" status --porcelain)" ]; then
+        git -C "$root" merge -q --ff-only FETCH_HEAD 2>/dev/null || true
+    fi
+else
+    echo "GitHub could not be reached or you are not signed in to it, so these are the skills already in this folder." >&2
+fi
+version=$(git -C "$root" show "$from:.claude/skills/VERSION")
+if [ ! -f "$base/$version/VERSION" ]; then
+    mkdir -p "$base/$version"
+    git -C "$root" archive "$from:.claude/skills" | tar -xf - -C "$base/$version"
+fi
+ln -sfn "$base/$version" "$base/skills"
+if ! command -v jq >/dev/null; then
+    # Cloud machines run as root and are thrown away. On somebody's own computer nothing is installed without asking.
+    if [ "$(id -u)" = 0 ] && command -v apt-get >/dev/null; then
+        (apt-get update -qq && apt-get install -y -qq jq) >/dev/null 2>&1 || echo "jq is missing and could not be installed." >&2
+    else
+        echo "jq is missing. Install it first: 'brew install jq' on a Mac, 'sudo apt-get install jq' on Linux." >&2
+    fi
+fi
+echo "Olympus skills $version are in ~/.olympus/skills"

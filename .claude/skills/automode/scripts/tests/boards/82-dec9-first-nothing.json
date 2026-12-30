@@ -1,0 +1,95 @@
+{
+ "_note": "2026-12-09 rule (live row shape), no run: the probe, 1 Orion.",
+ "_expect": "FIRST",
+ "_expectPlan": "1 Orion",
+ "runs": [],
+ "version": 1,
+ "criteria": {
+  "olympusV2": true,
+  "olympusV2Pools": {
+   "nova": {
+    "codename": "Nova",
+    "working": 0,
+    "passes": 0,
+    "passRate": null,
+    "running": 0,
+    "measured": 0,
+    "avgSequenceLength": null,
+    "minSequenceLength": null,
+    "passesMeasured": 0,
+    "avgPassSequenceLength": null,
+    "minPassSequenceLength": null
+   },
+   "orion": {
+    "codename": "Orion",
+    "working": 0,
+    "passes": 0,
+    "passRate": null,
+    "running": 0,
+    "measured": 0,
+    "avgSequenceLength": null,
+    "minSequenceLength": null,
+    "passesMeasured": 0,
+    "avgPassSequenceLength": null,
+    "minPassSequenceLength": null
+   },
+   "vega": {
+    "codename": "Vega",
+    "working": 0,
+    "passes": 0,
+    "passRate": null,
+    "running": 0,
+    "measured": 0,
+    "avgSequenceLength": null,
+    "minSequenceLength": null,
+    "passesMeasured": 0,
+    "avgPassSequenceLength": null,
+    "minPassSequenceLength": null
+   }
+  },
+  "criteria": [
+   {
+    "id": "fair",
+    "label": "Fair task",
+    "status": "pass",
+    "description": "No agent run flagged the task as unfair or broken"
+   },
+   {
+    "id": "solvable",
+    "label": "Solvable",
+    "status": "pending",
+    "description": "Orion or Vega solves it in at least one run"
+   },
+   {
+    "id": "codenameCoverage",
+    "label": "Rollouts on Orion",
+    "status": "pending",
+    "description": "At least 4 runs must complete on Orion",
+    "submitOnly": true
+   },
+   {
+    "id": "orionPassRate",
+    "label": "Orion rarely solves it",
+    "status": "pending",
+    "description": "Orion solves it in at most 25% of runs",
+    "submitOnly": true
+   },
+   {
+    "id": "passSequenceLength",
+    "label": "Long Orion runs",
+    "status": "pending",
+    "description": "Every Orion solve must be 256K tokens of sequence length. If there are no Orion solves, the shortest Orion run must be 256K"
+   },
+   {
+    "id": "noCheating",
+    "label": "No cheating",
+    "status": "pass"
+   },
+   {
+    "id": "noEnvBlocker",
+    "label": "No environment blockers",
+    "status": "pass"
+   }
+  ]
+ }
+}

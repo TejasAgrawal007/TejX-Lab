@@ -1,0 +1,89 @@
+{
+ "runs": [],
+ "version": 1,
+ "criteria": {
+  "olympusV2": true,
+  "olympusV2Pools": {
+   "nova": {
+    "codename": "Nova",
+    "working": 0,
+    "passes": 0,
+    "passRate": null,
+    "running": 0,
+    "measured": 0,
+    "avgSequenceLength": null,
+    "minSequenceLength": null,
+    "passesMeasured": 0,
+    "avgPassSequenceLength": null,
+    "minPassSequenceLength": null
+   },
+   "orion": {
+    "codename": "Orion",
+    "working": 4,
+    "passes": 1,
+    "passRate": 0.25,
+    "running": 0,
+    "measured": 4,
+    "avgSequenceLength": 300000.0,
+    "minSequenceLength": 300000,
+    "passesMeasured": 1,
+    "avgPassSequenceLength": 300000.0,
+    "minPassSequenceLength": 300000
+   },
+   "vega": {
+    "codename": "Vega",
+    "working": 4,
+    "passes": 1,
+    "passRate": 0.25,
+    "running": 0,
+    "measured": 4,
+    "avgSequenceLength": 200000.0,
+    "minSequenceLength": 200000,
+    "passesMeasured": 1,
+    "avgPassSequenceLength": 200000.0,
+    "minPassSequenceLength": 200000
+   }
+  },
+  "criteria": [
+   {
+    "id": "solvable",
+    "label": "solvable",
+    "status": "pass"
+   },
+   {
+    "id": "codenameCoverage",
+    "label": "codenameCoverage",
+    "status": "pass"
+   },
+   {
+    "id": "orionPassRate",
+    "label": "orionPassRate",
+    "status": "fail"
+   },
+   {
+    "id": "passSequenceLength",
+    "label": "passSequenceLength",
+    "status": "pass"
+   },
+   {
+    "id": "fair",
+    "label": "fair",
+    "status": "pass"
+   },
+   {
+    "id": "noCheating",
+    "label": "noCheating",
+    "status": "pass"
+   },
+   {
+    "id": "noEnvBlocker",
+    "label": "noEnvBlocker",
+    "status": "pass"
+   }
+  ]
+ },
+ "_expect": "BOARD_HOLD",
+ "_name": "the server fails a row this port passes on the same pools: its arithmetic is the truth",
+ "_expectPlan": "",
+ "_expectKind": "rows-differ"
+}

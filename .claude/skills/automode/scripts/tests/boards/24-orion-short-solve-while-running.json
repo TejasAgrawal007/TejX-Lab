@@ -1,0 +1,92 @@
+{
+ "runs": [],
+ "version": 1,
+ "criteria": {
+  "olympusV2": true,
+  "olympusV2Pools": {
+   "nova": {
+    "codename": "Nova",
+    "working": 0,
+    "passes": 0,
+    "passRate": null,
+    "running": 0,
+    "measured": 0,
+    "avgSequenceLength": null,
+    "minSequenceLength": null,
+    "passesMeasured": 0,
+    "avgPassSequenceLength": null,
+    "minPassSequenceLength": null
+   },
+   "orion": {
+    "codename": "Orion",
+    "working": 2,
+    "passes": 1,
+    "passRate": 0.5,
+    "running": 2,
+    "measured": 2,
+    "avgSequenceLength": 225000,
+    "minSequenceLength": 150000,
+    "passesMeasured": 1,
+    "avgPassSequenceLength": 150000,
+    "minPassSequenceLength": 150000
+   },
+   "vega": {
+    "codename": "Vega",
+    "working": 0,
+    "passes": 0,
+    "passRate": null,
+    "running": 0,
+    "measured": 0,
+    "avgSequenceLength": null,
+    "minSequenceLength": null,
+    "passesMeasured": 0,
+    "avgPassSequenceLength": null,
+    "minPassSequenceLength": null
+   }
+  },
+  "criteria": [
+   {
+    "id": "fair",
+    "label": "Fair task",
+    "status": "pass"
+   },
+   {
+    "id": "solvable",
+    "label": "Solvable",
+    "status": "pass",
+    "detail": "Orion 1/2, Vega 0/0 solved (+2 running)"
+   },
+   {
+    "id": "codenameCoverage",
+    "label": "Rollouts on Orion and Vega",
+    "status": "pending",
+    "detail": "Orion 2/4 (+2 running) · Vega 0/4"
+   },
+   {
+    "id": "orionPassRate",
+    "label": "Orion rarely solves it",
+    "status": "pending",
+    "detail": "1/2 solved (+2 running)"
+   },
+   {
+    "id": "passSequenceLength",
+    "label": "Long Orion runs",
+    "status": "fail",
+    "detail": "shortest solving run 150K · 1/1 solving run(s) measured"
+   },
+   {
+    "id": "noCheating",
+    "label": "No cheating",
+    "status": "pass"
+   },
+   {
+    "id": "noEnvBlocker",
+    "label": "No environment blockers",
+    "status": "pass"
+   }
+  ]
+ },
+ "_expect": "WAIT",
+ "_name": "a short Orion solve while a batch runs: wait, then 2ctx",
+ "_expectPlan": ""
+}

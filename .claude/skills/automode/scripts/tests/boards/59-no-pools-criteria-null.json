@@ -1,0 +1,8 @@
+{
+ "runs": [],
+ "criteria": null,
+ "_expect": "BOARD_HOLD",
+ "_name": "criteria null: no server pools",
+ "_expectPlan": "",
+ "_expectKind": "no-pools"
+}

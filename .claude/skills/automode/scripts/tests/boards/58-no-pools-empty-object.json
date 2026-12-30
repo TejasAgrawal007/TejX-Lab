@@ -1,0 +1,6 @@
+{
+ "_expect": "BOARD_HOLD",
+ "_name": "an empty object is not a board",
+ "_expectPlan": "",
+ "_expectKind": "no-pools"
+}

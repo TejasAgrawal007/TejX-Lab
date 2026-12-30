@@ -1,0 +1,854 @@
+# Issues, repositories and concepts already used on the platform - never propose these again.
+# A snapshot of 2026-10-30. For anything newer the authority is the platform's own duplicate check,
+# which the developer runs on the page in the author skill. Same line shapes as sourced.txt:
+#   owner/repo#N                             an issue that is already a problem on the platform
+#   owner/repo                               a repository the platform refused
+#   concept: <title> [<state>: owner/repo]   a problem already built in that repository; a seed whose dense
+#                                            core is the same mechanism is a duplicate, in any repository
+# issue-draw.sh subtracts the owner/repo#N keys and counts the concept lines per repository (its USED
+# column); the concept lines are the dedup corpus a hunt reads. This file ships with the skill and is
+# replaced by every new download: do not edit it. Your own used or dead picks go to
+# ~/.cache/issue-finder/burned.txt (same line shapes).
+54yyyu/zotero-mcp#494
+actions/actions-runner-controller#2562
+adguardteam/dnsproxy#332
+adguardteam/dnsproxy#354
+agronholm/apscheduler#265
+agronholm/typeguard#84
+algesten/str0m#1026
+algorithmicsuperintelligence/openevolve#468
+alicebob/miniredis#397
+alicebob/miniredis#428
+anchore/grype#3023
+antchfx/xpath#108
+apache/burr#67
+apache/devlake#8941
+apache/sedona-db#800
+apple/coremltools#958
+aptly-dev/aptly#1321
+argoproj/argo-rollouts#4565
+arkworks-rs/algebra#731
+asdf-format/asdf#2026
+astral-sh/ty#2810
+asyncfuncai/deepwiki-open#342
+asyncfuncai/deepwiki-open#468
+authzed/spicedb#3131
+aws/aws-toolkit-vscode#6349
+aws/chalice#810
+awslabs/mcp#4123
+beetbox/beets#2981
+benjamine/jsondiffpatch#39
+biomejs/gritql#251
+biomejs/gritql#623
+blaizzy/mlx-audio#720
+bottlepy/bottle#855
+carapace-sh/carapace#850
+carlos7ags/folio#480
+cerbos/cerbos#2366
+chaisql/chai#467
+chaos-mesh/chaos-mesh#1460
+chaos-mesh/chaos-mesh#3634
+charmbracelet/lipgloss#56
+chrismaltby/gb-studio#1667
+cloudflare/cloudflared#1141
+cloudflare/cloudflared#725
+concourse/concourse#313
+corazawaf/coraza#1607
+corazawaf/coraza#1687
+coredns/coredns#4830
+coredns/coredns#6187
+coroot/coroot#535
+crossplane/crossplane#4837
+cue-lang/cue#4084
+cvat-ai/cvat#5634
+cwendt94/espn-api#524
+datadog/dd-trace-go#2711
+datazip-inc/olake#1200
+dave/dst#45
+davidhalter/jedi#1812
+deepchem/deepchem#2348
+dexidp/dex#2872
+diesel-rs/diesel#3674
+distribution/distribution#4939
+dlvhdr/gh-dash#297
+dolthub/doltgresql#2859
+dolthub/doltgresql#3236
+dolthub/doltgresql#3526
+dominikh/go-tools#1052
+dominikh/go-tools#1668
+dominikh/go-tools#827
+dominikh/go-tools#902
+dop251/goja#498
+dundee/gdu#423
+dundee/gdu#439
+eclipse-langium/langium#1953
+eclipse-langium/langium#284
+egraphs-good/egg#350
+estrellaxd/auto_bangumi#1108
+evidence-dev/evidence#1558
+fission/fission#1827
+fonttools/fonttools#3558
+fxamacker/cbor#268
+gentleman-programming/engram#587
+gentleman-programming/gentle-ai#4107
+gfx-rs/wgpu#4343
+gitui-org/gitui#865
+go-gitea/gitea#38093
+go-python/gpython#231
+gobuffalo/buffalo#2242
+google/go-containerregistry#1328
+google/go-jsonnet#338
+google/gvisor#4046
+google/gvisor#8346
+google/gvisor#995
+google/osv.dev#3398
+google/syzkaller#1221
+google/syzkaller#2721
+google/syzkaller#322
+google/syzkaller#7207
+googleapis/google-cloud-python#15699
+gotify/server#820
+gotify/server#919
+gpac/mp4box.js#257
+gtsteffaniak/filebrowser#549
+hajimehoshi/ebiten#3142
+hickory-dns/hickory-dns#2106
+hickory-dns/hickory-dns#2603
+hickory-dns/hickory-dns#706
+holmesgpt/holmesgpt#526
+holoviz/holoviews#5663
+howardhinnant/date#794
+ibis-project/ibis#9422
+influxdata/telegraf#9911
+isomorphic-git/isomorphic-git#1229
+isomorphic-git/isomorphic-git#979
+jazzband/django-auditlog#240
+jazzband/django-silk#169
+josstorer/rwkv-runner#297
+jpillora/chisel#126
+jpillora/chisel#492
+jsdoc/jsdoc#2038
+h2non/jsonpath-ng#223
+juanfont/headscale#2912
+juicedata/juicefs#774
+kedacore/keda#8056
+kenn-io/agentsview#1451
+keploy/keploy#3724
+keploy/keploy#4349
+kivy/python-for-android#2937
+ko-build/ko#314
+kozea/weasyprint#1688
+kubernetes-sigs/descheduler#725
+kubernetes-sigs/gateway-api#2206
+kubernetes-sigs/kind#1839
+kubernetes-sigs/kueue#10574
+kubernetes-sigs/kustomize#5904
+kubernetes-sigs/metrics-server#1623
+kubernetes-sigs/metrics-server#1736
+kubevela/kubevela#6979
+lance-format/lance#1549
+lance-format/lance#5224
+lark-parser/lark#1449
+learningcircuit/local-deep-research#5084
+learningcircuit/local-deep-research#5388
+lebab/lebab#168
+libp2p/go-libp2p#3370
+lightninglabs/neutrino#315
+linebender/resvg#414
+linebender/resvg#737
+lingui/js-lingui#2189
+linkedin/goavro#207
+linkerd/linkerd2#15614
+lithammer/fuzzysearch#59
+loft-sh/vcluster#894
+lycheeverse/lychee#2154
+m3db/m3#1810
+m87-labs/moondream#246
+maartengr/bertopic#2431
+mage-ai/mage-ai#4704
+mani-skill/maniskill#872
+markdoc/markdoc#357
+matrixorigin/matrixone#10182
+meizhong986/whisperjav#230
+mesonbuild/meson#15768
+mikefarah/yq#1983
+mitogen-hq/mitogen#1436
+mjl-/mox#446
+ml-explore/mlx-lm#1007
+moby/swarmkit#1151
+montrealcorpustools/montreal-forced-aligner#675
+moonrepo/moon#2034
+mostlygeek/llama-swap#1004
+mpmath/mpmath#419
+mpmath/mpmath#619
+mrlesk/backlog.md#730
+napari/napari#5601
+nasa-ammos/3dtilesrendererjs#235
+nats-io/nats.go#1508
+nektos/act#6124
+nushell/nushell#18876
+ogen-go/ogen#1480
+open-telemetry/opentelemetry-ebpf-profiler#1069
+opencontainers/umoci#213
+openfga/openfga#1753
+opengemini/opengemini#555
+openrlhf/openrlhf#1210
+openziti/ziti#4257
+ory/hydra#3877
+ory/oathkeeper#176
+pdfcpu/pdfcpu#1318
+pdfminer/pdfminer.six#1072
+php/frankenphp#2386
+php/frankenphp#2603
+pimutils/khal#524
+podman-container-tools/buildah#5393
+pomerium/pomerium#749
+protomaps/go-pmtiles#105
+proullon/ramsql#12
+proullon/ramsql#7
+prowler-cloud/prowler#7114
+prql/prql#4487
+pwndbg/pwndbg#4191
+pyinfra-dev/pyinfra#468
+pyomo/pyomo#2944
+python-hyper/h2#1181
+python/mypy#14310
+q00/ouroboros#1802
+qax-os/excelize#129
+qdm12/gluetun#1856
+quic-go/quic-go#5757
+ray-project/kuberay#5211
+regclient/regclient#966
+restic/restic#2226
+rhettbull/osxphotos#622
+rilldata/rill#5430
+robertkrimen/otto#515
+robotframework/robotframework#4068
+rustic-rs/rustic#1876
+sbdchd/squawk#1136
+scons/scons#1581
+scverse/anndata#1118
+seaql/sea-orm#2358
+sharkdp/numbat#347
+siliconcompiler/siliconcompiler#2784
+simonw/datasette#916
+smacke/ffsubsync#14
+smoltcp-rs/smoltcp#241
+smoltcp-rs/smoltcp#594
+snakemake/snakemake#1896
+souzatharsis/podcastfy#130
+speechbrain/speechbrain#2301
+spesmilo/electrum#6167
+stacklok/toolhive#6134
+stackstorm/st2#5829
+strawberry-graphql/strawberry#3343
+superfly/litefs#178
+surgedm/surge#509
+tamasfe/taplo#605
+tamasfe/taplo#851
+tempoxyz/tempo#1159
+theupdateframework/python-tuf#1082
+thu-ml/tianshou#486
+traefik/yaegi#1704
+travisjeffery/jocko#87
+tudelft-cns-atm/bluesky#501
+typeorm/typeorm#12699
+typescript-eslint/typescript-eslint#4300
+u-root/u-root#1226
+untrivial-ai/agent-orchestrator#4861
+urllib3/urllib3#3488
+vishvananda/netlink#622
+vitali87/code-graph-rag#2842
+vitessio/vitess#9928
+volcano-sh/volcano#5889
+vuejs/eslint-plugin-vue#1172
+wandb/wandb#9549
+wgsl-analyzer/wgsl-analyzer#1369
+yamlresume/yamlresume#167
+yusufkaraaslan/skill_seekers#329
+concept: Index every readable attachment of an item in the semantic index [draft: 54yyyu/zotero-mcp]
+concept: Mirror schema directories into nested resolver packages [draft: 99designs/gqlgen]
+concept: Answer introspection and validation from a per-request view of the schema [accepted: 99designs/gqlgen]
+concept: Age out the listener's statistics-derived metrics and track in-flight jobs [accepted: actions/actions-runner-controller]
+concept: Apply runner pod labels and annotations that follow the runner's job state [draft: actions/actions-runner-controller]
+concept: Return early HTTP responses while awc is still sending the request body [draft: actix/actix-web]
+concept: WebSockets over HTTP/2 (RFC 8441 extended CONNECT) for actix-http, actix-web and awc [draft: actix/actix-web]
+concept: Discover and answer designated encrypted resolvers (RFC 9462 DDR) [draft: adguardteam/dnsproxy]
+concept: Oblivious DNS over HTTPS client upstream [draft: adguardteam/dnsproxy]
+concept: Do not forward an upstream failure answer while another upstream can answer [draft: adguardteam/dnsproxy]
+concept: Convergent three-way merge for vault Markdown pages [draft: agricidaniel/claude-obsidian]
+concept: Schedules that carry state from one run to the next [draft: agronholm/apscheduler]
+concept: Compare callable and protocol method annotations when checking against Callable and Protocol [draft: agronholm/typeguard]
+concept: Detect log truncation in AIOKafkaConsumer through leader epochs [draft: aio-libs/aiokafka]
+concept: Multimodal Inputs in the ACI Playground [accepted: aipotheosis-labs/aci]
+concept: Route flowchart edges around the edges already drawn [draft: alexandergrooff/mermaid-ascii]
+concept: Send FlexFEC-03 repair packets for outgoing video [draft: algesten/str0m]
+concept: Recover lost video packets from FlexFEC-03 repair packets [draft: algesten/str0m]
+concept: AlphaEvolve compatibility layer [accepted: algorithmicsuperintelligence/openevolve]
+concept: Add policy-aware stream acknowledgement and deletion [accepted: alicebob/miniredis]
+concept: Add Bloom filter commands with layered growth and exact membership [accepted: alicebob/miniredis]
+concept: Scale Bloom filters across layers and round-trip them through chunked dumps [draft: alicebob/miniredis]
+concept: Add multi-key and blocking sorted-set pop commands [draft: alicebob/miniredis]
+concept: Match package version ranges against vulnerability constraints by overlap [draft: anchore/grype]
+concept: Respect NVD configuration platforms when matching by CPE [finalizing_review: anchore/grype]
+concept: Match range package versions against vulnerability ranges [draft: anchore/grype]
+concept: Match packages whose version is a range [accepted: anchore/grype]
+concept: Evaluate function calls and parenthesized expressions as path steps [draft: antchfx/xpath]
+concept: Opt-in graph checks for state flow and types [accepted: apache/burr]
+concept: Parse structured PL/pgSQL function bodies in CREATE FUNCTION [draft: apache/datafusion-sqlparser-rs]
+concept: Historical Project-Level SonarQube Metrics [accepted: apache/devlake]
+concept: OpenTelemetry RPC Diagnostics [accepted: apache/dubbo-go]
+concept: Cross-Provider CI/CD Queue Timing Normalization [accepted: apache/incubator-devlake]
+concept: GitHub Actions job queue duration via REST job detail [draft: apache/incubator-devlake]
+concept: Partition antimeridian-crossing geography boxes in the out-of-core spatial join [draft: apache/sedona-db]
+concept: Multiple OpenAPI documents for blueprint groups [accepted: apiflask/apiflask]
+concept: Lower the LU family of torch.linalg for runtime matrices [accepted: apple/coremltools]
+concept: Publish merged index difference files for changed Packages and Sources indexes [accepted: aptly-dev/aptly]
+concept: Record interactive exec terminal sessions [draft: argoproj/argo-cd]
+concept: Canary traffic-router plugins must be able to delay ReplicaSet scale-down [accepted: argoproj/argo-rollouts]
+concept: Multi-Deployment workload references for Rollouts [accepted: argoproj/argo-rollouts]
+concept: Rebuild foreign keys that depend on keys a migration drops or rebuilds [draft: ariga/atlas]
+concept: Evaluation domains over several small subgroup bases [draft: arkworks-rs/algebra]
+concept: Read sections of lazily loaded arrays without loading whole blocks [draft: asdf-format/asdf]
+concept: Report TypedDict subscript reads of keys that may be missing [accepted: astral-sh/ruff]
+concept: Pause and resume wiki generation from saved pages and embeddings [draft: asyncfuncai/deepwiki-open]
+concept: Size embedding requests by token budget and recover from refused batches [accepted: asyncfuncai/deepwiki-open]
+concept: Constraint-based ordering for query plan optimizer registration [draft: authzed/spicedb]
+concept: Series episode assignment with atomic post-delivery rename [accepted: automatic-ripping-machine/automatic-ripping-machine]
+concept: A diff plugin that generates structural-diff functions [draft: awalterschulze/goderive]
+concept: Follow a Go function's local imports when watching and caching builds [finalizing_review: aws, the SAM command-line repository]
+concept: Editable CDK state machine definitions for local Step Functions workflow tooling [accepted: aws/aws-toolkit-vscode]
+concept: Follow chalicelib imports when generating an app's IAM policy [accepted: aws/chalice]
+concept: Pace batched EC2 fleet launches with an adaptive launch window [accepted: aws/karpenter-provider-aws]
+concept: Address validation tokens for future connections (NEW_TOKEN) [draft: aws/s2n-quic]
+concept: Issue NEW_TOKEN address-validation tokens from the default provider and reuse them on the client [draft: aws/s2n-quic]
+concept: Structured error details and caller-supplied AWS clients in the Data Processing MCP server [accepted: awslabs/mcp]
+concept: Automatic retrieval count that fits documents to the model context window [draft: azure-samples/azure-search-openai-demo]
+concept: Preserve native evaluation order and single property reads for nested object rest [accepted: babel/babel]
+concept: Resolve every identifier to its binding once per file and drive the name checks from it [draft: bazel-contrib/buildtools]
+concept: Let poorly matched files stay unmatched when tagging an album [accepted: beetbox/beets]
+concept: Lay out Pack children on a grid with sparse placement and flexible tracks [accepted: beeware/toga]
+concept: Compose two consecutive deltas into one, reporting every conflict [draft: benjamine/jsondiffpatch]
+concept: Squash two consecutive deltas into one with compose [draft: benjamine/jsondiffpatch]
+concept: OpenTelemetry log export for BentoML server and command-line logs [draft: bentoml/bentoml]
+concept: Bind spread metavariables to a name and reuse them in rewrites [draft: biomejs/gritql]
+concept: Match runs of adjacent statements as one unit [draft: biomejs/gritql]
+concept: Match multi-statement snippets against runs of adjacent statements [draft: biomejs/gritql]
+concept: Ask for the amount still due in payment URLs [draft: bitcart/bitcart]
+concept: Streaming and voice cloning for TTS continuous batch sessions [accepted: blaizzy/mlx-audio]
+concept: Support round-robin metadata sets for outgoing requests [accepted: bojand/ghz]
+concept: Bind routes to host names [accepted: bottlepy/bottle]
+concept: Keep non-ASCII letters in uploaded file names [draft: bottlepy/bottle]
+concept: Breaking change rule for protovalidate annotations that weaken a field's guarantees [draft: bufbuild/buf]
+concept: Validate and expand a builder's detection order [accepted: buildpacks/pack]
+concept: Flag or drop struck-through text in extracted table cells [accepted: camelot-dev/camelot]
+concept: Preserve inner word boundaries in nested Action.Split completions [draft: carapace-sh/carapace]
+concept: Page breaks honour orphans, widows and headings [draft: carlos7ags/folio]
+concept: Represent S3 bucket policy and ACL permissions as principal-to-bucket relationships [accepted: cartography-cncf/cartography]
+concept: Gate Azure compute exposure on route table evidence and firewall policy rules [accepted: cartography-cncf/cartography]
+concept: Unused Variable Diagnostics for CEL-Go Policies [accepted: cel-expr/cel-go]
+concept: Reject policy condition attribute references that are unsatisfiable under the declared schemas [draft: cerbos/cerbos]
+concept: Skip watching directories below which no reflex pattern can match [draft: cespare/reflex]
+concept: Plan index ranges from every comparison and OR branch on a column [draft: chaisql/chai]
+concept: Progressive stress levels for StressChaos experiments [accepted: chaos-mesh/chaos-mesh]
+concept: Combine traffic-control rules whose target addresses overlap [accepted: chaos-mesh/chaos-mesh]
+concept: Grid layout with fixed, content and fractional tracks [draft: charmbracelet/lipgloss]
+concept: Pack automatic background palettes into the fewest palettes, reusing the UI palette [accepted: chrismaltby/gb-studio]
+concept: Serve both edge address families at once with edge-ip-version dual [draft: cloudflare/cloudflared]
+concept: Add a dual-stack edge-ip-version mode with per-family fallback and recovery [accepted: cloudflare/cloudflared]
+concept: Rotate an ingress rule across replica origins and evict the failing ones [accepted: cloudflare/cloudflared]
+concept: Plugin System for Extending Zod Namespace [accepted: colinhacks/zod]
+concept: Descriptive Character-Level String Validation for Zod [accepted: colinhacks/zod]
+concept: Let a get step's passed constraint offer alternative routes [draft: concourse/concourse]
+concept: Attestation-preserving platform reduction for image indexes [accepted: containerd/nerdctl]
+concept: Opt-In Depth-First Evaluation for Chained SecRule Directives [accepted: corazawaf/coraza]
+concept: Encrypt selected response audit log parts with a P-256 recipient key [draft: corazawaf/coraza]
+concept: Populate the declared MULTIPART_* layout flags from the raw multipart body [accepted: corazawaf/coraza]
+concept: Support DNS Cookies as a server and when forwarding [draft: coredns/coredns]
+concept: Incremental zone transfers served from zone history [draft: coredns/coredns]
+concept: Serve and fetch incremental zone transfers in the file and secondary plugins [draft: coredns/coredns]
+concept: Answer and apply incremental zone transfers from remembered zone versions [draft: coredns/coredns]
+concept: Answer DNS cookies as a server and send them to upstreams [draft: coredns/coredns]
+concept: Kafka consumer lag SLO [accepted: coroot/coroot]
+concept: Resolve composition function endpoints from EndpointSlices [accepted: crossplane/crossplane]
+concept: Retain a bounded number of unused CompositionRevisions [accepted: crossplane/crossplane]
+concept: Leave only what the central API still serves after a pull [accepted: crowdsecurity/crowdsec]
+concept: encoding/yaml: import anchors and aliases as CUE references instead of expanding them [draft: cue-lang/cue]
+concept: Serve external modules from invoker-provided local directories [accepted: cue-lang/cue]
+concept: Divide over-wide one-staff braille measures and write keyboard measure repeats per hand [draft: cuthbertlab/music21]
+concept: Merge duplicate annotations of every shape type across overlapping task segments [accepted: cvat-ai/cvat]
+concept: Shape similarity for annotation merging across overlapping segments [accepted: cvat-ai/cvat]
+concept: Map matchup periods to their game days for categories leagues [finalizing_review: cwendt94/espn-api]
+concept: Stable argument name derivation and exact flag binding for module functions [accepted: dagger/dagger]
+concept: Database Monitoring propagation for the pgx PostgreSQL integration [accepted: datadog/dd-trace-go]
+concept: Converging workflow nodes wait only for the branches that actually run [draft: dataelement/bisheng]
+concept: Apply MySQL DDL to cached binlog column metadata in stream order instead of dropping every table [accepted: datazip-inc/olake]
+concept: Restore repeated imports of one package path with scope-aware names [draft: dave/dst]
+concept: Bundle AsyncAPI 3 documents, filing each shared part by where it is referenced [draft: daveshanley/vacuum]
+concept: Type parameter lists infer and scope like their TypeVar and Generic spelling [draft: davidhalter/jedi]
+concept: Derive call signatures through ParamSpec and Concatenate [accepted: davidhalter/jedi]
+concept: Rebuild RDKit molecules from MolGraphConvFeaturizer graphs [accepted: deepchem/deepchem]
+concept: Resume a featurization run from the shards it already wrote [draft: deepchem/deepchem]
+concept: Kernel Delta Scan Physical Plan Roundtrip Parity [draft: delta-io/delta-rs]
+concept: Audio-aligned highlighted subtitle timing [accepted: denizsafak/abogen]
+concept: Sender-constrained access tokens with proof-of-possession at the token and userinfo endpoints [draft: dexidp/dex]
+concept: Active TTL Expiration Management System for BadgerDB [draft: dgraph-io/badger]
+concept: Run pg_dump-style COPY FROM STDIN scripts through PgConnection::batch_execute [accepted: diesel-rs/diesel]
+concept: Garbage collection keeps live blobs and links per repository [accepted: distribution/distribution]
+concept: Opt-in scoped CSS extension with slot-aware HTML scoping [accepted: django-components/django-components]
+concept: scd2 validity boundaries from a column in the source data [draft: dlt-hub/dlt]
+concept: Serve one dashboard section from several GitHub searches at once [accepted: dlvhdr/gh-dash]
+concept: Selectable preview/push diff output formats (`--diff-format`) [accepted: dnscontrol/dnscontrol]
+concept: Bake check cross-file target dependency parity [draft: docker/buildx]
+concept: nt4range and int8range range types [draft: dolthub/doltgresql]
+concept: LISTEN, NOTIFY, UNLISTEN and pg_notify with transaction-coupled delivery [accepted: dolthub/doltgresql]
+concept: Trap errors in PL/pgSQL blocks with EXCEPTION handlers [draft: dolthub/doltgresql]
+concept: Escape analysis for non-escaping heap allocations in go/ir [draft: dominikh/go-tools]
+concept: Track side effects apart from purity so SA4017 sees through pointers [draft: dominikh/go-tools]
+concept: SA5007: flag mutually recursive functions [accepted: dominikh/go-tools]
+concept: Report overwritten assignments to named results and field-assigned locals [accepted: dominikh/go-tools]
+concept: Report nil map writes through fields, array elements and entries of created maps [draft: dominikh/go-tools]
+concept: Flag response header changes made after the response is committed [draft: dominikh/go-tools]
+concept: Flag conditions that earlier conditions of an if chain or untagged switch rule out [accepted: dominikh/go-tools]
+concept: Run async generator functions with queued requests and yield* delegation [draft: dop251/goja]
+concept: Shared memory between runtimes [accepted: dop251/goja]
+concept: Gate structured output on an end-of-thinking marker spread across tokens [accepted: dottxt-ai/outlines]
+concept: Scan several directories in one gdu run [accepted: dundee/gdu]
+concept: Deterministic per-directory hard-link accounting [accepted: dundee/gdu]
+concept: Hard link accounting changes between identical scans [draft: dundee/gdu]
+concept: Add selective snapshot expiration, previews, and retained GC roots [accepted: earth-mover/icechunk]
+concept: Override parser rules from imported grammars [draft: eclipse-langium/langium]
+concept: Offer only the guard-enabled alternatives in completion and parser errors [draft: eclipse-langium/langium]
+concept: Warn about terminal rules that the lexer can never produce [accepted: eclipse-langium/langium]
+concept: Proofs for rewrite conditions in egg explanations [accepted: egraphs-good/egg]
+concept: Score every repeated generation and combine the scores per metric [accepted: eleutherai/lm-evaluation-harness]
+concept: Send and acknowledge reliable provisional responses in dialog sessions [draft: emiago/sipgo]
+concept: Report equality comparisons against literals that can never match [finalizing_review: emmyluals/emmylua-analyzer-rust]
+concept: Lossless Payload Format Conversion with Decimal and ASCII Views [draft: emqx/mqttx]
+concept: Lossless Payload Format Conversion with Decimal and ASCII Views [accepted: emqx/mqttx]
+concept: Add `entire mark`: a session annotation layer recorded onto checkpoints [accepted: entireio, its command-line repository]
+concept: Top-level exclusions for BackendTrafficPolicy rate limits [finalizing_review: envoyproxy/gateway]
+concept: Preserve Mixed-Script Release Titles with Unicode-Aware Resolution [draft: estrellaxd/auto_bangumi]
+concept: Retain and retry undecided Holocene span batches in derivation [accepted: ethereum-optimism/optimism]
+concept: esbuild: TypeScript 5 enum constant variables and namespace members fold into enum values [draft: evanw/esbuild]
+concept: Battery grid charge planning for a target soc by a target time [accepted: evcc-io/evcc]
+concept: Support DuckDB nested data types (list, struct, map) end to end [draft: evidence-dev/evidence]
+concept: Cap how many processes launch at once with startup limits [draft: f1bonacc1/process-compose]
+concept: Native OpenTelemetry HTTP Tracing [accepted: falconry/falcon]
+concept: Support OpenAPI 3.2 documents in the OpenAPI importer [draft: fern-api/fern]
+concept: Exact, self-healing active-request accounting in the executor pool cache [accepted: fission/fission]
+concept: Give topic deliveries CloudEvents attributes that survive the response round trip [draft: fission/fission]
+concept: Read and write version 1 name tables with language tags [draft: fonttools/fonttools]
+concept: Flatten seac glyphs in CFF fonts for subsetting, CFF2 conversion and variable-font builds [accepted: fonttools/fonttools]
+concept: Warn about unreachable or-pattern alternatives in match arms [draft: fuellabs/sway]
+concept: Time-grid views: extra time zone axes and a choice of axis side [accepted: fullcalendar/fullcalendar]
+concept: Decode and emit string references inside tag 256 namespaces [draft: fxamacker/cbor]
+concept: Add JOIN support to the SELECT statement so a single query can combine rows from more than one table. [accepted: genjidb/genji]
+concept: Add observation payload validation and quarantine routing to the mutation-push endpoint [draft: gentleman-programming/engram]
+concept: Fork a project's memory into a separate data dir and merge it back without losing edits [accepted: gentleman-programming/engram]
+concept: Rename-aware changed-line accounting for review candidates [draft: gentleman-programming/gentle-ai]
+concept: naga: skip index bounds checks proven in range [finalizing_review: gfx-rs/wgpu]
+concept: Support row_major and column_major matrix layouts in the naga GLSL front end [accepted: gfx-rs/wgpu]
+concept: Upload LFS objects with the multipart transfer mode [draft: git-lfs/git-lfs]
+concept: Keep rolled-back binlog transactions out of the ghost table [draft: github/gh-ost]
+concept: Mark moved lines in asyncgit diffs like git's zebra mode [draft: gitui-org/gitui]
+concept: Incremental BVH updates after index edits [accepted: gkjohnson/three-mesh-bvh]
+concept: Spatial splits for MeshBVH with a global duplication budget [draft: gkjohnson/three-mesh-bvh]
+concept: Add spatial splits to SAH BVH builds [draft: gkjohnson/three-mesh-bvh]
+concept: Contribution Heatmap: Year Selection, Visibility Filtering, and Rebuild [accepted: go-gitea/gitea]
+concept: Admin API for System-Wide OAuth2 Application Management [accepted: go-gitea/gitea]
+concept: Follow LDAP referrals across servers when chasing is enabled [draft: go-ldap/ldap]
+concept: Evaluate f-strings through format() and __format__ [draft: go-python/gpython]
+concept: Negotiate response format from the Accept header in auto rendering and error responses [accepted: gobuffalo/buffalo]
+concept: Run a queue's background jobs one at a time and flush them on stop [accepted: gobuffalo/buffalo]
+concept: Support filter selectors in YAML paths [accepted: goccy/go-yaml]
+concept: Filter selectors for YAMLPath [draft: goccy/go-yaml]
+concept: resumable, lease-coordinated, atomically repaired module cache eviction with skew-hardened policy [draft: gomods/athens]
+concept: Omit unchanged entries when appending layers [accepted: google/go-containerregistry]
+concept: Lazy Host Values for Jsonnet Inputs [accepted: google/go-jsonnet]
+concept: Keep probing unreachable neighbors in netstack's neighbor table [accepted: google/gvisor]
+concept: Defend an assigned IPv6 address when a neighbour claims it [accepted: google/gvisor]
+concept: Source-filtered multicast memberships [draft: google/gvisor]
+concept: Negotiate congestion notification and back off in proportion to the marks [accepted: google/gvisor]
+concept: Support composing multiple transforms in a single rul [draft: google/mangle]
+concept: Keep subtree-imported histories out of a repository's affected commit ranges [accepted: google/osv.dev]
+concept: Resize the target of a length field when hints mutate it [finalizing_review: google/syzkaller]
+concept: syzlang: pass small structs to syscalls by value [draft: google/syzkaller]
+concept: Treat union options as alternatives when resolving syscall resource dependencies [accepted: google/syzkaller]
+concept: Multiple inheritance for syzlang resources [accepted: google/syzkaller]
+concept: Configurable fuzzer behaviour profiles for probabilities and thresholds [accepted: google/syzkaller]
+concept: Stream BigQuery result rows to Arrow consumers without pyarrow [draft: googleapis/google-cloud-python]
+concept: Resolve Dockerfile dependencies and sync map only from the stages the build target executes [draft: googlecontainertools/skaffold]
+concept: Start, accept and talk in Telegram secret chats with in-order seq_no delivery [finalizing_review: gotd/td]
+concept: Notification History with Soft Delete and Auto-Pruning [accepted: gotify/server]
+concept: Application Tags for Message Views [accepted: gotify/server]
+concept: Configurable retention period for messages [accepted: gotify/server]
+concept: Shared Applications for Multiple Users [revision_requested: gotify/server]
+concept: Per-Application Message Rate Limits [accepted: gotify/server]
+concept: Defragment a loaded fragmented MP4 into a progressive file [draft: gpac/mp4box.js]
+concept: Split fixed-size parallel deployments across partial worker GPU sets [accepted: gpustack/gpustack]
+concept: Compact and coordinate Grafast execution [accepted: graphile/crystal]
+concept: Let interfaces implement other interfaces [draft: graphql-go/graphql]
+concept: Reject unreachable and order-dependent HTTP bindings in protoc-gen-grpc-gateway [accepted: grpc-ecosystem/grpc-gateway]
+concept: Serve files over SFTP [draft: gtsteffaniak/filebrowser]
+concept: Transactional HACS downloads with staged content and recovery of interrupted operations [draft: hacs/integration]
+concept: Compile Go switch statements in Kage shaders [draft: hajimehoshi/ebiten]
+concept: Resource-aware trial scheduling with CPU, memory and GPU budgets [accepted: harbor-framework/harbor]
+concept: Add first-class Markdown definition lists [accepted: harehare/mq]
+concept: Transactionally Consistent Task Invocation Across Application Transactions [draft: hatchet-dev/hatchet]
+concept: Pause rate limit keys until a timestamp [accepted: hatchet-dev/hatchet]
+concept: Task-controlled retry timing: delay schedules and retry-after failures [accepted: hatchet-dev/hatchet]
+concept: Serve expired cache entries when upstream resolution fails (RFC 8767) [accepted: hickory-dns/hickory-dns]
+concept: Reuse authenticated NSEC proofs across DNS queries [draft: hickory-dns/hickory-dns]
+concept: Generate NSEC and NSEC3 denial records at query time [accepted: hickory-dns/hickory-dns]
+concept: Add support for declaring database Views in DBML [accepted: holistics/dbml]
+concept: Reversible anonymization of sensitive identifiers in model requests [accepted: holmesgpt/holmesgpt]
+concept: Masked and expression selection on gridded data [draft: holoviz/holoviews]
+concept: Import GraphQL schema files as GraphQL collections [accepted: hoppscotch/hoppscotch]
+concept: Named script artifacts for collection runs [accepted: hoppscotch/hoppscotch]
+concept: Apply the zoneinfo footer rule after the last recorded transition [draft: howardhinnant/date]
+concept: Execute subqueries in the Polars backend [draft: ibis-project/ibis]
+concept: Sort an import/order block completely in a single autofix pass [accepted: import-js/eslint-plugin-import]
+concept: Decode server-defined OPC UA structures into fields [draft: influxdata/telegraf]
+concept: Describe a commit by its closest reachable tag [draft: isomorphic-git/isomorphic-git]
+concept: Attribute every line of a file to the commit that introduced it [accepted: isomorphic-git/isomorphic-git]
+concept: Compress Proxy Agent Metrics to Reduce Scrape Traffic [accepted: istio/istio]
+concept: Write one net audit log entry per object for each run of changes inside a commit-aware batch [accepted: jazzband/django-auditlog]
+concept: Support RFC 7529 RSCALE and SKIP in recurrence rules [draft: jazzband/django-recurrence]
+concept: Request-scoped SQL collection across spawned worker threads [accepted: jazzband/django-silk]
+concept: Request-scoped SQL collection across spawned worker threads [draft: jazzband/django-silk]
+concept: Canonical environment fingerprint and a bounded per-project environment cache [accepted: jetify-com/devbox]
+concept: Per-session redis connections for the web command line [accepted: joeferner/redis-commander]
+concept: [DEAD - Scope Gate drop] Configurable URL shortener patterns for link expansion [draft: johnste/finicky]
+concept: Merge three versions of a JSON document as a git merge driver [draft: josephburnett/jd]
+concept: Add a Candle inference backend selectable through the model strategy [draft: josstorer/rwkv-runner]
+concept: Keep tunnelled connections alive across a transport reconnect [accepted: jpillora/chisel]
+concept: Spread connections across remotes that share a listening address [accepted: jpillora/chisel]
+concept: Document ES module exports under the names the module exports [draft: jsdoc/jsdoc]
+concept: RFC 9535 filter functions [draft: jsonpath-ng/jsonpath-ng]
+concept: Allow mixed module providers per package [accepted: jspm/jspm]
+concept: Checkout: download full package contents from an import map to local disk [rejected: jspm/jspm]
+concept: Report setState calls reachable while a class component renders [draft: jsx-eslint/eslint-plugin-react]
+concept: Allocate node IPv4 addresses from policy ipPool ranges and set them through the device API [draft: juanfont/headscale]
+concept: Report EDEADLK when blocked file lock requests wait for each other [draft: juicedata/juicefs]
+concept: Complete value constraint comparison in the structural schema compatibility checker [draft: kcp-dev/kcp]
+concept: Advance ScaledObject fallback when a trigger cannot report the metrics it publishes [accepted: kedacore/keda]
+concept: Serve PostgreSQL usage reads from a normalized facts store [accepted: kenn-io/agentsview]
+concept: Record one exchange per outstanding request on a shared connection [accepted: keploy/keploy]
+concept: Pair array elements as a whole when response comparison ignores order [accepted: keploy/keploy]
+concept: SQLite support for the storage, permission and cache backends [accepted: kinto/kinto]
+concept: Define and enforce version constraint semantics in requirements parsing [accepted: kivy/python-for-android]
+concept: Download time sections of fragmented MP4 streams with a rewritten index and a gapless timeline [accepted: kkdai/youtube]
+concept: Narrow event lineage event types with Subscriptions API trigger filters [draft: knative/eventing]
+concept: Compile compatible ko builds in shared go build invocations [accepted: ko-build/ko]
+concept: Honour the collation in every string comparison [draft: kofrasa/mingo]
+concept: Support attrs.define class generation from JSON Schema [draft: koxudaxi/datamodel-code-generator]
+concept: Support the CSS aspect-ratio property in layout [draft: kozea/weasyprint]
+concept: SVG text along referenced paths [draft: kozea/weasyprint]
+concept: HighNodeUtilization: consolidate when every node is underutilized [accepted: kubernetes-sigs/descheduler]
+concept: Account for every declined test in the conformance report [accepted: kubernetes-sigs/gateway-api]
+concept: Address kubeadm arguments by name in JSON 6902 patch paths [accepted: kubernetes-sigs/kind]
+concept: Support Conditional Drift Exclusion with Wildcard Paths (`ignoreDrift`) [accepted: kubernetes-sigs/kro]
+concept: Support per-field ownership exclusion in ResourceGraphDefinition templates [draft: kubernetes-sigs/kro]
+concept: Cluster-wide conventions for generated CRDs and instance children [accepted: kubernetes-sigs/kro]
+concept: Cluster-aware client provider for multicluster KRO [draft: kubernetes-sigs/kro]
+concept: Configurable queue-ordering strategies for the Kueue priority-booster [draft: kubernetes-sigs/kueue]
+concept: Selectable TAS placement policy with optimal domain packing [accepted: kubernetes-sigs/kueue]
+concept: Preserve list order across strategic merge and three way merges in kyaml [draft: kubernetes-sigs/kustomize]
+concept: [DEAD - Scope Gate drop] Report local ephemeral storage usage in the Metrics API [draft: kubernetes-sigs/metrics-server]
+concept: Repeat failed Kubelet requests within a scrape [draft: kubernetes-sigs/metrics-server]
+concept: kubeadm: graduate the structured output API to v1 [accepted: kubernetes/kubernetes]
+concept: Redact credentials from MCP tool results [accepted: kubeshark/kubeshark]
+concept: Command-line device authorization grant sign-in for a gated Hub [accepted: kubeshark/kubeshark]
+concept: Detect CRD schema drift and inconsistent feature gates at controller startup [draft: kubevela/kubevela]
+concept: VirtualMachinePool proactive updates must not restart instances for live-updatable template changes [accepted: kubevirt/kubevirt]
+concept: Serve exported volumes as qcow2 images built on the fly [draft: kubevirt/kubevirt]
+concept: Answer integer arithmetic filters exactly from a BTree scalar index [accepted: lance-format/lance]
+concept: Rank scalar indexes when more than one covers a column [accepted: lance-format/lance]
+concept: Compile combinatorial rule groups through helper rules under an expansion limit [draft: lark-parser/lark]
+concept: Counterexamples for LALR grammar conflicts [draft: lark-parser/lark]
+concept: Share one bounded DNS resolver across URL validation, egress classification and pinning [draft: learningcircuit/local-deep-research]
+concept: Compact a report's numeric citations so every marker resolves [draft: learningcircuit/local-deep-research]
+concept: Don't convert bindings that can be used before their declaration runs (let and class) [draft: lebab/lebab]
+concept: Outbound connection limit with dial queueing in the swarm [draft: libp2p/go-libp2p]
+concept: Correct throw, close, and delegation semantics for suspended frames in the Thunder interpreter [accepted: lightning-ai/lightning-thunder]
+concept: Recover header stores left torn or out of step by a crash [draft: lightninglabs/neutrino]
+concept: Batch sweeper inputs with similar deadlines [draft: lightningnetwork/lnd]
+concept: Apply filter, clip, mask and opacity on tspan and textPath [draft: linebender/resvg]
+concept: Honour non-scaling strokes in resvg [draft: linebender/resvg]
+concept: Write plurals embedded in longer messages as gettext plural entries [accepted: lingui/js-lingui]
+concept: Decode binary data written with a writer schema into a reader schema's shape [draft: linkedin/goavro]
+concept: Serve HTTPRoute and GRPCRoute rules in Gateway API matching-precedence order from the policy controller [accepted: linkerd/linkerd2]
+concept: Keep analyzer module models in step with program updates across their whole dependency closure [accepted: lit/lit]
+concept: Content negotiation through registrable media type codecs [draft: litestar-org/litestar]
+concept: Return Original Byte Ranges for Fuzzy Matches [draft: lithammer/fuzzysearch]
+concept: Derive a causal replay plan from an adapter-level trace [accepted: lmcache/lmcache]
+concept: Import an EPUB into an existing local novel [draft: lnreader/lnreader]
+concept: Keep failed downloads and library updates in the task queue for retry [draft: lnreader/lnreader]
+concept: Sync satisfiable pod disruption budgets to the host cluster by resolving virtual workload scale [accepted: loft-sh/vcluster]
+concept: Widen goos package sets to every architecture and build tag [draft: loov/goda]
+concept: OpenAPI 3.1 Type Coverage for tsoa [draft: lukeautry/tsoa]
+concept: Rewrite permanently redirected links in checked files [draft: lycheeverse/lychee]
+concept: Follow declarative refreshes as soft redirects [accepted: lycheeverse/lychee]
+concept: Order-independent glob matching for metric filters [accepted: m3db/m3]
+concept: Report Mach-O imports bound through chained fixups [draft: m4b/goblin]
+concept: Add batch inference support to the model's generation methods [accepted: m87-labs/moondream]
+concept: Combine topic metadata when clusters are merged in merge_models [accepted: maartengr/bertopic]
+concept: Per-block trigger rules for upstream block outcomes [draft: mage-ai/mage-ai]
+concept: Streaming JSON decoding from an io.Reader [accepted: mailru/easyjson]
+concept: Opt-in fixed joint merging for loaded robot articulations [accepted: mani-skill/maniskill]
+concept: Derive reader pushdown predicates from Python filter callables in Zephyr [draft: marin-community/marin]
+concept: Report source columns in node and validation error locations [draft: markdoc/markdoc]
+concept: Add regression, correlation and covariance aggregates over one mergeable bivariate state [accepted: matrixorigin/matrixone]
+concept: Standalone subtitle merging module for combining transcription tracks [accepted: meizhong986/whisperjav]
+concept: Compiler checks go stale when a header they read changes [draft: mesonbuild/meson]
+concept: Parse TAP version 14 subtests [accepted: mesonbuild/meson]
+concept: Highlight enhanced LRC lyrics word by word and show background vocals under their line [accepted: mierak/rmpc]
+concept: Read and write CBOR as an input and output format [draft: mikefarah/yq]
+concept: Keep printed YAML anchors valid and meaning what they meant [accepted: mikefarah/yq]
+concept: XML: keep the order of interleaved child elements [accepted: mikefarah/yq]
+concept: Generate shareable diagnostic bug reports [accepted: milescranmer/pysr]
+concept: Read h-feed microformats pages as feeds [draft: miniflux/v2]
+concept: Machine-readable output for the freyr command line [draft: miraclx/freyr-js]
+concept: Serve PEP 420 namespace packages to child contexts [draft: mitogen-hq/mitogen]
+concept: IMAP URLAUTH: authorized message URLs with GENURLAUTH, URLFETCH and RESETKEY [draft: mjl-/mox]
+concept: Stamp scheduled messages at release, not submission [draft: mjl-/mox]
+concept: Constrain server generation to a JSON schema through response_format [draft: ml-explore/mlx-lm]
+concept: Support logical operators and grouping in placement constraint expressions [accepted: moby/swarmkit]
+concept: Expand ZIP and TAR bundles and dragged folders during knowledge-base file upload [draft: modelengine-group/nexent]
+concept: Deterministic weighted dataset blending for CPT / mid-training [accepted: modelscope/ms-swift]
+concept: Preserve transcript word case in aligned output [accepted: montrealcorpustools/montreal-forced-aligner]
+concept: Per-file tasks: parameterize a task over matched files [draft: moonrepo/moon]
+concept: Attach and detach MCP servers on a running session [accepted: moonshotai, the kimi command-line repository]
+concept: Run Istio ADS over the incremental DeltaAggregatedResources stream [draft: mosn/mosn]
+concept: Memory budget router with per-model footprints, pinning and a concurrency ceiling [draft: mostlygeek/llama-swap]
+concept: Evaluate FormCalc and JavaScript predicate steps in XFA SOM expressions [accepted: mozilla/pdf.js]
+concept: Real-arithmetic Schur form and eigenvalues for real matrices [finalizing_review: mpmath/mpmath]
+concept: Generalized eigenvalue problem: QZ decomposition, infinite eigenvalues and reordering [draft: mpmath/mpmath]
+concept: Debounced instance discovery with owner heartbeats and GUI session health [draft: mrexodia/ida-pro-mcp]
+concept: Add a release grouping dimension alongside milestones [accepted: mrlesk/backlog.md]
+concept: Distributed router load shaping [draft: mudler/localai]
+concept: Polygon faces for Surface layers [accepted: napari/napari]
+concept: Add level-of-detail based point size scaling for point cloud tiles [accepted: nasa-ammos/3dtilesrendererjs]
+concept: Bound tiles with S2 cells and let implicit subtree metadata override tile heights [accepted: nasa-ammos/3dtilesrendererjs]
+concept: Seekable and offset reads for JetStream object store results [accepted: nats-io/nats.go]
+concept: Cursor-based pagination for JetStream key value and object store listings [accepted: nats-io/nats.go]
+concept: Seek and range-read an object store result across its chunks [draft: nats-io/nats.go]
+concept: Support concurrent step execution in workflows [draft: nektos/act]
+concept: Durable idempotency keys and result replay for POST /api/chat/start [draft: nesquena/hermes-webui]
+concept: Take the device type and its modules and calculate the total power draw [draft: netbox-community/netbox]
+concept: Decode IPFIX structured data lists into records, mappings and re-encoded output [draft: netsampler/goflow2]
+concept: Render Markdown article content, and fit tables to the available width [accepted: newsboat/newsboat]
+concept: Translate where conditions on lazy SQLite queries into SQL [accepted: nushell/nushell]
+concept: LoRA adapter support for SANA-Streaming video-to-video inference [draft: nvlabs/sana]
+concept: Apply the deprecation and sunset lifecycle to removed schema properties [draft: oasdiff/oasdiff]
+concept: Route nested oneOf sums by JSON kind and leaf properties [finalizing_review: ogen-go/ogen]
+concept: Add OmegaConf.detach for extracting a subtree as a standalone config [accepted: omry/omegaconf]
+concept: Add protected node slots [draft: omry/omegaconf]
+concept: Configuration Loader for Valibot [draft: open-circle/valibot]
+concept: Convert ISO 8601 date-time strings to Unix seconds in targeting rules [accepted: open-feature/flagd]
+concept: Parked draft - unassigned [draft: open-policy-agent/opa-envoy-plugin]
+concept: Recover frame pointer stack deltas for code without unwind tables [draft: open-telemetry/opentelemetry-ebpf-profiler]
+concept: Add Load-Aware Hashing to the Target Allocator [draft: open-telemetry/opentelemetry-operator]
+concept: Register and unregister observable callbacks at runtime [draft: open-telemetry/opentelemetry-python]
+concept: Flatten image layers into one archive and squash them into one layer [accepted: opencontainers/umoci]
+concept: Account for shared GPU allocations from fractional device plugins [draft: opencost/opencost]
+concept: Validate authorization model entrypoints and cycles once per model [draft: openfga/openfga]
+concept: Calendar month and year buckets in GROUP BY time [draft: opengemini/opengemini]
+concept: Choose among contradicting pending proposals when building a commit [accepted: openmls/openmls]
+concept: Export subtitle/timestamp files alongside synthesized audio [accepted: openmoss/moss-tts-nano]
+concept: Decide credential access from the files a command opens, not from the words it carries [draft: openonion/connectonion]
+concept: Sandboxed execution for multi-turn agent rollouts - LOCAL [draft: openrlhf/openrlhf]
+concept: Hold circuits through transient router disconnects and reconcile them on reconnect [draft: openziti/ziti]
+concept: Hardened Conventional Path Overrides for Public and Dynamic Proxy Shares [draft: openziti/zrok]
+concept: Janitor retention rule for login and consent flows [accepted: ory/hydra]
+concept: OPL: full permission expressions inside traverse callbacks [accepted: ory/keto]
+concept: Sign forwarded requests with RFC 9421 HTTP Message Signatures [draft: ory/oathkeeper]
+concept: Negotiate BGP roles and stop route leaks with the Only-to-Customer attribute [draft: osrg/gobgp]
+concept: Fail the queued jobs no worker model can run and wait only on registrations that can decide them [accepted: ovh/cds]
+concept: Add SRT as an inbound broadcast protocol alongside RTMP [accepted: owncast/owncast]
+concept: Autolink fediverse mentions in outbound federated posts [accepted: owncast/owncast]
+concept: Serve the chat websocket as IRC with per-message metadata tags [accepted: owncast/owncast]
+concept: Filter-query DSL for Parca profiles [draft: parca-dev/parca]
+concept: Carry page labels through page selection, merge and blank page insertion [draft: pdfcpu/pdfcpu]
+concept: Decode Type0 text through embedded Encoding CMaps and key Unicode by character code [draft: pdfminer/pdfminer.six]
+concept: Support first-class named index sets [accepted: penrose/penrose]
+concept: Corpus candidate sources for camliContent type searches (is:image) [accepted: perkeep/perkeep]
+concept: Define a consistent behavioral contract for public algorithms that accept caller-supplied node ids [draft: petgraph/petgraph]
+concept: Limit concurrent callbacks per key with a blocking and rejecting guard [accepted: php/frankenphp]
+concept: Declare application metrics in the Caddyfile and write to them from PHP [accepted: php/frankenphp]
+concept: Split a recurring event at an instance into past and future series [accepted: pimutils/khal]
+concept: Escalating train quarantine registry for stale-availability order failures [draft: pjialin/py12306]
+concept: Merge CycloneDX SBOMs by package URL and carry over the second document's dependencies [draft: podman-container-tools/buildah]
+concept: Trusted client certificates from a forwarded-client-cert header [accepted: pomerium/pomerium]
+concept: Comprehensive security.txt Discovery, Validation, and Classification [rejected: projectdiscovery/httpx]
+concept: Advanced URL Structure Filtering with DSL Integration [accepted: projectdiscovery/katana]
+concept: Advanced URL Structure Filtering with DSL Integration [rejected: projectdiscovery/katana]
+concept: Multi-Root Scope Tracking with Path-Based Boundaries [accepted: projectdiscovery/katana]
+concept: Hierarchical Configuration for the Nuclei command line [accepted: projectdiscovery/nuclei]
+concept: Hierarchical Configuration for the Nuclei command line [rejected: projectdiscovery/nuclei]
+concept: Support anchors and word boundaries in regex string strategies [draft: proptest-rs/proptest]
+concept: Merge overlapping raster archives by painting later inputs on top [draft: protomaps/go-pmtiles]
+concept: Outer joins in SELECT: LEFT, RIGHT and FULL JOIN with NULL padding [draft: proullon/ramsql]
+concept: GROUP BY is a syntax error [accepted: proullon/ramsql]
+concept: Decide a request against the control policies along an account's organization path [draft: prowler-cloud/prowler]
+concept: Drop unused left joins onto relations that are unique on the join columns [accepted: prql/prql]
+concept: Decode a glibc tcache from raw memory instead of trusting the first heap chunk [accepted: pwndbg/pwndbg]
+concept: Shorten C++ standard library symbol names reversibly with a simplify command [accepted: pwndbg/pwndbg]
+concept: WebAssembly-safe Logfire import and offline bootstrap [draft: pydantic/logfire]
+concept: Command-Line Help Should Show All Discriminator Literal Choices for Discriminated Unions [accepted: pydantic/pydantic-settings]
+concept: Configurable merging of nested data in the inventory data hierarchy [accepted: pyinfra-dev/pyinfra]
+concept: Max and min of variable expressions throughout Pyomo [draft: pyomo/pyomo]
+concept: Descriptor fields for attrs classes [draft: python-attrs/attrs]
+concept: Gracefully Drain HTTP/2 Connections After GOAWAY [draft: python-hyper/h2]
+concept: Drain open streams after a NO_ERROR GOAWAY instead of closing the connection [draft: python-hyper/h2]
+concept: Condition-aware possibly-undefined analysis for guarded uses [draft: python/mypy]
+concept: Reclaim managed worktrees of finished runs at MCP server startup [draft: q00/ouroboros]
+concept: Support the LET formula function and keep LET names intact through workbook edits [draft: qax-os/excelize]
+concept: Sort a worksheet cell range by key columns [accepted: qax-os/excelize]
+concept: Ignore health check failures while the VPN interface still carries traffic [accepted: qdm12/gluetun]
+concept: Resume a connection's congestion window from an earlier connection's measurements [draft: quic-go/quic-go]
+concept: Adapt the acknowledgement cadence to the congestion window and round-trip time [draft: quic-go/quic-go]
+concept: Undo the congestion window cut when the loss that caused it was not real [accepted: quic-go/quic-go]
+concept: Minimize invariant violation traces found by quint run [draft: quint-co/quint]
+concept: Typed operator expressions and fail-fast errors for direct-module recipe parameters [draft: radius-project/radius]
+concept: RayJob BlockingRecreate retry strategy and execution-attempt metadata [accepted: ray-project/kuberay]
+concept: Cross-Field Validation Errors Missing Field References [accepted: react-hook-form/resolvers]
+concept: Flatten image layers into one layer above an optional kept base [draft: regclient/regclient]
+concept: Preserve Cache Isolation Across Stateful Redirect Chains [draft: requests-cache/requests-cache]
+concept: Directory-only filter patterns with a trailing slash [draft: restic/restic]
+concept: backup: import a tar archive from stdin as a file tree [accepted: restic/restic]
+concept: Offline name and path tooling for `gocryptfs-xray` [accepted: rfjakob/gocryptfs]
+concept: Scope album, keyword, person and label template fields to what the query matched [accepted: rhettbull/osxphotos]
+concept: Strict type check for the `github.event` payload [accepted: rhysd/actionlint]
+concept: Support filtering and searching list-typed metrics view dimensions without unnest [accepted: rilldata/rill]
+concept: Support training and evaluation on the RLBench manipulation benchmark [rejected: rlinf/rlinf]
+concept: [DEAD - Scope Gate drop] Add block-scoped let and const declarations with a persistent script-level environment [draft: robertkrimen/otto]
+concept: Return plain-text result messages and add html_message [draft: robotframework/robotframework]
+concept: Optional MCP Server for Atlantis [draft: runatlantis/atlantis]
+concept: Back up the entries of an uncompressed tar as a snapshot tree [draft: rustic-rs/rustic]
+concept: Request a client certificate on an established TLS 1.3 connection [draft: rustls/rustls]
+concept: Preserve Tracked Values Across Cancelled Query Retries [accepted: salsa-rs/salsa]
+concept: Iterate a query cycle when any member declares fixpoint recovery [draft: salsa-rs/salsa]
+concept: Backdating for queries that participate in a fixpoint cycle [accepted: salsa-rs/salsa]
+concept: Add graceful cancellation for native awaitables and subprocesses [draft: salsa-rs/salsa]
+concept: Minion resumes in-flight jobs after unclean shutdown, capped by a retry budget [draft: saltstack/salt]
+concept: Report data statements that run while the transaction holds a blocking table lock [accepted: sbdchd/squawk]
+concept: Flag foreign key actions that write NULL into columns that are NOT NULL at the end of a migration [draft: sbdchd/squawk]
+concept: Method Mismatch in Command-Line Output [accepted: schemathesis/schemathesis]
+concept: Forced-include headers as dependencies of C and C++ objects [draft: scons/scons]
+concept: Expand macros like a C preprocessor when scanning #if conditions [draft: scons/scons]
+concept: Let --implicit-cache notice moved search paths and shadowing files [draft: scons/scons]
+concept: Keep every modification made through an AnnData view copy-on-write [draft: scverse/anndata]
+concept: Generate a reverse relation for every foreign key, with unique names [accepted: seaql/sea-orm]
+concept: Anonymous functions that capture their surroundings [draft: sharkdp/numbat]
+concept: Apply ordered source patches to collected filesets [accepted: siliconcompiler/siliconcompiler]
+concept: Hand a task only the manifest keys its driver declared [accepted: siliconcompiler/siliconcompiler]
+concept: Reverse pagination for the table API [draft: simonw/datasette]
+concept: Truncated backpropagation through time for recurrent forecasters [accepted: sktime/pytorch-forecasting]
+concept: Snap synchronized subtitle timings to video keyframes [accepted: smacke/ffsubsync]
+concept: Constrain issued certificate validity to the certificate authority's own issuance window [draft: smallstep/certificates]
+concept: IPv6 neighbor reachability and probe scheduling [draft: smoltcp-rs/smoltcp]
+concept: Detect unreachable neighbors with RFC 4861 states for ARP and NDP [draft: smoltcp-rs/smoltcp]
+concept: Let applications purge stuck transmit-queue packets and bound how long they wait for neighbor discovery [draft: smoltcp-rs/smoltcp]
+concept: Keep UDP, ICMP and raw sockets sending while a queued packet waits for its neighbor [draft: smoltcp-rs/smoltcp]
+concept: Resolve jobs that list the same output file after ruleorder selection [draft: snakemake/snakemake]
+concept: Cap how many files of a temporary output are held at once [accepted: snakemake/snakemake]
+concept: Add multi-root, resource-limited execution isolation to the A1 agent's code-execution tools [accepted: snap-stanford/biomni]
+concept: Read Jira and Confluence write-tool bodies from files [accepted: sooperset/mcp-atlassian]
+concept: Support conversations with more than two speakers [accepted: souzatharsis/podcastfy]
+concept: build-lod should be able to output a 3D Tiles tileset that contains tiles with KHR_gaussian_splatting GLBs. [draft: sparkjsdev/spark]
+concept: allow build-lod to write out a bundled sog file using the --sog flag [accepted: sparkjsdev/spark]
+concept: Batch the transducer beam search and make it respect utterance lengths [accepted: speechbrain/speechbrain]
+concept: Add an async scraping API with concurrency limits and failure isolation. [accepted: speedyapply/jobspy]
+concept: Fee bumping that accounts for unconfirmed parents [draft: spesmilo/electrum]
+concept: Symbolic links in MemMapFs [draft: spf13/afero]
+concept: Dynamic Casting and Generic Slice/Map Converters [accepted: spf13/cast]
+concept: Give cast a matchable error contract [accepted: spf13/cast]
+concept: Add Apache Flink SQL dialect support [draft: sql-formatter-org/sql-formatter]
+concept: Merged join columns for USING and NATURAL joins [draft: sqlc-dev/sqlc]
+concept: Report outer joins whose null-extended rows a later filter always discards [draft: sqlfluff/sqlfluff]
+concept: Add a local Agent Customizations inventory - LOCAL [draft: stablyai/orca]
+concept: Reconcile tool filtering and per-tool rate limits with mutating-webhook rewrites [accepted: stacklok/toolhive]
+concept: Generate orquesta rehearsal test cases from a recorded workflow execution [accepted: stackstorm/st2]
+concept: Collect a workload's configuration changes into a single rollout [draft: stakater/reloader]
+concept: Stream the differences between two checkpoints from CheckpointChangeReader [accepted: stellar/go-stellar-sdk]
+concept: PostgreSQL Optimizer Hint Support [draft: stephenafamo/bob]
+concept: Produce an API coverage report while proxying [draft: stoplightio/prism]
+concept: Request-time schema visibility filters [draft: strawberry-graphql/strawberry]
+concept: Support DTCG JSON Pointer references ($ref) [draft: style-dictionary/style-dictionary]
+concept: Add `media-feature-range-context-notation` rule [draft: stylelint/stylelint]
+concept: Validate executable GraphQL documents before execution [draft: supabase/pg_graphql]
+concept: Resource Embedding Support for Write Operations in PostgREST-py [accepted: supabase/supabase-py]
+concept: Operator expressions for config variable expansion [draft: superfly/litefs]
+concept: Organization-Aware Worker Admission [draft: superplanehq/superplane]
+concept: Add configurable keymap presets with custom preset files and command-line/env overrides [accepted: surgedm/surge]
+concept: Native multi-URL segmented download with sequential merge [accepted: surgedm/surge]
+concept: Connect (gRPC/JSON) API for the Download Service [accepted: surgedm/surge]
+concept: Command-line ability to manage settings [draft: surgedm/surge]
+concept: Compare an unpublished entry with its published version field by field [accepted: sveltia/sveltia-cms]
+concept: Enable Multiple Image Support in Rich Text Editor [accepted: sveltia/sveltia-cms]
+concept: Harden the evaluation harness's grading pipeline against tampered test output and mid-run test file modification [draft: swe-bench/swe-bench]
+concept: Stream the text content of an element through std::io::Read [accepted: tafia/quick-xml]
+concept: Add filesystem-aware URI-reference language features [accepted: tamasfe/taplo]
+concept: Alphabetize TOML table sections without disturbing array elements [draft: tamasfe/taplo]
+concept: Reject repeated DKG dealer logs within a block's ancestry [draft: tempoxyz/tempo]
+concept: Add support for indentation-sensitive languages [draft: textx/textx]
+concept: Per-directory .pr_agent.toml merging for monorepos [accepted: the-pr-agent/pr-agent]
+concept: Resolve TAP 3 multi-role delegations by the earliest agreeing member [accepted: theupdateframework/python-tuf]
+concept: Sequence-aware recurrent training for A2C, PPO and NPG [accepted: thu-ml/tianshou]
+concept: Combine multiple conditions in a gjson array query [accepted: tidwall/gjson]
+concept: Weight-aware hot region scheduling [draft: tikv/pd]
+concept: Region range aggregation with current-root publication [draft: tikv/pd]
+concept: Keyboard focus traversal with tab order for CustomTkinter widgets [accepted: tomschimansky/customtkinter]
+concept: Complete generic type parameter inference and enable the standard library slices API [draft: traefik/yaegi]
+concept: Support S3 additional checksums in @uppy/aws-s3 and Companion [draft: transloadit/uppy]
+concept: Keep raft logs and stable state in the commit log instead of bolt [accepted: travisjeffery/jocko]
+concept: Predict what each stage of a reproduction would do in a dry run [accepted: treeverse/dvc]
+concept: Resumable Deterministic Path Enumeration for Directed Graphs [draft: trekhleb/javascript-algorithms]
+concept: Fly racetrack holding patterns over waypoints [accepted: tudelft-cns-atm/bluesky]
+concept: Group endpoint availability by calendar period [accepted: twin/gatus]
+concept: Load relations with a single JSON-aggregating statement on PostgreSQL [finalizing_review: typeorm/typeorm]
+concept: Add a no-unsafe-callback rule for any-typed values reaching typed callback parameters [accepted: typescript-eslint/typescript-eslint]
+concept: Generator return() and throw(), and for...of closing [draft: typescripttolua/typescripttolua]
+concept: Conditional Custom Validation with Selective Validator Ignoring [accepted: typestack/class-validator]
+concept: Group Validation Intersection Mode [accepted: typestack/class-validator]
+concept: Apply device tree overlays to a parsed flattened device tree [draft: u-root/u-root]
+concept: Evaluate nested and negated short-circuit guards outside conditionals [accepted: uber-go/nilaway]
+concept: Find the optimal trade route across Uniswap v2 and v3 pools [draft: uniswap-python/uniswap-python]
+concept: TypeScript Paths Support for Jiti [draft: unjs/jiti]
+concept: Hold queued chat work when a turn does not complete [draft: untrivial-ai/agent-orchestrator]
+concept: Woodpecker CI Autodiscovery Support [accepted: updatecli/updatecli]
+concept: Resume interrupted response bodies with conditional range requests [draft: urllib3/urllib3]
+concept: Answer proxy Digest and Basic authentication challenges in ProxyManager [draft: urllib3/urllib3]
+concept: Implement Custom Fields Configuration [draft: usekaneo/kaneo]
+concept: Lint Markdoc documents, including prose in tags and tag attributes [draft: the vale prose linter]
+concept: Report configuration entries that a word boundary can never match [accepted: the vale prose linter]
+concept: Support Namespaced Plugin Configuration [draft: version-fox/vfox]
+concept: Expose typed plugin-scoped configuration to Lua hooks [accepted: version-fox/vfox]
+concept: Verify SigV4a (ECDSA P-256) signatures on every S3 and IAM authentication path [draft: versity/versitygw]
+concept: Support asynchronous custom functions in vtable-sheet formulas [accepted: visactor/vtable]
+concept: tc: add extended match (ematch) expression encoding [accepted: vishvananda/netlink]
+concept: Group-based node clustering layout for vis-network [draft: visjs/vis-network]
+concept: Link Python method calls on conditionally reassigned locals to every class that can reach them [draft: vitali87/code-graph-rag]
+concept: Split ALTER TABLE diffs into changes that apply one at a time [draft: vitessio/vitess]
+concept: Cross-shard GROUP_CONCAT with ORDER BY, DISTINCT and SEPARATOR in vtgate [draft: vitessio/vitess]
+concept: Support drain-aware RoleSet rollout and scale-in [accepted: vllm-project/aibrix]
+concept: Native intra-calibration resume in the sequential calibration pipeline [accepted: vllm-project/llm-compressor]
+concept: Retry client calls from a gRPC service config retry policy [draft: vmagamedov/grpclib]
+concept: Priority-aware bin packing for the Volcano scheduler's binpack plugin [draft: volcano-sh/volcano]
+concept: Manual Screenshot Shortcut and Adaptive Context Capture [accepted: volcengine/minecontext]
+concept: Subdomain-Specific Whitelists for Vouch Proxy [accepted: vouch/vouch-proxy]
+concept: Invalid node identifiers: consistent handling [draft: vouch/vouch-proxy]
+concept: Report computed getters that depend on non-reactive component state [accepted: vuejs/eslint-plugin-vue]
+concept: Wildcard metric definitions with specificity precedence and chained step metrics [accepted: wandb/wandb]
+concept: Apollo Client SSR with Loader-Dependent Queries in Modern.js [draft: web-infra-dev/modern.js]
+concept: Alias analysis for pointer arguments at WGSL function calls [accepted: wgsl-analyzer/wgsl-analyzer]
+concept: Report WGSL memory and struct nesting limits as diagnostics [accepted: wgsl-analyzer/wgsl-analyzer]
+concept: Report derivative builtins reachable from vertex and compute entry points [draft: wgsl-analyzer/wgsl-analyzer]
+concept: Add a Typst layout engine to YAMLResume [accepted: yamlresume/yamlresume]
+concept: [droppped] Replay tracked skill mutations onto a regenerated document [draft: yusufkaraaslan/skill_seekers]
+concept: Re-apply recorded SKILL.md edits when a skill is rebuilt [draft: yusufkaraaslan/skill_seekers]
+concept: Warn about racing routes in the routing table [accepted: zalando/skipper]
+concept: Hide direct message conversations from the left sidebar [draft: zulip/zulip]
+concept: Server Preferred Address Migration [draft: -]

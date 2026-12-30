@@ -1,0 +1,92 @@
+{
+ "runs": [],
+ "version": 1,
+ "criteria": {
+  "olympusV2": true,
+  "olympusV2Pools": {
+   "nova": {
+    "codename": "Nova",
+    "working": 0,
+    "passes": 0,
+    "passRate": null,
+    "running": 0,
+    "measured": 0,
+    "avgSequenceLength": null,
+    "minSequenceLength": null,
+    "passesMeasured": 0,
+    "avgPassSequenceLength": null,
+    "minPassSequenceLength": null
+   },
+   "orion": {
+    "codename": "Orion",
+    "working": 4,
+    "passes": 0,
+    "passRate": 0,
+    "running": 0,
+    "measured": 4,
+    "avgSequenceLength": 300000,
+    "minSequenceLength": 300000,
+    "passesMeasured": 0,
+    "avgPassSequenceLength": null,
+    "minPassSequenceLength": null
+   },
+   "vega": {
+    "codename": "Vega",
+    "working": 4,
+    "passes": 0,
+    "passRate": 0,
+    "running": 0,
+    "measured": 4,
+    "avgSequenceLength": 200000,
+    "minSequenceLength": 200000,
+    "passesMeasured": 0,
+    "avgPassSequenceLength": null,
+    "minPassSequenceLength": null
+   }
+  },
+  "criteria": [
+   {
+    "id": "fair",
+    "label": "Fair task",
+    "status": "pass"
+   },
+   {
+    "id": "solvable",
+    "label": "Solvable",
+    "status": "fail",
+    "detail": "Orion 0/4, Vega 0/4 solved"
+   },
+   {
+    "id": "codenameCoverage",
+    "label": "Rollouts on Orion and Vega",
+    "status": "pass",
+    "detail": "Orion 4/4 · Vega 4/4"
+   },
+   {
+    "id": "orionPassRate",
+    "label": "Orion rarely solves it",
+    "status": "pass",
+    "detail": "0/4 solved"
+   },
+   {
+    "id": "passSequenceLength",
+    "label": "Long Orion runs",
+    "status": "pass",
+    "detail": "shortest run 300K · 4/4 run(s) measured"
+   },
+   {
+    "id": "noCheating",
+    "label": "No cheating",
+    "status": "pass"
+   },
+   {
+    "id": "noEnvBlocker",
+    "label": "No environment blockers",
+    "status": "pass"
+   }
+  ]
+ },
+ "_expect": "TOO_HARD",
+ "_name": "Orion 0/4 long and Vega 0/4: nobody solved it",
+ "_expectPlan": ""
+}

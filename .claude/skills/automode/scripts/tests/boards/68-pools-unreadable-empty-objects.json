@@ -1,0 +1,52 @@
+{
+ "runs": [],
+ "version": 1,
+ "criteria": {
+  "olympusV2": true,
+  "olympusV2Pools": {
+   "orion": {},
+   "vega": {}
+  },
+  "criteria": [
+   {
+    "id": "solvable",
+    "label": "solvable",
+    "status": "pending"
+   },
+   {
+    "id": "codenameCoverage",
+    "label": "codenameCoverage",
+    "status": "pending"
+   },
+   {
+    "id": "orionPassRate",
+    "label": "orionPassRate",
+    "status": "pending"
+   },
+   {
+    "id": "passSequenceLength",
+    "label": "passSequenceLength",
+    "status": "pending"
+   },
+   {
+    "id": "fair",
+    "label": "fair",
+    "status": "pass"
+   },
+   {
+    "id": "noCheating",
+    "label": "noCheating",
+    "status": "pass"
+   },
+   {
+    "id": "noEnvBlocker",
+    "label": "noEnvBlocker",
+    "status": "pass"
+   }
+  ]
+ },
+ "_expect": "BOARD_HOLD",
+ "_name": "pools that are there but hold no counts are no pools",
+ "_expectPlan": "",
+ "_expectKind": "no-pools"
+}

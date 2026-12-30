@@ -1,0 +1,1268 @@
+# Already sourced - never propose again. Read at the start of every run together with
+# platform-sourced.txt (the larger list, same line shapes) and ~/.cache/issue-finder/burned.txt
+# (your own local, growing file; same line shapes). Lines:
+#   owner/repo#N          an issue already turned into a challenge (or dead at feasibility)
+#   owner/repo            a repository the platform refused
+#   concept: <phrase>     a mechanism already used by a challenge; a seed whose dense core
+#                         is the same mechanism in another repo is a duplicate (S9, corpus probe)
+# The hand-kept list as of 2026-09-26. It ships with the skill and is replaced by every new download:
+# do not edit it; append your own lines to ~/.cache/issue-finder/burned.txt.
+# Lines after the accepted-problem block are added on the maintained codex-skills branch; a local user still appends to burned.txt.
+go-task/task#1544
+grpc-ecosystem/grpc-gateway#830
+tafia/quick-xml#260
+mpmath/mpmath#619
+valyala/fasthttp#1528
+prometheus/prometheus#8053
+lingui/js-lingui#2189
+vuejs/eslint-plugin-vue#1172
+dolthub/go-mysql-server#1506
+rust-lang/rust-clippy#1180
+actix/actix-web#1069
+ogen-go/ogen#1480
+piccolo-orm/piccolo#1253
+PyO3/pyo3#6163
+qax-os/excelize#129
+python-poetry/tomlkit#7
+typescript-eslint/typescript-eslint#4300
+diesel-rs/diesel#3674
+nushell/nushell#18876
+dolthub/doltgresql#3236
+urllib3/urllib3#3488
+gogf/gf#3865
+jest-community/eslint-plugin-jest#675
+redis/ioredis#1161
+redis/node-redis#2154
+rqlite/rqlite#2346
+h3js/h3#1155
+argotorg/fe#724
+aio-libs/aiohttp#11252
+zizmorcore/zizmor#2071
+delta-io/delta-rs#4512
+sqlalchemy/alembic#146
+python-hyper/h2#1181
+osrg/gobgp#3244
+concept: PROXY protocol v1/v2
+concept: SOCKS5 / HTTP-CONNECT client proxying
+concept: RESP3 client-side caching
+concept: RFC 8441 WebSocket over HTTP/2
+concept: proxy Digest auth
+concept: streaming multipart parsing
+concept: named SQL placeholders
+concept: ICU plural hoisting for gettext
+concept: Excel-order range sort
+concept: template sibling-reference resolution
+concept: nested-class stub hoisting
+concept: Postgres COPY-stdin in migrations
+concept: PromQL selector propagation
+concept: QZ generalized eigensolver
+concept: XML streaming text reads
+concept: grpc route-binding reachability
+
+# Problems already accepted on the platform (titles as of 2026-09-27).
+# Each title names the mechanism; a seed whose dense core matches one is a duplicate.
+concept: AlphaEvolve compatibility layer [accepted: algorithmicsuperintelligence/openevolve]
+concept: Add Bloom filter commands with layered growth and exact membership [accepted: alicebob/miniredis]
+concept: Add policy-aware stream acknowledgement and deletion [accepted: alicebob/miniredis]
+concept: Match packages whose version is a range [accepted: anchore/grype]
+concept: Series episode assignment with atomic post-delivery rename [accepted: automatic-ripping-machine/automatic-ripping-machine]
+concept: Pace batched EC2 fleet launches with an adaptive launch window [accepted: aws/karpenter-provider-aws]
+concept: Streaming and voice cloning for TTS continuous batch sessions [accepted: blaizzy/mlx-audio]
+concept: Support round-robin metadata sets for outgoing requests [accepted: bojand/ghz]
+concept: Gate Azure compute exposure on route table evidence and firewall policy rules [accepted: cartography-cncf/cartography]
+concept: Represent S3 bucket policy and ACL permissions as principal-to-bucket relationships [accepted: cartography-cncf/cartography]
+concept: Combine traffic-control rules whose target addresses overlap [accepted: chaos-mesh/chaos-mesh]
+concept: Add a dual-stack edge-ip-version mode with per-family fallback and recovery [accepted: cloudflare/cloudflared]
+concept: Rotate an ingress rule across replica origins and evict the failing ones [accepted: cloudflare/cloudflared]
+concept: Populate the declared MULTIPART_* layout flags from the raw multipart body [accepted: corazawaf/coraza]
+concept: Resolve composition function endpoints from EndpointSlices [accepted: crossplane/crossplane]
+concept: Leave only what the central API still serves after a pull [accepted: crowdsecurity/crowdsec]
+concept: Merge duplicate annotations of every shape type across overlapping task segments [accepted: cvat-ai/cvat]
+concept: Database Monitoring propagation for the pgx PostgreSQL integration [accepted: datadog/dd-trace-go]
+concept: Derive call signatures through ParamSpec and Concatenate [accepted: davidhalter/jedi]
+concept: Rebuild RDKit molecules from MolGraphConvFeaturizer graphs [accepted: deepchem/deepchem]
+concept: Audio-aligned highlighted subtitle timing [accepted: denizsafak/abogen]
+concept: Selectable preview/push diff output formats (`--diff-format`) [accepted: dnscontrol/dnscontrol]
+concept: Report overwritten assignments to named results and field-assigned locals [accepted: dominikh/go-tools]
+concept: SA5007: flag mutually recursive functions [accepted: dominikh/go-tools]
+concept: Gate structured output on an end-of-thinking marker spread across tokens [accepted: dottxt-ai/outlines]
+concept: Deterministic per-directory hard-link accounting [accepted: dundee/gdu]
+concept: Scan several directories in one gdu run [accepted: dundee/gdu]
+concept: Add selective snapshot expiration, previews, and retained GC roots [accepted: earth-mover/icechunk]
+concept: Lossless Payload Format Conversion with Decimal and ASCII Views [accepted: emqx/mqttx]
+concept: Add `entire mark`: a session annotation layer recorded onto checkpoints [accepted: entireio, its command-line repository]
+concept: Retain and retry undecided Holocene span batches in derivation [accepted: ethereum-optimism/optimism]
+concept: Battery grid charge planning for a target soc by a target time [accepted: evcc-io/evcc]
+concept: Exact, self-healing active-request accounting in the executor pool cache [accepted: fission/fission]
+concept: Add JOIN support to the SELECT statement so a single query can combine rows from more than one table [accepted: genjidb/genji]
+concept: Fork a project's memory into a separate data dir and merge it back without losing edits [accepted: gentleman-programming/engram]
+concept: Negotiate response format from the Accept header in auto rendering and error responses [accepted: gobuffalo/buffalo]
+concept: Run a queue's background jobs one at a time and flush them on stop [accepted: gobuffalo/buffalo]
+concept: Omit unchanged entries when appending layers [accepted: google/go-containerregistry]
+concept: Defend an assigned IPv6 address when a neighbour claims it [accepted: google/gvisor]
+concept: Keep probing unreachable neighbors in netstack's neighbor table [accepted: google/gvisor]
+concept: Negotiate congestion notification and back off in proportion to the marks [accepted: google/gvisor]
+concept: Add first-class Markdown definition lists [accepted: harehare/mq]
+concept: Pause rate limit keys until a timestamp [accepted: hatchet-dev/hatchet]
+concept: Task-controlled retry timing: delay schedules and retry-after failures [accepted: hatchet-dev/hatchet]
+concept: Add support for declaring database Views in DBML [accepted: holistics/dbml]
+concept: Per-session redis connections for the web command line [accepted: joeferner/redis-commander]
+concept: Keep tunnelled connections alive across a transport reconnect [accepted: jpillora/chisel]
+concept: Spread connections across remotes that share a listening address [accepted: jpillora/chisel]
+concept: Allow mixed module providers per package [accepted: jspm/jspm]
+concept: Serve PostgreSQL usage reads from a normalized facts store [accepted: kenn-io/agentsview]
+concept: Pair array elements as a whole when response comparison ignores order [accepted: keploy/keploy]
+concept: Record one exchange per outstanding request on a shared connection [accepted: keploy/keploy]
+concept: Define and enforce version constraint semantics in requirements parsing [accepted: kivy/python-for-android]
+concept: HighNodeUtilization: consolidate when every node is underutilized [accepted: kubernetes-sigs/descheduler]
+concept: Cluster-wide conventions for generated CRDs and instance children [accepted: kubernetes-sigs/kro]
+concept: Support Conditional Drift Exclusion with Wildcard Paths (`ignoreDrift`) [accepted: kubernetes-sigs/kro]
+concept: Selectable TAS placement policy with optimal domain packing [accepted: kubernetes-sigs/kueue]
+concept: kubeadm: graduate the structured output API to v1 [accepted: kubernetes/kubernetes]
+concept: Command-line device authorization grant sign-in for a gated Hub [accepted: kubeshark/kubeshark]
+concept: Rank scalar indexes when more than one covers a column [accepted: lance-format/lance]
+concept: Serve HTTPRoute and GRPCRoute rules in Gateway API matching-precedence order from the policy controller [accepted: linkerd/linkerd2]
+concept: Sync satisfiable pod disruption budgets to the host cluster by resolving virtual workload scale [accepted: loft-sh/vcluster]
+concept: Order-independent glob matching for metric filters [accepted: m3db/m3]
+concept: Combine topic metadata when clusters are merged in merge_models [accepted: maartengr/bertopic]
+concept: Streaming JSON decoding from an io.Reader [accepted: mailru/easyjson]
+concept: Keep printed YAML anchors valid and meaning what they meant [accepted: mikefarah/yq]
+concept: XML: keep the order of interleaved child elements [accepted: mikefarah/yq]
+concept: Generate shareable diagnostic bug reports [accepted: milescranmer/pysr]
+concept: Support logical operators and grouping in placement constraint expressions [accepted: moby/swarmkit]
+concept: Add a release grouping dimension alongside milestones [accepted: mrlesk/backlog.md]
+concept: Add level-of-detail based point size scaling for point cloud tiles [accepted: nasa-ammos/3dtilesrendererjs]
+concept: Bound tiles with S2 cells and let implicit subtree metadata override tile heights [accepted: nasa-ammos/3dtilesrendererjs]
+concept: Cursor-based pagination for JetStream key value and object store listings [accepted: nats-io/nats.go]
+concept: Render Markdown article content, and fit tables to the available width [accepted: newsboat/newsboat]
+concept: Add OmegaConf.detach for extracting a subtree as a standalone config [accepted: omry/omegaconf]
+concept: Flatten image layers into one archive and squash them into one layer [accepted: opencontainers/umoci]
+concept: Export subtitle/timestamp files alongside synthesized audio [accepted: openmoss/moss-tts-nano]
+concept: Janitor retention rule for login and consent flows [accepted: ory/hydra]
+concept: Serve the chat websocket as IRC with per-message metadata tags [accepted: owncast/owncast]
+concept: Trusted client certificates from a forwarded-client-cert header [accepted: pomerium/pomerium]
+concept: Command-Line Help Should Show All Discriminator Literal Choices for Discriminated Unions [accepted: pydantic/pydantic-settings]
+concept: Configurable merging of nested data in the inventory data hierarchy [accepted: pyinfra-dev/pyinfra]
+concept: Ignore health check failures while the VPN interface still carries traffic [accepted: qdm12/gluetun]
+concept: Offline name and path tooling for `gocryptfs-xray` [accepted: rfjakob/gocryptfs]
+concept: Strict type check for the `github.event` payload [accepted: rhysd/actionlint]
+concept: Backdating for queries that participate in a fixpoint cycle [accepted: salsa-rs/salsa]
+concept: Apply ordered source patches to collected filesets [accepted: siliconcompiler/siliconcompiler]
+concept: Hand a task only the manifest keys its driver declared [accepted: siliconcompiler/siliconcompiler]
+concept: Truncated backpropagation through time for recurrent forecasters [accepted: sktime/pytorch-forecasting]
+concept: Snap synchronized subtitle timings to video keyframes [accepted: smacke/ffsubsync]
+concept: Cap how many files of a temporary output are held at once [accepted: snakemake/snakemake]
+concept: Add multi-root, resource-limited execution isolation to the A1 agent's code-execution tools [accepted: snap-stanford/biomni]
+concept: Support conversations with more than two speakers [accepted: souzatharsis/podcastfy]
+concept: Batch the transducer beam search and make it respect utterance lengths [accepted: speechbrain/speechbrain]
+concept: Add an async scraping API with concurrency limits and failure isolation [accepted: speedyapply/jobspy]
+concept: Dynamic Casting and Generic Slice/Map Converters [accepted: spf13/cast]
+concept: Give cast a matchable error contract [accepted: spf13/cast]
+concept: Reconcile tool filtering and per-tool rate limits with mutating-webhook rewrites [accepted: stacklok/toolhive]
+concept: Add configurable keymap presets with custom preset files and command-line/env overrides [accepted: surgedm/surge]
+concept: Connect (gRPC/JSON) API for the Download Service [accepted: surgedm/surge]
+concept: Native multi-URL segmented download with sequential merge [accepted: surgedm/surge]
+concept: Add filesystem-aware URI-reference language features [accepted: tamasfe/taplo]
+concept: Combine multiple conditions in a gjson array query [accepted: tidwall/gjson]
+concept: Report configuration entries that a word boundary can never match [accepted: the vale prose linter]
+concept: Expose typed plugin-scoped configuration to Lua hooks [accepted: version-fox/vfox]
+concept: Support drain-aware RoleSet rollout and scale-in [accepted: vllm-project/aibrix]
+concept: Native intra-calibration resume in the sequential calibration pipeline [accepted: vllm-project/llm-compressor]
+concept: Wildcard metric definitions with specificity precedence and chained step metrics [accepted: wandb/wandb]
+concept: Add a Typst layout engine to YAMLResume [accepted: yamlresume/yamlresume]
+# Accepted after the lists above were taken, added on the maintained branch with each approved case file.
+# The repository was renamed from google/gvisor to gvisor/gvisor; both spellings are listed.
+gvisor/gvisor#13688
+google/gvisor#13688
+concept: Default ACLs replace the umask when a file is created [accepted: google/gvisor]
+gvisor/gvisor#5270
+google/gvisor#5270
+concept: Report ICMP errors to TCP and UDP sockets the way Linux does [accepted: google/gvisor]
+Apicurio/apicurio-registry#7668
+concept: Iceberg REST scan planning (planTableScan) with partition pruning and delete-file matching [accepted: Apicurio/apicurio-registry]
+# The user's own challenges on the same Iceberg REST epic (credential vending; multi-table transactions).
+Apicurio/apicurio-registry#7669
+Apicurio/apicurio-registry#7670
+invoke-ai/InvokeAI#7518
+concept: Scope remote API tokens to URL patterns matched after RFC 3986 normalisation [accepted: invoke-ai/invokeai]
+# 2026-12-11: gVisor #2746 (classic BPF socket filters) was approved on 11 Dec 2026. This block adds it and
+# backfills approved keys that were absent from both shipped lists.
+# Approved for this user (their list of 11 Dec 2026). gVisor keys under both names.
+gvisor/gvisor#2746
+google/gvisor#2746
+concept: Run classic BPF socket filters attached with SO_ATTACH_FILTER on UDP, raw and packet sockets [accepted: google/gvisor]
+gvisor/gvisor#3525
+google/gvisor#3525
+concept: Mount Linux fusectl with per-connection waiting and abort files [accepted: google/gvisor]
+gvisor/gvisor#3630
+google/gvisor#3630
+concept: FUSE write-back cache [accepted: google/gvisor]
+gvisor/gvisor#3245
+google/gvisor#3245
+concept: FUSE file lock support [accepted: google/gvisor]
+Apicurio/apicurio-registry#11218
+concept: Count limits on artifacts, schemas and versions that hold across registries sharing one SQL database [accepted: Apicurio/apicurio-registry]
+Apicurio/apicurio-registry#4981
+Apicurio/apicurio-registry#11465
+Apicurio/apicurio-registry#10059
+# Offered to this user on 11 Dec 2026, built from 14 Dec and accepted on 16 Dec 2026 at Orion 1/4.
+Apicurio/apicurio-registry#5297
+concept: Branch-scoped compatibility levels against the versions or tips of user-defined branches [accepted: Apicurio/apicurio-registry]
+invoke-ai/InvokeAI#9711
+invoke-ai/InvokeAI#10056
+concept: Keep a reset calibration run's key refused while its receipt or queue items survive [accepted: invoke-ai/InvokeAI]
+invoke-ai/InvokeAI#9714
+invoke-ai/InvokeAI#9738
+concept: Identify the standalone ERNIE-Image prompt enhancer file as a prompt_enhancer [accepted: invoke-ai/InvokeAI]
+nushell/nushell#19259
+# The gvisor/gvisor name of keys that platform-sourced.txt lists as google/gvisor.
+gvisor/gvisor#4046
+gvisor/gvisor#8346
+gvisor/gvisor#995
+# Offered to this user on 11 Dec 2026 and not built. DUP on these means already offered to this user,
+# not used on the platform: never offer them again. The user may still build one with /author.
+Apicurio/apicurio-registry#9948
+Apicurio/apicurio-registry#10047
+GreptimeTeam/greptimedb#10428
+gvisor/gvisor#4900
+google/gvisor#4900
+gvisor/gvisor#3938
+google/gvisor#3938
+gvisor/gvisor#2285
+google/gvisor#2285
+gvisor/gvisor#137
+google/gvisor#137
+gvisor/gvisor#11837
+google/gvisor#11837
+nushell/nushell#18029
+nushell/nushell#16229
+kroxylicious/kroxylicious#2242
+apache/fluss#4087
+tursodatabase/turso#8263
+tursodatabase/turso#1188
+crate/crate#12449
+cue-lang/cue#4555
+grpc/grpc-go#9570
+invoke-ai/InvokeAI#4069
+invoke-ai/InvokeAI#9727
+containerd/containerd#3533
+mkdocstrings/griffe#471
+mkdocstrings/griffe#498
+concept: Linux file leases (F_SETLEASE and F_GETLEASE) with lease breaking [offered: google/gvisor]
+concept: Linux policy routing rules (RPDB) and typed routes in netstack [offered: google/gvisor]
+concept: VHDX differencing disks with an MS-VHDX parent locator [offered: cloud-hypervisor/cloud-hypervisor]
+# Spec gaps killed at verification on 11 Dec 2026 (part of each already existed at HEAD): never offer them again.
+concept: InvokeAI server-side sign-in sessions for logout [killed: invoke-ai/InvokeAI]
+concept: QCOW2 writable images with internal snapshots [killed: cloud-hypervisor/cloud-hypervisor]
+# Accepted after an initial estimate of 180-240 net lines led to a premature rejection.
+# The scoped READDIRPLUS reference was 185 net production lines. Final Orion 1/4, zero Trial QA issues.
+gvisor/gvisor#3404
+google/gvisor#3404
+concept: FUSE_READDIRPLUS with INIT negotiation and dentry prefetch [accepted: google/gvisor]
+# Offered on 12 Dec 2026, then killed at verification: cursor paging of GET /image_map/points is about 123-184 net
+# LOC (a blind 40-line variant passed every trap first try), textbook (Orion 2-4 of 4), and an open design (the
+# issue offers paginate, limit or stream; no maintainer chose). Its DB-read half already shipped. Never offer it again.
+invoke-ai/InvokeAI#9637
+concept: Cursor paging of the semantic image map points over one clustering [killed: invoke-ai/InvokeAI]
+# Offered to this user on 13 Dec 2026 (AxonFramework hunt, easy or medium, 300-500 LOC) and not built yet:
+# #4180 per-handler command SequencingPolicy (reference 332 net, medium, Orion 0-1/4); #4252 AxonTestFixture
+# processor catch-up at phase transitions (reference 284 net, easy-medium, Orion about 1/4). Never offer them again.
+AxonIQ/AxonFramework#4180
+AxonIQ/AxonFramework#4252
+# Killed at verification on 13 Dec 2026: a small variant passed every trap (#4098 12 lines, #5394 26 lines,
+# #2138 54 lines). #4098 and #5394 copy the merged event-side twin (#5168). Never offer them again.
+AxonIQ/AxonFramework#4098
+AxonIQ/AxonFramework#5394
+AxonIQ/AxonFramework#2138
+# The user's own notebook branches in progress on 11 Dec 2026 (other sessions' drafts): never offer them again.
+rust-lang/annotate-snippets-rs#487
+mkdocstrings/griffe#113
+mkdocstrings/griffe#347
+rust-lang/rust-analyzer#11058
+salsa-rs/salsa#1237
+mthom/scryer-prolog#2889
+textX/textX#279
+dsherret/ts-morph#389
+jsonpickle/jsonpickle#196
+# Offered on 15 Dec 2026: optional named record fields, immutable snapshot resume, Rust macvtap.
+nushell/nushell#10869
+kopia/kopia#5876
+kata-containers/kata-containers#8897
+# Earlier offer confirmed in Codex chat history on 15 Dec 2026: authored media comments.
+invoke-ai/InvokeAI#9715
+# 2026-12-16: gVisor #13450 (remount and FSCONFIG_CMD_RECONFIGURE reach tmpfs and devpts; filesystem-wide read-only) was
+# accepted as final on 16 Dec 2026 at Orion 0/4, Vega 1/3. It left the offered-on-11-Dec block above; it is listed here as approved.
+gvisor/gvisor#13450
+google/gvisor#13450
+concept: Pass remount and FSCONFIG_CMD_RECONFIGURE options to tmpfs and devpts, with a filesystem-wide read-only state [accepted: google/gvisor]
+
+# User-confirmed Olympus approval, challenge kh79fzd4m9n58g0k3nytez8v9h8m539w.
+gvisor/gvisor#3709
+google/gvisor#3709
+concept: Create a regular file and write through the daemon's CREATE reply handle on side-by-side FUSE 7.8–7.31 mounts [accepted: google/gvisor]
+
+# 2026-12-19: gVisor #3828 (connect() again on a netstack TCP socket whose first connect failed) was approved on
+# 19 Dec 2026 at Orion 1/4 after Trial QA round 3. It left the offered-on-11-Dec block above; it is listed here as approved.
+gvisor/gvisor#3828
+google/gvisor#3828
+concept: Let a TCP socket whose connect() failed before establishment connect again, reporting the error once and keeping an explicitly bound port [accepted: google/gvisor]
+
+# Approval reported by the user on 2026-12-21: Apicurio GraphQL challenge.
+Apicurio/apicurio-registry#217
+
+# Offered on 2026-12-21: the two yq issues describe one proposed YAML editing challenge.
+mikefarah/yq#1812
+mikefarah/yq#2067
+
+# Offered 21 Dec 2026. Approval reported 22 Dec. Final Trial QA verified Orion 1/4 with zero findings.
+Apicurio/apicurio-registry#9944
+concept: Publish a changed GitOps revision while dry-run validation yields and retries the original task [Trial QA passed: Apicurio/apicurio-registry]
+
+# Offered to this user on 2026-12-21 (next-submission hunt over Apicurio, gVisor, InvokeAI, nushell; 300-500 LOC
+# band, medium difficulty). gVisor keys under both names. Never offer them again; the user may still build one.
+gvisor/gvisor#3528
+google/gvisor#3528
+concept: Send FUSE FORGET and BATCH_FORGET with per-node lookup counts, ahead of ordinary requests, dropped on abort [offered: google/gvisor]
+gvisor/gvisor#2240
+google/gvisor#2240
+gvisor/gvisor#2241
+google/gvisor#2241
+concept: Learn BaseReachableTime and RetransTimer from Router Advertisements (RFC 4861 section 6.3.4) [offered: google/gvisor]
+nushell/nushell#18160
+# Killed at verification on 2026-12-21: never offer them again.
+# gVisor #136: mq_timedsend, mq_timedreceive, mq_notify and mq_getsetattr return ENOSYS at HEAD, but closed unmerged
+# PRs #6429, #6895, #6915 and #6458 already implement them. InvokeAI #6656: open PR #10527 moves batches to the front
+# or back. nushell #15260: jiff calendar spans and the merged `date diff` (#19698) make month arithmetic port-shaped.
+# Apicurio #9243 (closed PR #9651), #11616 (open #11621), #9851 (open #9856), #11423 (open #10531) are claimed;
+# #2720 is covered by the shipped GOVERNANCE rule. gVisor #260 shipped (#16309); #14202 has open PR #14999.
+gvisor/gvisor#136
+google/gvisor#136
+invoke-ai/InvokeAI#6656
+nushell/nushell#15260
+Apicurio/apicurio-registry#9243
+Apicurio/apicurio-registry#11616
+Apicurio/apicurio-registry#9851
+Apicurio/apicurio-registry#11423
+Apicurio/apicurio-registry#2720
+gvisor/gvisor#260
+google/gvisor#260
+gvisor/gvisor#14202
+google/gvisor#14202
+
+# Offered to this user on 2026-12-21 (second options hunt over gVisor, Apicurio, InvokeAI, nushell, uutils, karapace,
+# miniredis, yq, cloudflared; 300-500 LOC total band, passes preferred). gVisor keys under both names. Never offer
+# them again; the user may still build one.
+concept: Inline xs:include references for XSD references=DEREFERENCE, with chameleon namespaces and kept local forms [offered: Apicurio/apicurio-registry]
+cloudflare/cloudflared#1534
+concept: Return to QUIC after the HTTP/2 fallback under one retry budget per protocol [offered: cloudflare/cloudflared]
+concept: Serve blocked BLPOP/BLMOVE/BZPOP clients oldest-first after the whole command, EXEC or script [offered: alicebob/miniredis]
+concept: jq tostream and fromstream over yq's node model [offered: mikefarah/yq]
+concept: jq try/catch and postfix ? on any expression [offered: mikefarah/yq]
+# Killed at verification on 2026-12-21: never offer them again.
+# uutils #7342: open PR #17692 implements date --debug. Apicurio #11124: open PR #11141 enforces ccompat modes.
+# gVisor #156: open PR #14082 implements RLIMIT_DATA. InvokeAI #10499: open draft PR #10527 (with #6656).
+# karapace #1329: a contributor offered to implement it on 2026-11-29.
+uutils/coreutils#7342
+Apicurio/apicurio-registry#11124
+gvisor/gvisor#156
+google/gvisor#156
+invoke-ai/InvokeAI#10499
+Aiven-Open/karapace#1329
+
+# Approved 22 Dec 2026 after being offered on 17 Dec. Orion 1/4.
+invoke-ai/InvokeAI#7796
+concept: Keep a failed import's completed downloads in a configured folder, safe across restart and keep failure [accepted: invoke-ai/InvokeAI]
+
+# Offered 22 Dec 2026 after InvokeAI #7796 approval. Estimated 300–500 lines including tests.
+nushell/nushell#16763
+concept: Take the newest matching job message or drain pending matches while preserving unread mail order [offered: nushell/nushell]
+invoke-ai/InvokeAI#6970
+concept: Continue browser-driven generation with current settings and fresh seeds until stopped [offered: invoke-ai/InvokeAI]
+Apicurio/apicurio-registry#11354
+concept: Preserve artifact labels and version history when renaming an Iceberg table or view [offered: Apicurio/apicurio-registry]
+
+# Offered 21 Dec 2026. Approval reported 22 Dec. Trial QA verified Orion 1/4 with zero findings.
+Apicurio/apicurio-registry#9925
+concept: Derive GitOps artifact and version metadata dates from the history of their source files [Trial QA passed: Apicurio/apicurio-registry]
+
+# Offered 22 Dec 2026 after Apicurio #9925 approval. #9932 was accepted on 24 Dec 2026 at Orion 0/4, Vega 1/2.
+Apicurio/apicurio-registry#9932
+concept: Filter GitOps metadata by path glob independently in each source repository during sync [accepted: Apicurio/apicurio-registry]
+Aiven-Open/karapace#738
+concept: Resolve externally referenced Protobuf types only through direct imports and public re-exports at registration [offered: Aiven-Open/karapace]
+nushell/nushell#16896
+concept: Place HTML table cells under their original headers across colspan and rowspan in query web [offered: nushell/nushell]
+nushell/nushell#15717
+concept: Return an optional XPath that selects each query xml node in its original document [offered: nushell/nushell]
+bufbuild/buf#4205
+concept: Select stale output cleanup per generator plugin in a single buf generate invocation [offered: bufbuild/buf]
+
+# Approved 22 Dec 2026. Final Reval and Trial QA verified Orion 1/4.
+gvisor/gvisor#628
+google/gvisor#628
+concept: Account for ICMPv4 message types per network namespace in /proc/net/snmp while preserving sandbox-wide metrics [accepted: gvisor/gvisor]
+
+# Offered 22 Dec 2026 after gVisor #628 approval. Size estimates include regression tests.
+gvisor/gvisor#3977
+google/gvisor#3977
+concept: Apply IP_MULTICAST_ALL to IPv4 UDP delivery using each receiving socket's group and interface memberships [offered: gvisor/gvisor]
+nushell/nushell#19735
+concept: Break or continue a named enclosing loop while unwinding only the try handlers crossed by the jump [offered: nushell/nushell]
+Apicurio/apicurio-registry#11298
+concept: Opt in to a target-schema DynamicMessage or GenericRecord when migrating records from typed readers [offered: Apicurio/apicurio-registry]
+
+# Offered 22 Dec 2026 after Apicurio #9944. Estimates count production and regression tests.
+goccy/go-yaml#733
+concept: Expose original source end positions on parsed YAML tokens and AST nodes [offered: goccy/go-yaml]
+
+# Approved 23 Dec 2026. Offered on 21 Dec. The re-evaluation and Trial QA verified Orion 1/4.
+gvisor/gvisor#2601
+google/gvisor#2601
+concept: Per-call RWF_APPEND and RWF_NOAPPEND on every pwritev2 path, RWF_NOWAIT on sockets and pipes [accepted: google/gvisor]
+
+# Approved 24 Dec 2026. Offered on 21 Dec. Trial QA verified Orion 1/4, Vega 1/1.
+gvisor/gvisor#1967
+google/gvisor#1967
+concept: /proc/<pid>/oom_score_adj privilege floor, legacy oom_adj scaling and one value shared across CLONE_VM processes [accepted: google/gvisor]
+
+# Offered 22 Dec 2026. Approval reported and submission confirmed by the user 24 Dec. Trial QA verified Orion 1/4 with zero findings.
+Apicurio/apicurio-registry#4111
+concept: Export current artifact, version and schema-byte totals per registry group to Prometheus [Trial QA passed: Apicurio/apicurio-registry]
+
+# Brought by the user 23 Dec 2026. Accepted as final 24 Dec at Orion 0/5, Vega 1/2.
+nushell/nushell#17282
+concept: Redirect a file to an external command's stdin with a trailing <in or <i word in every way of calling it [accepted: nushell/nushell]
+
+# Offered 22 Dec 2026. Accepted as final 26 Dec. Trial QA verified Orion 0/4, Vega 1/1 with zero findings.
+nushell/nushell#13632
+concept: Resolve full cell paths with row indexes in scalar conversion and string commands on tabular input [accepted: nushell/nushell]
+
+# Offered 24 Dec 2026 after Apicurio #4111 (300-500 lines in total, medium difficulty, no Apicurio or InvokeAI).
+# Prefect #18715 was accepted on 28 Dec. Trial QA verified Orion 0/5, Vega 1/4 with zero findings.
+PrefectHQ/prefect#18715
+concept: Attach deployments to a shared global concurrency limit from prefect.yaml without changing or deleting it for the others [accepted: PrefectHQ/prefect]
+projectnessie/nessie#11767
+concept: Filter the commit log by Iceberg table and view content fields in CEL, with dropped tables and access checks [offered: projectnessie/nessie]
+gvisor/gvisor#14757
+google/gvisor#14757
+concept: nsfs ioctls NS_GET_USERNS, NS_GET_PARENT and NS_GET_OWNER_UID with namespace lifetime [offered: google/gvisor]
+Redocly/redocly-cli#1707
+concept: Keep and merge existing x-tagGroups of every input in the join command [offered: Redocly/redocly-cli]
+rclone/rclone#9557
+concept: Skip source files deleted during a sync without blocking destination deletions [offered: rclone/rclone]
+# Shown to the user the same day as weaker choices: too easy, too large, or likely to be taken soon.
+unitycatalog/unitycatalog#2664
+gvisor/gvisor#18829
+google/gvisor#18829
+gvisor/gvisor#18872
+google/gvisor#18872
+apache/iceberg-python#3925
+projectnessie/nessie#9423
+verdaccio/verdaccio#3423
+
+# Offered 25 Dec 2026. Accepted 26 Dec. Trial QA verified Orion 0/4, Vega 1/4 with zero findings.
+xonsh/xonsh#4020
+concept: Several commands joined by semicolon, and, or inside one captured subprocess, with the shell's own failure rules [accepted: xonsh/xonsh]
+
+# Offered 22 Dec 2026. Accepted as final 27 Dec. Trial QA verified Orion 0/4, Vega 2/4 with zero blocking findings.
+Redocly/redocly-cli#970
+concept: Apply the same built-in OpenAPI decorator multiple times with different settings during one bundle [accepted: Redocly/redocly-cli]
+
+# Offered 27 Dec 2026. Accepted as final 28 Dec. Trial QA verified Orion 0/4, Vega 2/3 with zero findings.
+prefix-dev/pixi#4569
+concept: Leave a conda package out of the solve although others depend on it, while the lock file keeps listing the dependency [accepted: prefix-dev/pixi]
+# Already in use on 28 Dec 2026: never offer them.
+prefix-dev/pixi#4287
+concept: Pass extra command line arguments through to the tasks a task depends on [taken: prefix-dev/pixi]
+# pixi #6940 was accepted on 30 Dec. Trial QA verified Orion 0/5, Vega 2/3 with zero findings.
+prefix-dev/pixi#6940
+concept: Build a source dependency once per distinct build resolution instead of sharing one across environments [accepted: prefix-dev/pixi]
+# Offered 27 Dec 2026 beside #4569. Shipd already holds an older task on #620's subject (dedupe and Scope Gate of #4569).
+prefix-dev/pixi#620
+concept: Override the version that other conda packages ask for [taken: prefix-dev/pixi]
+# pixi #3835 was accepted on 29 Dec. Trial QA verified Orion 0/4, Vega 3/4 with zero findings. Shipd also holds an older text on it.
+prefix-dev/pixi#3835
+concept: Variables in the pixi manifest for tasks, per feature, with an override on the command line [accepted: prefix-dev/pixi]
+# Also on Shipd, seen in the same reports: a manifest setting that skips packages at install time.
+
+# Offered 27 Dec 2026. Accepted as final 28 Dec. Trial QA verified Orion 0/4, Vega 2/3 with zero blocking findings.
+prefix-dev/pixi#6756
+concept: Several names for one environment, with only the real name in the lock file [accepted: prefix-dev/pixi]
+
+# Offered 25 Dec 2026. Accepted 27 Dec. Trial QA verified Orion 0/4, Vega 3/3 with zero blocking findings.
+prefix-dev/pixi#5406
+concept: Features that extend other features, kept intact by the commands that edit the manifest [accepted: prefix-dev/pixi]
+
+# Offered 25 Dec 2026. Accepted as final 27 Dec. Trial QA verified Orion 0/4, Vega 1/1 with zero findings.
+nushell/nushell#16358
+concept: Required flags in custom command signatures, enforced for spread arguments and run as well as direct calls [accepted: nushell/nushell]
+
+# Offered 25 Dec 2026 after Nushell #17282 (300-500 lines in total, medium difficulty, no Apicurio or InvokeAI).
+nextest-rs/nextest#1456
+concept: Exclude paths from a nextest archive while a profile still inherits the includes of its parent [offered: nextest-rs/nextest]
+Orange-OpenSource/hurl#3219
+concept: A content type suffix for text parts of a multipart form, never taken from a variable's value [offered: Orange-OpenSource/hurl]
+PRQL/prql#2981
+concept: Query parameters as the count or range bounds of take, with empty ranges and consecutive takes [offered: PRQL/prql]
+# Shown to the user the same day as reserves: too easy, one package only, or design still open.
+nushell/nushell#15715
+mvdan/sh#1338
+lycheeverse/lychee#2308
+prefix-dev/pixi#4468
+# Dropped by the Scope Gate as another submission's issue or as publicly solved, 22 and 23 Dec 2026: never offer them again.
+nushell/nushell#15211
+
+# Offered 24 Dec 2026. Accepted 26 Dec. Trial QA verified Orion 0/4, Vega 1/3 with zero findings.
+gvisor/gvisor#13176
+google/gvisor#13176
+concept: PIDFD_GET namespace ioctls on pidfds with Linux's order of errors for zombies, arguments and ptrace access [accepted: google/gvisor]
+# Offered 26 Dec 2026 after Nushell #13632 (300-500 lines in total, medium difficulty, passes preferred, no Apicurio or InvokeAI).
+josdejong/mathjs#2081
+concept: Remove units made with createUnit, their aliases and base dimensions, as if they had never been created [offered: josdejong/mathjs]
+sharkdp/numbat#282
+concept: Load modules relative to the program or the importing file, each file once, without a modules path variable [offered: sharkdp/numbat]
+clap-rs/clap#5464
+concept: Positional arguments with an exact number of values followed by further positionals [offered: clap-rs/clap]
+# Killed on the live page or in git on 26 Dec 2026: never offer them again. The mirror still listed most of them as open and free.
+# An existing implementation: clap #5711 (#6405), GlueSQL #1516 (#1517), sqlx #871 (#3112, found only in git), go-mysql-server #4266
+# (#4272), jj #10540 (#10714), gVisor #16184 (#17013), #16946 (#16947), #16192 (#16251). Declined or not planned: jaq #274, Tera #1020,
+# minijinja #757, starlark-rust #134, ast-grep #2032, nushell #17603, #18767, #14870. Being worked on: nushell #17693.
+# Too small: jj #7425 (about 40 lines in one function). nushell #16164: a Member wants the http commands kept minimal.
+clap-rs/clap#5711
+gluesql/gluesql#1516
+launchbadge/sqlx#871
+transact-rs/sqlx#871
+dolthub/go-mysql-server#4266
+jj-vcs/jj#10540
+jj-vcs/jj#7425
+gvisor/gvisor#16184
+google/gvisor#16184
+gvisor/gvisor#16946
+google/gvisor#16946
+gvisor/gvisor#16192
+google/gvisor#16192
+01mf02/jaq#274
+Keats/tera#1020
+mitsuhiko/minijinja#757
+facebook/starlark-rust#134
+ast-grep/ast-grep#2032
+nushell/nushell#17603
+nushell/nushell#18767
+nushell/nushell#14870
+nushell/nushell#17693
+nushell/nushell#16164
+
+# Offered 26 Dec 2026 after gVisor #13176 (300-500 lines in total, medium difficulty, passes preferred, no Apicurio or InvokeAI).
+# gVisor #1095 was accepted on 29 Dec. Trial QA verified Orion 0/5, Vega 2/4 with zero findings.
+gvisor/gvisor#1095
+google/gvisor#1095
+concept: Accepted TCP sockets inherit the socket options set on the listener [accepted: google/gvisor]
+gvisor/gvisor#164
+google/gvisor#164
+concept: Errors and contents of /proc/PID files and links for zombie and reaped processes [offered: google/gvisor]
+mesonbuild/meson#12013
+concept: A machine file includes another machine file, equal to passing both in order [offered: mesonbuild/meson]
+osrg/gobgp#2550
+concept: BMP route monitoring of the Adj-RIB-Out of each peer, RFC 8671 [offered: osrg/gobgp]
+pypa/hatch#2032
+concept: Explain which rule put a file into the sdist or wheel or kept it out [offered: pypa/hatch]
+nextest-rs/nextest#1460
+concept: Archive includes that apply only on some platforms or for some test binaries [offered: nextest-rs/nextest]
+zizmorcore/zizmor#2525
+concept: Report the rules named in ignore comments that no longer suppress a finding [offered: zizmorcore/zizmor]
+slackhq/nebula#1445
+concept: Standby gateways of an unsafe route that carry traffic only while every active gateway is down [offered: slackhq/nebula]
+# Killed on 26 Dec 2026: never offer them again.
+# gVisor, checked one by one: a contributor said on 9 Dec that they will fix #18307. #8114 shipped. #138 is assigned. The authors of #18828, #18832, #18996,
+# #18965 and #18966 usually send the fix themselves. The others have a pull request.
+gvisor/gvisor#18307
+google/gvisor#18307
+gvisor/gvisor#8114
+google/gvisor#8114
+gvisor/gvisor#138
+google/gvisor#138
+gvisor/gvisor#18828
+google/gvisor#18828
+gvisor/gvisor#18832
+google/gvisor#18832
+gvisor/gvisor#18996
+google/gvisor#18996
+gvisor/gvisor#18965
+google/gvisor#18965
+gvisor/gvisor#18966
+google/gvisor#18966
+gvisor/gvisor#18488
+google/gvisor#18488
+gvisor/gvisor#18498
+google/gvisor#18498
+gvisor/gvisor#18467
+google/gvisor#18467
+gvisor/gvisor#18529
+google/gvisor#18529
+gvisor/gvisor#18096
+google/gvisor#18096
+gvisor/gvisor#18710
+google/gvisor#18710
+gvisor/gvisor#17088
+google/gvisor#17088
+gvisor/gvisor#505
+google/gvisor#505
+gvisor/gvisor#12319
+google/gvisor#12319
+gvisor/gvisor#13398
+google/gvisor#13398
+gvisor/gvisor#18324
+google/gvisor#18324
+gvisor/gvisor#11143
+google/gvisor#11143
+gvisor/gvisor#17877
+google/gvisor#17877
+gvisor/gvisor#16779
+google/gvisor#16779
+gvisor/gvisor#18746
+google/gvisor#18746
+gvisor/gvisor#10790
+google/gvisor#10790
+gvisor/gvisor#3124
+google/gvisor#3124
+gvisor/gvisor#14933
+google/gvisor#14933
+gvisor/gvisor#14931
+google/gvisor#14931
+gvisor/gvisor#14929
+google/gvisor#14929
+gvisor/gvisor#14917
+google/gvisor#14917
+gvisor/gvisor#14970
+google/gvisor#14970
+gvisor/gvisor#17205
+google/gvisor#17205
+gvisor/gvisor#18801
+google/gvisor#18801
+gvisor/gvisor#18802
+google/gvisor#18802
+gvisor/gvisor#18803
+google/gvisor#18803
+gvisor/gvisor#18904
+google/gvisor#18904
+gvisor/gvisor#18622
+google/gvisor#18622
+gvisor/gvisor#18301
+google/gvisor#18301
+gvisor/gvisor#5967
+google/gvisor#5967
+gvisor/gvisor#6021
+google/gvisor#6021
+gvisor/gvisor#18635
+google/gvisor#18635
+gvisor/gvisor#204
+google/gvisor#204
+gvisor/gvisor#18152
+google/gvisor#18152
+gvisor/gvisor#15013
+google/gvisor#15013
+gvisor/gvisor#18069
+google/gvisor#18069
+gvisor/gvisor#8276
+google/gvisor#8276
+# Other repositories, from one reading each. A pull request or a release has it: jj #10724 (#6634), nushell #15905 (#19643) and #13639 (#20217),
+# insta #868 (#871), biome #10066 (#13814), tantivy #3167 (#3275), coredns #5606 (#7693), containerd #14224 (#13569), go-mysql-server #3856 (#3904),
+# buildkit #2412 (#3551), caddy #5316 (#8457), gobgp #3864 and #3872 (#3876), karapace #454 (#975). Claimed: nextest #3511, jj #7826, caddy #4717,
+# gobgp #3870, litestar #4007, meson #15499, dvc #11115, copier #2119. Declined, redirected or without a design: zizmor #2507 and #2286, nextest #1889,
+# biome #12363, jj #9935 and #1111, buildkit #5671, caddy #3262 and #6135, restic #4122, #4238 and #4762, quic-go #4381, hono #4562, meson #985,
+# conan #20607, copier #2005.
+jj-vcs/jj#10724
+nushell/nushell#15905
+nushell/nushell#13639
+mitsuhiko/insta#868
+biomejs/biome#10066
+quickwit-oss/tantivy#3167
+coredns/coredns#5606
+containerd/containerd#14224
+dolthub/go-mysql-server#3856
+moby/buildkit#2412
+caddyserver/caddy#5316
+osrg/gobgp#3864
+osrg/gobgp#3872
+Aiven-Open/karapace#454
+nextest-rs/nextest#3511
+jj-vcs/jj#7826
+caddyserver/caddy#4717
+osrg/gobgp#3870
+litestar-org/litestar#4007
+mesonbuild/meson#15499
+iterative/dvc#11115
+copier-org/copier#2119
+zizmorcore/zizmor#2507
+zizmorcore/zizmor#2286
+nextest-rs/nextest#1889
+biomejs/biome#12363
+jj-vcs/jj#9935
+jj-vcs/jj#1111
+moby/buildkit#5671
+caddyserver/caddy#3262
+caddyserver/caddy#6135
+restic/restic#4122
+restic/restic#4238
+restic/restic#4762
+quic-go/quic-go#4381
+honojs/hono#4562
+mesonbuild/meson#985
+conan-io/conan#20607
+copier-org/copier#2005
+
+# Offered 26 Dec 2026 after xonsh #4020 (at least 300-500 lines in total, medium difficulty, passes preferred, no Apicurio or InvokeAI).
+rhaiscript/rhai#684
+concept: Destructuring patterns for arrays and maps in let and const, equal to the long form on both engines [offered: rhaiscript/rhai]
+pressly/goose#222
+pressly/goose#485
+concept: Run neighbouring pending migrations in one shared transaction and report only what was committed [offered: pressly/goose]
+pdm-project/pdm#2937
+concept: Shell-style output and input redirection in cmd and composite scripts on every platform [offered: pdm-project/pdm]
+# Miller #1188 was accepted on 29 Dec. Trial QA verified Orion 0/4, Vega 1/1 with nothing blocking.
+johnkerl/miller#1188
+concept: Choose the reader for each input file from its extension, with per-file separators and unflattening [accepted: johnkerl/miller]
+wntrblm/nox#409
+concept: One complete verbose log file for each session without changing the terminal or the commands [offered: wntrblm/nox]
+dynaconf/dynaconf#1303
+concept: An environment section that extends other environments, equal to selecting them together [offered: dynaconf/dynaconf]
+# Shown to the user the same day as weaker choices: too small, reserved by the owner, or no word from a maintainer.
+mgechev/revive#1534
+revive-lint/revive#1534
+harttle/liquidjs#979
+evilmartians/lefthook#1356
+# Killed on 26 Dec 2026: never offer them again. The mirror's issue lists for xonsh, tox, PDM and poethepoet were months old.
+# No commit on main for 17 months: elvish #584. An open or unmerged pull request: xonsh #6630, #5287, #5970, #6551, #5031, #6717; poethepoet #414, #457;
+# nox #62, #937, #1075, #1243, #1051, #302, #198, #1053, #669, #751; miller #173, #1353, #335, #1500; goja #748, #898, #901, #852; copier #1076, #2184, #2874;
+# lefthook #1469, #1310, #1612, #1604, #1284, #1653, #1051; goose #699, #281, #951, #1073, #1123, #254; liquidjs #1075, #1086, #1090; rq #2339; starlark-go #584, #553.
+# Declined or against the maintainer's wish: jaq #89, #254, #421, #428; liquidjs #949, #843; copier #1807; goja #652; pdm #1644; revive #885, #1000.
+elves/elvish#584
+xonsh/xonsh#6630
+xonsh/xonsh#5287
+xonsh/xonsh#5970
+xonsh/xonsh#6551
+xonsh/xonsh#5031
+xonsh/xonsh#6717
+xonsh/xonsh#6008
+nat-n/poethepoet#414
+nat-n/poethepoet#457
+wntrblm/nox#62
+wntrblm/nox#937
+wntrblm/nox#1075
+wntrblm/nox#1243
+wntrblm/nox#1051
+wntrblm/nox#302
+wntrblm/nox#198
+wntrblm/nox#1053
+wntrblm/nox#669
+wntrblm/nox#751
+johnkerl/miller#173
+johnkerl/miller#1353
+johnkerl/miller#335
+johnkerl/miller#1500
+dop251/goja#748
+dop251/goja#898
+dop251/goja#901
+dop251/goja#852
+dop251/goja#652
+copier-org/copier#1076
+copier-org/copier#2184
+copier-org/copier#2874
+copier-org/copier#1807
+evilmartians/lefthook#1469
+evilmartians/lefthook#1310
+evilmartians/lefthook#1612
+evilmartians/lefthook#1604
+evilmartians/lefthook#1284
+evilmartians/lefthook#1653
+evilmartians/lefthook#1051
+pressly/goose#699
+pressly/goose#281
+pressly/goose#951
+pressly/goose#1073
+pressly/goose#1123
+pressly/goose#254
+harttle/liquidjs#1075
+harttle/liquidjs#1086
+harttle/liquidjs#1090
+harttle/liquidjs#949
+harttle/liquidjs#843
+rq/rq#2339
+google/starlark-go#584
+google/starlark-go#553
+01mf02/jaq#89
+01mf02/jaq#254
+01mf02/jaq#421
+01mf02/jaq#428
+pdm-project/pdm#1644
+mgechev/revive#885
+mgechev/revive#1000
+
+# Offered 27 Dec 2026 after Nushell #16358 (at least 300-500 lines in total, medium difficulty, passes preferred, no Apicurio or InvokeAI).
+scons/scons#3851
+concept: Recursive double-star patterns in Glob, also for directories known only in memory or behind a variant directory [offered: scons/scons]
+nushell/nushell#15872
+concept: Unset chosen variables or start from an empty environment in with-env and load-env [offered: nushell/nushell]
+snakemake/snakemake#3938
+concept: Required environment variables per rule, checked only for rules that will run [offered: snakemake/snakemake]
+pydoit/doit#130
+concept: Limits on how many parallel tasks hold a named shared resource, taken all at once [offered: pydoit/doit]
+# Weaker, named as reserves in the same list.
+gruntwork-io/terragrunt#3823
+scons/scons#4332
+# Dropped on 27 Dec 2026: an open or old pull request does it, somebody claimed it, or the maintainers closed or declined it.
+reubeno/brush#1581
+reubeno/brush#1569
+reubeno/brush#1586
+reubeno/brush#57
+reubeno/brush#1397
+magefile/mage#152
+alecthomas/kong#441
+nteract/papermill#818
+kubernetes-sigs/kustomize#6054
+wireservice/csvkit#468
+wireservice/csvkit#151
+brianpugh/cyclopts#1034
+moonrepo/moon#2787
+moonrepo/moon#2728
+prefix-dev/pixi#4591
+robotframework/robotframework#5783
+nushell/nushell#12274
+nushell/nushell#13684
+nushell/nushell#13544
+nushell/nushell#14278
+nushell/nushell#13887
+nushell/nushell#14737
+nushell/nushell#11523
+sverweij/dependency-cruiser#763
+taiki-e/cargo-hack#264
+# Dropped on 27 Dec 2026: the repository or the change is too small for 256K tokens.
+pyinvoke/invoke#930
+pyinvoke/invoke#1006
+taiki-e/cargo-hack#280
+taiki-e/cargo-hack#251
+
+# Offered 27 Dec 2026 after Redocly CLI #970 (at least 300-500 lines in total, medium difficulty, passes preferred, no Apicurio or InvokeAI, known repositories or ones with an AGENTS.md).
+daveshanley/vacuum#1016
+concept: Let one vacuum ignore file hold the ignored paths of several specs, nested by file, beside today's flat list [offered: daveshanley/vacuum]
+streetsidesoftware/cspell#2799
+concept: Ignore named words on one line only with an in-document cspell directive [offered: streetsidesoftware/cspell]
+Redocly/redocly-cli#3272
+concept: Join OpenAPI files that share identical operations without a path conflict [offered: Redocly/redocly-cli]
+sverweij/dependency-cruiser#980
+concept: Report dependency rules whose from or to patterns match no module [offered: sverweij/dependency-cruiser]
+Redocly/redocly-cli#963
+concept: Keep a reference into a schema's own $defs when bundling instead of copying it to components [offered: Redocly/redocly-cli]
+sqlfluff/sqlfluff#2833
+concept: Set the identifier capitalisation policy separately for aliases, column aliases, CTE names and columns [offered: sqlfluff/sqlfluff]
+stylelint/stylelint#8814
+concept: Autofix needless stylelint disable comments, removing only the rule names that are not needed [offered: stylelint/stylelint]
+JamieMason/syncpack#320
+concept: Enforce shortened semver ranges such as ^1 and ~1.2 in syncpack semver groups [offered: JamieMason/syncpack]
+# Dropped on 27 Dec 2026, read live: an open pull request, a fork or existing code does it, somebody claimed it, or the maintainers have not settled the design.
+Redocly/redocly-cli#3730
+Redocly/redocly-cli#1623
+zizmorcore/zizmor#1885
+zizmorcore/zizmor#1445
+moonrepo/moon#2606
+commitizen-tools/commitizen#1347
+dotansimha/graphql-code-generator#9446
+dotansimha/graphql-code-generator#9294
+crate-ci/typos#1041
+crate-ci/typos#1664
+bufbuild/buf#3612
+lerna/lerna#3461
+# Dropped on 27 Dec 2026: the change is too small for 256K tokens.
+prefix-dev/pixi#6128
+twpayne/chezmoi#3608
+Redocly/redocly-cli#1525
+
+# Offered 28 Dec 2026 after pixi #6756 (at least 300-500 lines in total, medium difficulty, passes preferred, no Apicurio or InvokeAI, known repositories or ones with an AGENTS.md).
+Orange-OpenSource/hurl#1803
+concept: Named cookie jars per request so one Hurl file can hold several independent sessions [offered: Orange-OpenSource/hurl]
+dprint/dprint#821
+concept: Include part of another JSON file in a dprint config section, where position decides which key wins [offered: dprint/dprint]
+sqlfluff/sqlfluff#6926
+concept: Remember clean SQL files between SQLFluff runs in a cache that also covers settings, macros and version [offered: sqlfluff/sqlfluff]
+Redocly/redocly-cli#1724
+concept: Extend a different ruleset for each API description format in one Redocly config [offered: Redocly/redocly-cli]
+pulumi/pulumi#20710
+concept: Report the property changes that ignoreChanges dropped, in the summary and the detailed diff [offered: pulumi/pulumi]
+prefix-dev/pixi#4015
+concept: Export chosen pixi environments from the lock file to standalone lock files [offered: prefix-dev/pixi]
+# Weaker, named as reserves in the same list.
+Redocly/redocly-cli#2634
+snakemake/snakemake#3032
+Orange-OpenSource/hurl#1949
+EmbarkStudios/cargo-deny#863
+# Dropped on 28 Dec 2026, read live: shipped, claimed, an open or old pull request does it, or the maintainers declined it or have not settled the design.
+prefix-dev/pixi#6231
+prefix-dev/pixi#4675
+prefix-dev/pixi#2958
+prefix-dev/pixi#2846
+jj-vcs/jj#7833
+jj-vcs/jj#10379
+jj-vcs/jj#9215
+jj-vcs/jj#6359
+jj-vcs/jj#10122
+sqlfluff/sqlfluff#6603
+sqlc-dev/sqlc#3058
+sqlc-dev/sqlc#1662
+sqlc-dev/sqlc#3059
+pdm-project/pdm#3188
+pdm-project/pdm#2834
+pdm-project/pdm#2896
+pdm-project/pdm#3829
+tox-dev/tox#3497
+tox-dev/tox#2092
+tox-dev/tox#3171
+python-poetry/poetry#9925
+python-poetry/poetry#7840
+EmbarkStudios/cargo-deny#827
+Orange-OpenSource/hurl#3300
+Orange-OpenSource/hurl#2021
+snakemake/snakemake#3029
+snakemake/snakemake#1975
+twpayne/chezmoi#5288
+twpayne/chezmoi#2162
+twpayne/chezmoi#4152
+twpayne/chezmoi#4054
+kubernetes-sigs/kustomize#6329
+kubernetes-sigs/kustomize#5436
+kubernetes-sigs/kustomize#6313
+kubernetes-sigs/kustomize#6289
+kedro-org/kedro#4950
+gleam-lang/gleam#2899
+gleam-lang/gleam#4407
+gleam-lang/gleam#1488
+conan-io/conan#17583
+conan-io/conan#18259
+conan-io/conan#17607
+dprint/dprint#680
+dprint/dprint#711
+moonrepo/moon#1762
+moonrepo/moon#1770
+moonrepo/moon#1840
+Redocly/redocly-cli#1006
+Redocly/redocly-cli#1725
+Redocly/redocly-cli#2243
+Redocly/redocly-cli#1246
+Redocly/redocly-cli#2898
+xonsh/xonsh#5427
+xonsh/xonsh#5519
+conda/conda#14622
+bufbuild/buf#3731
+bufbuild/buf#3126
+bufbuild/buf#3060
+bufbuild/buf#4495
+pypa/hatch#2058
+google/osv-scanner#2205
+orval-labs/orval#4414
+nushell/nushell#15516
+nushell/nushell#16510
+atuinsh/atuin#3914
+atuinsh/atuin#3534
+stoplightio/spectral#2237
+stoplightio/spectral#2414
+ast-grep/ast-grep#2616
+# Dropped on 28 Dec 2026: the repository is on the disallowed list (run check-disallowed.sh on the whole pool before reading any issue).
+open-policy-agent/opa#6932
+open-policy-agent/opa#7097
+open-policy-agent/opa#6761
+changesets/changesets#1672
+changesets/changesets#1819
+go-task/task#1678
+go-task/task#2480
+
+# Offered 28 Dec 2026 after pixi #4569 (at least 300-500 lines in total, medium difficulty, passes preferred, no Apicurio or InvokeAI, known repositories or ones with an AGENTS.md).
+# pixi #6957 was accepted on 30 Dec. Trial QA verified Orion 0/4, Vega 1/3 with zero blocking findings.
+prefix-dev/pixi#6957
+concept: Read a pixi lock file with git conflict markers as two lock files and write one that keeps what both sides had locked [accepted: prefix-dev/pixi]
+treeverse/dvc#9754
+iterative/dvc#9754
+concept: Compare each revision with the remote its own config names in dvc status --cloud [offered: treeverse/dvc]
+yarnpkg/berry#5245
+concept: Count a workspace as changed since a commit when its resolved packages differ in yarn.lock [offered: yarnpkg/berry]
+tektoncd/pipeline#6625
+concept: Timeouts in the Pipeline definition for PipelineRuns that set none [offered: tektoncd/pipeline]
+# pixi #3556 was accepted on 30 Dec. Trial QA verified Orion 0/4, Vega 2/2 with zero findings.
+prefix-dev/pixi#3556
+concept: Take a conda environment file into the pixi manifest each time the workspace is loaded [accepted: prefix-dev/pixi]
+# Dropped on 28 Dec 2026, read live: an open pull request does it, it is done or closed, or the maintainers declined it or have not settled the design.
+googleapis/release-please#296
+googleapis/release-please#2955
+pypa/hatch#1897
+pypa/hatch#2204
+treeverse/dvc#6036
+iterative/dvc#6036
+treeverse/dvc#10122
+iterative/dvc#10122
+treeverse/dvc#9195
+iterative/dvc#9195
+treeverse/dvc#10094
+iterative/dvc#10094
+treeverse/dvc#10019
+iterative/dvc#10019
+argoproj/argo-workflows#12627
+argoproj/argo-workflows#10341
+argoproj/argo-workflows#11977
+yarnpkg/berry#6925
+yarnpkg/berry#3982
+yarnpkg/berry#7081
+runatlantis/atlantis#7081
+runatlantis/atlantis#2149
+gohugoio/hugo#10393
+gohugoio/hugo#15334
+gohugoio/hugo#11588
+nushell/nushell#10043
+nushell/nushell#7218
+nushell/nushell#12226
+conda/conda-lock#479
+conda/conda-lock#370
+conda/conda-lock#386
+crossplane/crossplane#7532
+prefix-dev/pixi#3215
+prefix-dev/pixi#1999
+prefix-dev/pixi#3432
+prefix-dev/pixi#7118
+gruntwork-io/terragrunt#5810
+tektoncd/pipeline#6313
+mesonbuild/meson#12488
+mesonbuild/meson#12332
+mesonbuild/meson#15035
+xonsh/xonsh#3207
+Redocly/redocly-cli#1403
+Redocly/redocly-cli#1253
+snakemake/snakemake#928
+jesseduffield/lazygit#3620
+evilmartians/lefthook#1647
+python-poetry/poetry#8846
+python-poetry/poetry#8891
+orhun/git-cliff#1068
+conda/conda#12136
+# Dropped on 28 Dec 2026: the change is too small for 256K tokens.
+stoplightio/spectral#2195
+argoproj/argo-workflows#11221
+yarnpkg/berry#2297
+yarnpkg/berry#3995
+GoogleContainerTools/skaffold#7053
+
+# Offered 29 Dec 2026 after Prefect #18715 (at least 300-500 lines in total, medium difficulty, passes preferred, no Apicurio or InvokeAI, the same or similar repositories or ones with an AGENTS.md).
+# Built and dropped on 30 Dec 2026: Orion solved it in 3 of 4 runs, once under 256K. Ordinary queries already had the aliases.
+dbt-labs/metricflow#1560
+concept: Aliases for the metrics and group-bys of a saved query, equal to the same query with aliases asked directly [dropped: dbt-labs/metricflow]
+PrefectHQ/prefect#23591
+concept: An idempotency key that only matches flow runs which have not finished, beside today's key that matches for ever [offered: PrefectHQ/prefect]
+unionai-oss/pandera#1837
+concept: Override strict and coerce for one validate call without changing the shared schema [offered: unionai-oss/pandera]
+meltano/meltano#8867
+concept: An allow-list of the environment variables that a plugin gets to see, like pass_env in tox [offered: meltano/meltano]
+dagster-io/dagster#33971
+concept: Filter which partitions of the other dimension count when a multi-partitioned asset maps to a single dimension [offered: dagster-io/dagster]
+# Named as reserves in the same list.
+dbt-labs/metricflow#2107
+concept: A metric that requires chosen dimensions in every query [offered: dbt-labs/metricflow]
+PrefectHQ/prefect#18788
+concept: Choose which resources prefect transfer copies, with what they depend on [offered: PrefectHQ/prefect]
+# Dropped on 29 Dec 2026, read live: an open pull request or a fork does it, it is done or closed, somebody claimed it, or the maintainers have not settled the design.
+PrefectHQ/prefect#17814
+PrefectHQ/prefect#16998
+PrefectHQ/prefect#16191
+PrefectHQ/prefect#16771
+PrefectHQ/prefect#18562
+PrefectHQ/prefect#23097
+PrefectHQ/prefect#18507
+PrefectHQ/prefect#23681
+dagster-io/dagster#29254
+dagster-io/dagster#28183
+dagster-io/dagster#33787
+dagster-io/dagster#30140
+dagster-io/dagster#34325
+SQLMesh/sqlmesh#6169
+SQLMesh/sqlmesh#5928
+SQLMesh/sqlmesh#5621
+SQLMesh/sqlmesh#5757
+meltano/meltano#8063
+meltano/meltano#9970
+meltano/meltano#8797
+meltano/meltano#8818
+copier-org/copier#1725
+copier-org/copier#2850
+copier-org/copier#2930
+commitizen-tools/commitizen#2083
+commitizen-tools/commitizen#1332
+python-semantic-release/python-semantic-release#1471
+python-semantic-release/python-semantic-release#1425
+dbt-labs/metricflow#1222
+unionai-oss/pandera#2575
+unionai-oss/pandera#1158
+mitmproxy/mitmproxy#8363
+mitmproxy/mitmproxy#8076
+go-task/task#3073
+go-task/task#2928
+go-task/task#1688
+tox-dev/tox#3414
+# Dropped on 29 Dec 2026: the change is too small for 256K tokens. For #17797 a large negative start_offset already gives the right answer.
+dagster-io/dagster#17797
+ibis-project/ibis#11099
+ibis-project/ibis#11336
+ibis-project/ibis#11366
+
+# Offered 30 Dec 2026 after pixi #3835 (at least 300-500 lines in total, medium difficulty, passes preferred, no Apicurio, InvokeAI or gVisor, repositories like pixi or ones with an AGENTS.md).
+snakemake/snakemake#4254
+concept: Mark a file so that the rule making it always runs, or runs whenever the job that wants it runs, the opposite of ancient [offered: snakemake/snakemake]
+spotify/luigi#3190
+concept: Tags on tasks and workers that decide which worker may run a task and reserve resources for it [offered: spotify/luigi]
+EmbarkStudios/cargo-deny#324
+concept: Check each target on its own dependency graph and report every problem once [offered: EmbarkStudios/cargo-deny]
+pressly/goose#472
+concept: SQL files without a version that run after every up [offered: pressly/goose]
+prefix-dev/pixi#4467
+concept: A lock file of its own for a pixi environment, named in the manifest [offered: prefix-dev/pixi]
+# Named as reserves in the same list.
+EmbarkStudios/cargo-deny#891
+concept: Layers of workspace members that must not depend on chosen crates [offered: EmbarkStudios/cargo-deny]
+j178/prek#2193
+concept: An untracked local config file laid over the shared prek config [offered: j178/prek]
+# pixi #4015 (offered 28 Dec): PR #4066 did the same and the maintainers closed it on 21 Nov 2025 ("not prepared to merge this directly into pixi").
+# Dropped on 30 Dec 2026, read live: shipped or closed, an open pull request or a claim, or the maintainers declined it or have not settled the design. The mirror still listed most of the closed ones as open.
+moonrepo/moon#1567
+moonrepo/moon#1538
+moonrepo/moon#1546
+moonrepo/moon#1966
+moonrepo/moon#1978
+moonrepo/moon#2151
+moonrepo/moon#2686
+moonrepo/moon#1618
+moonrepo/moon#2036
+moonrepo/moon#2039
+moonrepo/moon#2113
+moonrepo/moon#2535
+evilmartians/lefthook#1053
+evilmartians/lefthook#1106
+evilmartians/lefthook#785
+evilmartians/lefthook#1366
+j178/prek#431
+j178/prek#439
+j178/prek#2406
+pdm-project/pdm#2530
+pdm-project/pdm#2638
+pdm-project/pdm#2849
+tox-dev/tox#1387
+tox-dev/tox#2729
+open-telemetry/weaver#803
+open-telemetry/weaver#1667
+open-telemetry/weaver#1837
+johnkerl/miller#1075
+prefix-dev/pixi#1956
+prefix-dev/pixi#1272
+prefix-dev/pixi#1330
+snakemake/snakemake#4290
+GoogleContainerTools/skaffold#10174
+pypa/hatch#2138
+pressly/goose#374
+yarnpkg/berry#5947
+EmbarkStudios/cargo-deny#541
+EmbarkStudios/cargo-deny#662
+EmbarkStudios/cargo-deny#849
+# Dropped on 30 Dec 2026: the change is too small for 256K tokens.
+yarnpkg/berry#6979
+yarnpkg/berry#6295
+johnkerl/miller#557
+pypa/hatch#2027
+
+# Offered 30 Dec 2026 after Miller #1188 (at least 300-500 lines in total, medium difficulty, passes preferred, no Apicurio or InvokeAI, the same or similar repositories or ones with an AGENTS.md).
+twpayne/chezmoi#4733
+concept: Ignore patterns of the source directory applied to chezmoi's own special directories, although those are read before the ignore file [offered: twpayne/chezmoi]
+Redocly/redocly-cli#1575
+concept: Prefix joined component names with the file they came from, only as far as needed to be unique [offered: Redocly/redocly-cli]
+johnkerl/miller#1836
+concept: Verbs that a user defines in a Miller DSL file, with their own flags [offered: johnkerl/miller]
+argoproj/argo-workflows#11718
+concept: Default lifecycle hooks for every step of a steps template [offered: argoproj/argo-workflows]
+# Named as reserves in the same list: both are likely too easy, and xan is under the Unlicense, which is not on the licence list.
+medialab/xan#1029
+concept: Slice rows per group instead of over the whole file [offered: medialab/xan]
+pydoit/doit#151
+concept: A task names the tasks that must depend on it [offered: pydoit/doit]
+# Dropped on 30 Dec 2026, read live: shipped, an open pull request, a branch or a claim, or the maintainers declined it or have not settled the design.
+casey/just#3291
+snakemake/snakemake#499
+lycheeverse/lychee#1637
+kopia/kopia#5763
+johnkerl/miller#1651
+johnkerl/miller#1062
+johnkerl/miller#1815
+johnkerl/miller#1332
+Orange-OpenSource/hurl#2950
+xonsh/xonsh#6078
+orhun/git-cliff#572
+PrefectHQ/prefect#24424
+BurntSushi/ripgrep#1791
+copier-org/copier#1757
+crate-ci/typos#1129
+pulumi/pulumi#13176
+# Dropped on 30 Dec 2026: the change is too small for 256K tokens. Miller's readers can report bad lines and go on since #2378; an n-way join is the chain of joins that Miller already runs.
+johnkerl/miller#1297
+johnkerl/miller#523
+johnkerl/miller#711
+casey/just#2540
+# Offered 30 Dec 2026 after pixi #6940 (at least 300-500 lines in total, medium difficulty, passes preferred, no Apicurio, InvokeAI or gVisor, the same or similar repositories or ones with an AGENTS.md).
+johnkerl/miller#310
+concept: Positional field names such as $[[2]] in the field lists of verbs, resolved for each record [offered: johnkerl/miller]
+PrefectHQ/prefect#11683
+concept: Pause or suspend a flow run until a point in time, when it resumes by itself instead of failing [offered: PrefectHQ/prefect]
+copier-org/copier#750
+concept: Ask one question several times and collect the answers in a list, with a minimum and a maximum [offered: copier-org/copier]
+dagster-io/dagster#13427
+concept: Delay and backoff before the daemon launches the automatic retry of a run [offered: dagster-io/dagster]
+prefix-dev/pixi#2080
+concept: The same version of a package on every platform of a feature [offered: prefix-dev/pixi]
+# Named as a reserve in the same list: probably too short for 256K.
+knex/knex#3303
+concept: Record migrations as run or undone without running them [offered: knex/knex]
+# Dropped on 30 Dec 2026, read live: shipped, an open pull request or a volunteer, or the maintainers declined it or have not settled the design.
+# chezmoi #2298 (#4734), nushell #13403 (#19946) and #16061 (#20079) shipped. copier #751 (#2231), dvc #11050 (#11197) and #11156 (#11177) have an open pull request.
+twpayne/chezmoi#2298
+nushell/nushell#13403
+nushell/nushell#16061
+copier-org/copier#751
+copier-org/copier#2719
+treeverse/dvc#11050
+treeverse/dvc#11156
+treeverse/dvc#10241
+PrefectHQ/prefect#24106
+PrefectHQ/prefect#10211
+PrefectHQ/prefect#20662
+johnkerl/miller#2497
+prefix-dev/pixi#2236
+prefix-dev/pixi#7665
+yarnpkg/berry#4976
+# Dropped on 30 Dec 2026: the change is too small for 256K tokens.
+prefix-dev/pixi#3539
+knex/knex#6232
+Netflix/metaflow#829
+# Not usable on 30 Dec 2026: conda/rattler (487 stars) and prefix-dev/rattler-build (388) are under the 500-star gate, and oasdiff's one maintainer fixes his own issues within days.
+# Offered 30 Dec 2026 after pixi #6957 (at least 300-500 lines in total, medium difficulty, passes preferred, no Apicurio, InvokeAI or gVisor, the same or similar repositories or ones with an AGENTS.md).
+SQLMesh/sqlmesh#4996
+TobikoData/sqlmesh#4996
+concept: Model defaults for one folder of a project, between the project's defaults and the model's own values [offered: SQLMesh/sqlmesh]
+prefix-dev/pixi#4644
+concept: Mark a dependency entry so that pixi upgrade leaves it alone [offered: prefix-dev/pixi]
+gohugoio/hugo#10129
+concept: Rename files inside a module mount, equal to the site with the files renamed by hand [offered: gohugoio/hugo]
+johnkerl/miller#982
+concept: Read and write numbers with a decimal comma [offered: johnkerl/miller]
+# Dropped on 30 Dec 2026, read live: somebody has it or asked to take it in the last ten days (Prefect #10491, dlt #1980), a maintainer's plugin does it (MyST #852),
+# it exists already (Atlantis #259 since #6006, SeaORM #855 since #1693), or the maintainers said no or have not settled the design.
+PrefectHQ/prefect#10491
+PrefectHQ/prefect#15332
+dlt-hub/dlt#1980
+jupyter-book/mystmd#852
+runatlantis/atlantis#259
+SeaQL/sea-orm#855
+nushell/nushell#13738
+prefix-dev/pixi#4713
+prefix-dev/pixi#4891
+# Dropped on 30 Dec 2026: the change is too small for 256K tokens.
+EmbarkStudios/cargo-deny#563

@@ -1,0 +1,660 @@
+# platform-ledger refreshed 2026-10-30T14:03:47Z accounts=- problems=658
+KEY	STATUS	ACCOUNT	ID	LANG	TITLE	REPO	ISSUE_URL	WORDS	UPDATED
+54yyyu/zotero-mcp#494	draft	-	-	python	Index every readable attachment of an item in the semantic index	54yyyu/zotero-mcp	https://github.com/54yyyu/zotero-mcp/issues/494	379	2026-10-29
+99designs/gqlgen	draft	-	-	go	Mirror schema directories into nested resolver packages	99designs/gqlgen	-	647	2026-08-25
+99designs/gqlgen	accepted	-	-	go	Answer introspection and validation from a per-request view of the schema	99designs/gqlgen	-	698	2026-09-25
+actions/actions-runner-controller	accepted	-	-	go	Age out the listener's statistics-derived metrics and track in-flight jobs	actions/actions-runner-controller	-	369	2026-09-09
+actions/actions-runner-controller#2562	draft	-	-	go	Apply runner pod labels and annotations that follow the runner's job state	actions/actions-runner-controller	https://github.com/actions/actions-runner-controller/issues/2562	980	2026-08-27
+actions/actions-runner-controller#2562	draft	-	-	go	-	actions/actions-runner-controller	https://github.com/actions/actions-runner-controller/issues/2562	0	2026-08-20
+actix/actix-web	draft	-	-	rust	Return early HTTP responses while awc is still sending the request body	actix/actix-web	-	376	2026-10-30
+actix/actix-web	draft	-	-	rust	WebSockets over HTTP/2 (RFC 8441 extended CONNECT) for actix-http, actix-web and awc	actix/actix-web	-	764	2026-09-25
+adguardteam/dnsproxy	draft	-	-	go	Discover and answer designated encrypted resolvers (RFC 9462 DDR)	adguardteam/dnsproxy	-	247	2026-10-24
+adguardteam/dnsproxy#332	draft	-	-	go	Oblivious DNS over HTTPS client upstream	adguardteam/dnsproxy	https://github.com/AdguardTeam/dnsproxy/issues/332	440	2026-10-27
+adguardteam/dnsproxy#354	draft	-	-	go	Do not forward an upstream failure answer while another upstream can answer	adguardteam/dnsproxy	https://github.com/AdguardTeam/dnsproxy/issues/354	787	2026-09-14
+agricidaniel/claude-obsidian	draft	-	-	python	Convergent three-way merge for vault Markdown pages	agricidaniel/claude-obsidian	-	367	2026-09-08
+agronholm/apscheduler#265	draft	-	-	python	[DEAD] Schedules that carry state from one run to the next	agronholm/apscheduler	https://github.com/agronholm/apscheduler/issues/265	433	2026-10-21
+agronholm/typeguard#84	draft	-	-	python	Compare callable and protocol method annotations when checking against Callable and Protocol	agronholm/typeguard	https://github.com/agronholm/typeguard/issues/84	381	2026-10-19
+aio-libs/aiokafka	draft	-	-	python	Detect log truncation in AIOKafkaConsumer through leader epochs	aio-libs/aiokafka	-	385	2026-10-29
+aipotheosis-labs/aci	accepted	-	-	typescript	Multimodal Inputs in the ACI Playground	aipotheosis-labs/aci	-	509	2026-07-30
+alecthomas/participle	draft	-	-	-	Untitled problem draft	alecthomas/participle	-	0	2026-08-20
+alexandergrooff/mermaid-ascii	draft	-	-	go	Route flowchart edges around the edges already drawn	alexandergrooff/mermaid-ascii	-	443	2026-10-14
+algesten/str0m	draft	-	-	rust	Send FlexFEC-03 repair packets for outgoing video	algesten/str0m	-	348	2026-10-26
+algesten/str0m#1026	draft	-	-	rust	Recover lost video packets from FlexFEC-03 repair packets	algesten/str0m	https://github.com/algesten/str0m/pull/1026	580	2026-09-23
+algorithmicsuperintelligence/openevolve#468	accepted	-	-	python	AlphaEvolve compatibility layer	algorithmicsuperintelligence/openevolve	https://github.com/algorithmicsuperintelligence/openevolve/issues/468	877	2026-08-15
+alicebob/miniredis	accepted	-	-	go	Add policy-aware stream acknowledgement and deletion	alicebob/miniredis	-	271	2026-08-17
+alicebob/miniredis	accepted	-	-	go	Add Bloom filter commands with layered growth and exact membership	alicebob/miniredis	-	632	2026-09-25
+alicebob/miniredis#397	draft	-	-	go	[DEAD] Scale Bloom filters across layers and round-trip them through chunked dumps	alicebob/miniredis	https://github.com/alicebob/miniredis/issues/397	610	2026-10-21
+alicebob/miniredis#428	draft	-	-	go	[DEAD] Add multi-key and blocking sorted-set pop commands	alicebob/miniredis	https://github.com/alicebob/miniredis/issues/428	235	2026-10-21
+anchore/grype	draft	-	-	go	Match package version ranges against vulnerability constraints by overlap	anchore/grype	-	886	2026-09-04
+anchore/grype	finalizing_review	-	-	go	Respect NVD configuration platforms when matching by CPE	anchore/grype	-	327	2026-10-29
+anchore/grype#3023	draft	-	-	go	Match range package versions against vulnerability ranges	anchore/grype	https://github.com/anchore/grype/issues/3023	599	2026-09-25
+anchore/grype#3023	accepted	-	-	go	Match packages whose version is a range	anchore/grype	https://github.com/anchore/grype/issues/3023	700	2026-09-25
+antchfx/xpath#108	draft	-	-	go	[DEAD] Evaluate function calls and parenthesized expressions as path steps	antchfx/xpath	https://github.com/antchfx/xpath/issues/108	554	2026-10-21
+apache/burr#67	accepted	-	-	python	Opt-in graph checks for state flow and types	apache/burr	https://github.com/apache/burr/issues/67	344	2026-10-13
+apache/datafusion-sqlparser-rs	draft	-	-	rust	Parse structured PL/pgSQL function bodies in CREATE FUNCTION	apache/datafusion-sqlparser-rs	-	699	2026-07-24
+apache/devlake#8941	accepted	-	-	go	Historical Project-Level SonarQube Metrics	apache/devlake	https://github.com/apache/devlake/issues/8941	354	2026-06-24
+apache/dubbo-go	accepted	-	-	go	OpenTelemetry RPC Diagnostics	apache/dubbo-go	-	505	2026-08-06
+apache/incubator-devlake	accepted	-	-	go	Cross-Provider CI/CD Queue Timing Normalization	apache/incubator-devlake	-	228	2026-06-02
+apache/incubator-devlake	draft	-	-	go	GitHub Actions job queue duration via REST job detail	apache/incubator-devlake	-	285	2026-05-19
+apache/sedona-db#800	draft	-	-	rust	[DEAD] Partition antimeridian-crossing geography boxes in the out-of-core spatial join	apache/sedona-db	https://github.com/apache/sedona-db/issues/800	235	2026-10-24
+apiflask/apiflask	accepted	-	-	python	Multiple OpenAPI documents for blueprint groups	apiflask/apiflask	-	484	2026-08-02
+apple/coremltools#958	accepted	-	-	python	Lower the LU family of torch.linalg for runtime matrices	apple/coremltools	https://github.com/apple/coremltools/issues/958	223	2026-10-16
+aptly-dev/aptly#1321	accepted	-	-	go	Publish merged index difference files for changed Packages and Sources indexes	aptly-dev/aptly	https://github.com/aptly-dev/aptly/issues/1321	515	2026-09-28
+argoproj/argo-cd	draft	-	-	go	Record interactive exec terminal sessions	argoproj/argo-cd	-	439	2026-07-02
+argoproj/argo-rollouts	accepted	-	-	go	Canary traffic-router plugins must be able to delay ReplicaSet scale-down	argoproj/argo-rollouts	-	103	2026-06-26
+argoproj/argo-rollouts#4565	accepted	-	-	go	Multi-Deployment workload references for Rollouts	argoproj/argo-rollouts	https://github.com/argoproj/argo-rollouts/issues/4565	205	2026-06-10
+ariga/atlas	draft	-	-	go	Rebuild foreign keys that depend on keys a migration drops or rebuilds	ariga/atlas	-	501	2026-09-25
+arkworks-rs/algebra#731	draft	-	-	rust	[DEAD] Evaluation domains over several small subgroup bases	arkworks-rs/algebra	https://github.com/arkworks-rs/algebra/issues/731	181	2026-10-24
+asdf-format/asdf#2026	draft	-	-	python	Read sections of lazily loaded arrays without loading whole blocks	asdf-format/asdf	https://github.com/asdf-format/asdf/issues/2026	361	2026-10-13
+astral-sh/ty#2810	accepted	-	-	rust	Report TypedDict subscript reads of keys that may be missing	astral-sh/ruff	https://github.com/astral-sh/ty/issues/2810	847	2026-09-23
+asyncfuncai/deepwiki-open#342	draft	-	-	python	Pause and resume wiki generation from saved pages and embeddings	asyncfuncai/deepwiki-open	https://github.com/AsyncFuncAI/deepwiki-open/issues/342	273	2026-10-03
+asyncfuncai/deepwiki-open#468	accepted	-	-	python	Size embedding requests by token budget and recover from refused batches	asyncfuncai/deepwiki-open	https://github.com/AsyncFuncAI/deepwiki-open/issues/468	829	2026-09-23
+authzed/spicedb#3131	draft	-	-	go	Constraint-based ordering for query plan optimizer registration	authzed/spicedb	https://github.com/authzed/spicedb/issues/3131	585	2026-08-29
+automatic-ripping-machine/automatic-ripping-machine	accepted	-	-	python	Series episode assignment with atomic post-delivery rename	automatic-ripping-machine/automatic-ripping-machine	-	698	2026-07-26
+awalterschulze/goderive	draft	-	-	go	A diff plugin that generates structural-diff functions	awalterschulze/goderive	-	187	2026-10-27
+aws/aws-sam-cli#3819	finalizing_review	-	-	python	Follow a Go function's local imports when watching and caching builds	aws/aws-sam-cli	https://github.com/aws/aws-sam-cli/issues/3819	214	2026-10-30
+aws/aws-toolkit-vscode#6349	accepted	-	-	typescript	Editable CDK state machine definitions for local Step Functions workflow tooling	aws/aws-toolkit-vscode	https://github.com/aws/aws-toolkit-vscode/issues/6349	697	2026-08-20
+aws/chalice#810	accepted	-	-	python	Follow chalicelib imports when generating an app's IAM policy	aws/chalice	https://github.com/aws/chalice/issues/810	641	2026-09-07
+aws/karpenter-provider-aws	accepted	-	-	go	Pace batched EC2 fleet launches with an adaptive launch window	aws/karpenter-provider-aws	-	653	2026-09-16
+aws/s2n-quic	draft	-	-	rust	Address validation tokens for future connections (NEW_TOKEN)	aws/s2n-quic	-	350	2026-10-29
+aws/s2n-quic	draft	-	-	rust	Issue NEW_TOKEN address-validation tokens from the default provider and reuse them on the client	aws/s2n-quic	-	380	2026-10-19
+awslabs/mcp#4123	accepted	-	-	python	Structured error details and caller-supplied AWS clients in the Data Processing MCP server	awslabs/mcp	https://github.com/awslabs/mcp/issues/4123	761	2026-08-16
+azure-samples/azure-search-openai-demo	draft	-	-	python	Automatic retrieval count that fits documents to the model context window	azure-samples/azure-search-openai-demo	-	875	2026-09-03
+babel/babel	accepted	-	-	typescript	Preserve native evaluation order and single property reads for nested object rest	babel/babel	-	872	2026-09-26
+bazel-contrib/buildtools	draft	-	-	go	[archive] Resolve every identifier to its binding once per file and drive the name checks from it	bazel-contrib/buildtools	-	294	2026-10-22
+beetbox/beets#2981	accepted	-	-	python	Let poorly matched files stay unmatched when tagging an album	beetbox/beets	https://github.com/beetbox/beets/issues/2981	397	2026-09-14
+beeware/toga	accepted	-	-	python	Lay out Pack children on a grid with sparse placement and flexible tracks	beeware/toga	-	246	2026-10-22
+benjamine/jsondiffpatch#39	draft	-	-	typescript	Compose two consecutive deltas into one, reporting every conflict	benjamine/jsondiffpatch	https://github.com/benjamine/jsondiffpatch/issues/39	540	2026-09-23
+benjamine/jsondiffpatch#39	draft	-	-	typescript	[DEAD] Squash two consecutive deltas into one with compose	benjamine/jsondiffpatch	https://github.com/benjamine/jsondiffpatch/issues/39	381	2026-10-21
+bentoml/bentoml	draft	-	-	python	OpenTelemetry log export for BentoML server and CLI logs	bentoml/bentoml	-	972	2026-08-30
+biomejs/biome	draft	-	-	rust	repo probe: biome	biomejs/biome	-	10	2026-10-15
+biomejs/gritql#251	draft	-	-	rust	Bind spread metavariables to a name and reuse them in rewrites	biomejs/gritql	https://github.com/biomejs/gritql/issues/251	321	2026-10-20
+biomejs/gritql#623	draft	-	-	rust	[DEAD] Match runs of adjacent statements as one unit	biomejs/gritql	https://github.com/biomejs/gritql/issues/623	206	2026-10-24
+biomejs/gritql#623	draft	-	-	rust	[DEAD] Match multi-statement snippets against runs of adjacent statements	biomejs/gritql	https://github.com/biomejs/gritql/issues/623	319	2026-10-21
+bitcart/bitcart	draft	-	-	python	Ask for the amount still due in payment URLs	bitcart/bitcart	-	420	2026-10-28
+blaizzy/mlx-audio#720	accepted	-	-	python	Streaming and voice cloning for TTS continuous batch sessions	blaizzy/mlx-audio	https://github.com/Blaizzy/mlx-audio/issues/720	978	2026-08-31
+bojand/ghz	accepted	-	-	go	Support round-robin metadata sets for outgoing requests	bojand/ghz	-	593	2026-06-15
+bottlepy/bottle	accepted	-	-	python	Bind routes to host names	bottlepy/bottle	-	987	2026-09-13
+bottlepy/bottle#855	draft	-	-	python	Keep non-ASCII letters in uploaded file names	bottlepy/bottle	https://github.com/bottlepy/bottle/issues/855	242	2026-10-26
+bufbuild/buf	draft	-	-	go	Breaking change rule for protovalidate annotations that weaken a field's guarantees	bufbuild/buf	-	188	2026-10-27
+buildpacks/pack	accepted	-	-	go	Validate and expand a builder's detection order	buildpacks/pack	-	956	2026-09-18
+camelot-dev/camelot	accepted	-	-	python	Flag or drop struck-through text in extracted table cells	camelot-dev/camelot	-	506	2026-10-15
+carapace-sh/carapace#850	draft	-	-	go	Preserve inner word boundaries in nested Action.Split completions	carapace-sh/carapace	https://github.com/carapace-sh/carapace/issues/850	191	2026-08-24
+carlos7ags/folio#480	draft	-	-	go	Page breaks honour orphans, widows and headings	carlos7ags/folio	https://github.com/carlos7ags/folio/issues/480	215	2026-10-28
+carlos7ags/folio#480	draft	-	-	go	Page breaks honour orphans, widows and headings	carlos7ags/folio	https://github.com/carlos7ags/folio/issues/480	193	2026-10-28
+cartography-cncf/cartography	accepted	-	-	python	Represent S3 bucket policy and ACL permissions as principal-to-bucket relationships	cartography-cncf/cartography	-	482	2026-07-01
+cartography-cncf/cartography	accepted	-	-	python	Gate Azure compute exposure on route table evidence and firewall policy rules	cartography-cncf/cartography	-	566	2026-08-05
+cel-expr/cel-go	accepted	-	-	go	Unused Variable Diagnostics for CEL-Go Policies	cel-expr/cel-go	-	220	2026-07-27
+cerbos/cerbos#2366	draft	-	-	go	[DEAD] Reject policy condition attribute references that are unsatisfiable under the declared schemas	cerbos/cerbos	https://github.com/cerbos/cerbos/issues/2366	565	2026-10-21
+cespare/reflex	draft	-	-	go	Skip watching directories below which no reflex pattern can match	cespare/reflex	-	383	2026-10-14
+chaisql/chai#467	draft	-	-	go	Plan index ranges from every comparison and OR branch on a column	chaisql/chai	https://github.com/chaisql/chai/issues/467	597	2026-09-23
+chaos-mesh/chaos-mesh#1460	accepted	-	-	go	Progressive stress levels for StressChaos experiments	chaos-mesh/chaos-mesh	https://github.com/chaos-mesh/chaos-mesh/issues/1460	951	2026-08-24
+chaos-mesh/chaos-mesh#3634	accepted	-	-	go	Combine traffic-control rules whose target addresses overlap	chaos-mesh/chaos-mesh	https://github.com/chaos-mesh/chaos-mesh/issues/3634	476	2026-09-14
+charmbracelet/lipgloss#56	draft	-	-	go	[DEAD] Grid layout with fixed, content and fractional tracks	charmbracelet/lipgloss	https://github.com/charmbracelet/lipgloss/issues/56	552	2026-10-21
+chrismaltby/gb-studio#1667	accepted	-	-	typescript	Pack automatic background palettes into the fewest palettes, reusing the UI palette	chrismaltby/gb-studio	https://github.com/chrismaltby/gb-studio/issues/1667	308	2026-10-23
+cloudflare/cloudflared	draft	-	-	go	Serve both edge address families at once with edge-ip-version dual	cloudflare/cloudflared	-	390	2026-09-13
+cloudflare/cloudflared#1141	accepted	-	-	go	Add a dual-stack edge-ip-version mode with per-family fallback and recovery	cloudflare/cloudflared	https://github.com/cloudflare/cloudflared/issues/1141	444	2026-09-08
+cloudflare/cloudflared#725	accepted	-	-	go	Rotate an ingress rule across replica origins and evict the failing ones	cloudflare/cloudflared	https://github.com/cloudflare/cloudflared/issues/725	827	2026-09-18
+colinhacks/zod	accepted	-	-	typescript	Plugin System for Extending Zod Namespace	colinhacks/zod	-	86	2025-12-20
+colinhacks/zod	accepted	-	-	typescript	Descriptive Character-Level String Validation for Zod	colinhacks/zod	-	79	2025-12-17
+concourse/concourse#313	draft	-	-	go	[DEAD] Let a get step's passed constraint offer alternative routes	concourse/concourse	https://github.com/concourse/concourse/issues/313	557	2026-10-21
+containerd/nerdctl	accepted	-	-	go	Attestation-preserving platform reduction for image indexes	containerd/nerdctl	-	296	2026-09-08
+corazawaf/coraza	accepted	-	-	go	Opt-In Depth-First Evaluation for Chained SecRule Directives	corazawaf/coraza	-	211	2026-08-02
+corazawaf/coraza	draft	-	-	-	Untitled problem draft	corazawaf/coraza	-	0	2026-08-24
+corazawaf/coraza#1607	draft	-	-	go	Encrypt selected response audit log parts with a P-256 recipient key	corazawaf/coraza	https://github.com/corazawaf/coraza/issues/1607	462	2026-08-25
+corazawaf/coraza#1687	accepted	-	-	go	Populate the declared MULTIPART_* layout flags from the raw multipart body	corazawaf/coraza	https://github.com/corazawaf/coraza/issues/1687	859	2026-09-23
+coredns/coredns	draft	-	-	go	[archive] Support DNS Cookies as a server and when forwarding	coredns/coredns	-	387	2026-10-22
+coredns/coredns	draft	-	-	go	[archive] Incremental zone transfers served from zone history	coredns/coredns	-	287	2026-10-24
+coredns/coredns#4830	draft	-	-	go	Serve and fetch incremental zone transfers in the file and secondary plugins	coredns/coredns	https://github.com/coredns/coredns/issues/4830	590	2026-09-23
+coredns/coredns#4830	draft	-	-	go	[DEAD] Answer and apply incremental zone transfers from remembered zone versions	coredns/coredns	https://github.com/coredns/coredns/issues/4830	386	2026-10-21
+coredns/coredns#6187	draft	-	-	go	[DEAD] Answer DNS cookies as a server and send them to upstreams	coredns/coredns	https://github.com/coredns/coredns/issues/6187	598	2026-10-21
+coroot/coroot#535	accepted	-	-	go	Kafka consumer lag SLO	coroot/coroot	https://github.com/coroot/coroot/issues/535	991	2026-08-25
+crossplane/crossplane	accepted	-	-	go	Resolve composition function endpoints from EndpointSlices	crossplane/crossplane	-	488	2026-09-04
+crossplane/crossplane#4837	accepted	-	-	go	Retain a bounded number of unused CompositionRevisions	crossplane/crossplane	https://github.com/crossplane/crossplane/issues/4837	545	2026-09-08
+crossplane/crossplane#4837	draft	-	-	go	ABANDONED duplicate - use -	crossplane/crossplane	https://github.com/crossplane/crossplane/issues/4837	391	2026-09-04
+crowdsecurity/crowdsec	accepted	-	-	go	Leave only what the central API still serves after a pull	crowdsecurity/crowdsec	-	720	2026-09-04
+cue-lang/cue	draft	-	-	go	encoding/yaml: import anchors and aliases as CUE references instead of expanding them	cue-lang/cue	-	197	2026-10-23
+cue-lang/cue#4084	accepted	-	-	go	Serve external modules from invoker-provided local directories	cue-lang/cue	https://github.com/cue-lang/cue/issues/4084	734	2026-08-25
+cuthbertlab/music21	draft	-	-	python	Divide over-wide one-staff braille measures and write keyboard measure repeats per hand	cuthbertlab/music21	-	350	2026-10-14
+cvat-ai/cvat	accepted	-	-	python	Merge duplicate annotations of every shape type across overlapping task segments	cvat-ai/cvat	-	882	2026-09-18
+cvat-ai/cvat#5634	accepted	-	-	python	Shape similarity for annotation merging across overlapping segments	cvat-ai/cvat	https://github.com/cvat-ai/cvat/issues/5634	461	2026-09-14
+cwendt94/espn-api#524	finalizing_review	-	-	python	Map matchup periods to their game days for categories leagues	cwendt94/espn-api	https://github.com/cwendt94/espn-api/issues/524	374	2026-10-29
+dagger/dagger	accepted	-	-	go	Stable argument name derivation and exact flag binding for module functions	dagger/dagger	-	737	2026-09-18
+datadog/dd-trace-go#2711	accepted	-	-	go	Database Monitoring propagation for the pgx PostgreSQL integration	datadog/dd-trace-go	https://github.com/DataDog/dd-trace-go/issues/2711	582	2026-08-20
+dataelement/bisheng	draft	-	-	python	Converging workflow nodes wait only for the branches that actually run	dataelement/bisheng	-	721	2026-09-18
+datazip-inc/olake#1200	accepted	-	-	go	Apply MySQL DDL to cached binlog column metadata in stream order instead of dropping every table	datazip-inc/olake	https://github.com/datazip-inc/olake/issues/1200	379	2026-10-03
+dave/dst#45	draft	-	-	go	Restore repeated imports of one package path with scope-aware names	dave/dst	https://github.com/dave/dst/issues/45	819	2026-09-30
+daveshanley/vacuum	draft	-	-	go	[DEAD] Bundle AsyncAPI 3 documents, filing each shared part by where it is referenced	daveshanley/vacuum	-	596	2026-10-21
+davidhalter/jedi	draft	-	-	python	Type parameter lists infer and scope like their TypeVar and Generic spelling	davidhalter/jedi	-	326	2026-10-29
+davidhalter/jedi#1812	accepted	-	-	python	Derive call signatures through ParamSpec and Concatenate	davidhalter/jedi	https://github.com/davidhalter/jedi/issues/1812	756	2026-09-25
+deepchem/deepchem	accepted	-	-	python	Rebuild RDKit molecules from MolGraphConvFeaturizer graphs	deepchem/deepchem	-	924	2026-09-13
+deepchem/deepchem#2348	draft	-	-	python	[DEAD] Resume a featurization run from the shards it already wrote	deepchem/deepchem	https://github.com/deepchem/deepchem/issues/2348	499	2026-10-21
+delta-io/delta-rs	draft	-	-	rust	Kernel Delta Scan Physical Plan Roundtrip Parity	delta-io/delta-rs	-	333	2026-04-23
+denizsafak/abogen	accepted	-	-	python	Audio-aligned highlighted subtitle timing	denizsafak/abogen	-	675	2026-07-01
+dexidp/dex#2872	draft	-	-	go	Sender-constrained access tokens with proof-of-possession at the token and userinfo endpoints	dexidp/dex	https://github.com/dexidp/dex/issues/2872	499	2026-09-10
+dgraph-io/badger	draft	-	-	go	Active TTL Expiration Management System for BadgerDB	dgraph-io/badger	-	262	2026-08-06
+diesel-rs/diesel#3674	accepted	-	-	rust	Run pg_dump-style COPY FROM STDIN scripts through PgConnection::batch_execute	diesel-rs/diesel	https://github.com/diesel-rs/diesel/issues/3674	660	2026-09-26
+distribution/distribution#4939	accepted	-	-	go	Garbage collection keeps live blobs and links per repository	distribution/distribution	https://github.com/distribution/distribution/issues/4939	298	2026-09-08
+django-components/django-components	accepted	-	-	python	Opt-in scoped CSS extension with slot-aware HTML scoping	django-components/django-components	-	597	2026-09-28
+dlt-hub/dlt	draft	-	-	python	scd2 validity boundaries from a column in the source data	dlt-hub/dlt	-	530	2026-09-19
+dlvhdr/gh-dash#297	accepted	-	-	go	Serve one dashboard section from several GitHub searches at once	dlvhdr/gh-dash	https://github.com/dlvhdr/gh-dash/issues/297	619	2026-09-25
+dnscontrol/dnscontrol	accepted	-	-	go	Selectable preview/push diff output formats (`--diff-format`)	dnscontrol/dnscontrol	-	640	2026-06-20
+docker/buildx	draft	-	-	go	Bake check cross-file target dependency parity	docker/buildx	-	215	2026-04-20
+dolthub/doltgresql#2859	draft	-	-	go	nt4range and int8range range types	dolthub/doltgresql	https://github.com/dolthub/doltgresql/issues/2859	150	2026-10-29
+dolthub/doltgresql#3236	accepted	-	-	go	LISTEN, NOTIFY, UNLISTEN and pg_notify with transaction-coupled delivery	dolthub/doltgresql	https://github.com/dolthub/doltgresql/issues/3236	761	2026-09-27
+dolthub/doltgresql#3526	draft	-	-	go	Trap errors in PL/pgSQL blocks with EXCEPTION handlers	dolthub/doltgresql	https://github.com/dolthub/doltgresql/issues/3526	301	2026-10-26
+dolthub/go-mysql-server	draft	-	-	go	eligibility probe dolthub_go-mysql-server	dolthub/go-mysql-server	-	0	2026-09-09
+dominikh/go-tools	draft	-	-	go	[DEAD] Escape analysis for non-escaping heap allocations in go/ir	dominikh/go-tools	-	374	2026-10-21
+dominikh/go-tools	draft	-	-	go	Track side effects apart from purity so SA4017 sees through pointers	dominikh/go-tools	-	381	2026-10-06
+dominikh/go-tools	accepted	-	-	go	SA5007: flag mutually recursive functions	dominikh/go-tools	-	292	2026-09-09
+dominikh/go-tools#1052	accepted	-	-	go	Report overwritten assignments to named results and field-assigned locals	dominikh/go-tools	https://github.com/dominikh/go-tools/issues/1052	946	2026-09-18
+dominikh/go-tools#1668	draft	-	-	go	Report nil map writes through fields, array elements and entries of created maps	dominikh/go-tools	https://github.com/dominikh/go-tools/issues/1668	378	2026-10-02
+dominikh/go-tools#827	draft	-	-	go	Flag response header changes made after the response is committed	dominikh/go-tools	https://github.com/dominikh/go-tools/issues/827	477	2026-09-28
+dominikh/go-tools#902	accepted	-	-	go	Flag conditions that earlier conditions of an if chain or untagged switch rule out	dominikh/go-tools	https://github.com/dominikh/go-tools/issues/902	686	2026-09-27
+dop251/goja	draft	-	-	go	[archive] Run async generator functions with queued requests and yield* delegation	dop251/goja	-	361	2026-10-22
+dop251/goja#498	accepted	-	-	go	Shared memory between runtimes	dop251/goja	https://github.com/dop251/goja/issues/498	833	2026-09-29
+dottxt-ai/outlines	accepted	-	-	python	Gate structured output on an end-of-thinking marker spread across tokens	dottxt-ai/outlines	-	541	2026-09-18
+dundee/gdu#423	draft	-	-	go	ARCHIVED	dundee/gdu	https://github.com/dundee/gdu/issues/423	617	2026-08-13
+dundee/gdu#423	accepted	-	-	go	Scan several directories in one gdu run	dundee/gdu	https://github.com/dundee/gdu/issues/423	644	2026-08-15
+dundee/gdu#439	accepted	-	-	go	Deterministic per-directory hard-link accounting	dundee/gdu	https://github.com/dundee/gdu/issues/439	385	2026-09-09
+dundee/gdu#439	draft	-	-	go	Hard link accounting changes between identical scans	dundee/gdu	https://github.com/dundee/gdu/issues/439	315	2026-09-07
+earth-mover/icechunk	accepted	-	-	rust	Add selective snapshot expiration, previews, and retained GC roots	earth-mover/icechunk	-	294	2026-08-10
+eclipse-langium/langium	draft	-	-	typescript	[DEAD] Override parser rules from imported grammars	eclipse-langium/langium	-	225	2026-10-24
+eclipse-langium/langium#1953	draft	-	-	typescript	[DEAD] Offer only the guard-enabled alternatives in completion and parser errors	eclipse-langium/langium	https://github.com/eclipse-langium/langium/issues/1953	164	2026-10-24
+eclipse-langium/langium#284	accepted	-	-	typescript	Warn about terminal rules that the lexer can never produce	eclipse-langium/langium	https://github.com/eclipse-langium/langium/issues/284	251	2026-10-12
+egraphs-good/egg#350	accepted	-	-	rust	Proofs for rewrite conditions in egg explanations	egraphs-good/egg	https://github.com/egraphs-good/egg/issues/350	849	2026-09-24
+eleutherai/lm-evaluation-harness	accepted	-	-	python	Score every repeated generation and combine the scores per metric	eleutherai/lm-evaluation-harness	-	842	2026-09-27
+emiago/sipgo	draft	-	-	go	[archive] Send and acknowledge reliable provisional responses in dialog sessions	emiago/sipgo	-	304	2026-10-24
+emmyluals/emmylua-analyzer-rust	finalizing_review	-	-	rust	Report equality comparisons against literals that can never match	emmyluals/emmylua-analyzer-rust	-	285	2026-10-24
+emqx/mqttx	draft	-	-	typescript	Lossless Payload Format Conversion with Decimal and ASCII Views	emqx/mqttx	-	173	2026-07-23
+emqx/mqttx	accepted	-	-	typescript	Lossless Payload Format Conversion with Decimal and ASCII Views	emqx/mqttx	-	173	2026-06-26
+entireio/cli	accepted	-	-	go	Add `entire mark`: a session annotation layer recorded onto checkpoints	entireio/cli	-	596	2026-08-09
+envoyproxy/gateway	finalizing_review	-	-	go	Top-level exclusions for BackendTrafficPolicy rate limits	envoyproxy/gateway	-	306	2026-10-26
+estrellaxd/auto_bangumi#1108	draft	-	-	python	Preserve Mixed-Script Release Titles with Unicode-Aware Resolution	estrellaxd/auto_bangumi	https://github.com/EstrellaXD/Auto_Bangumi/issues/1108	363	2026-10-09
+ethereum-optimism/optimism	accepted	-	-	go	Retain and retry undecided Holocene span batches in derivation	ethereum-optimism/optimism	-	489	2026-08-28
+evanw/esbuild	draft	-	-	go	esbuild: TypeScript 5 enum constant variables and namespace members fold into enum values	evanw/esbuild	-	240	2026-10-15
+evcc-io/evcc	accepted	-	-	go	Battery grid charge planning for a target soc by a target time	evcc-io/evcc	-	487	2026-08-27
+evidence-dev/evidence#1558	draft	-	-	javascript	Support DuckDB nested data types (list, struct, map) end to end	evidence-dev/evidence	https://github.com/evidence-dev/evidence/issues/1558	502	2026-08-13
+f1bonacc1/process-compose	draft	-	-	go	Cap how many processes launch at once with startup limits	f1bonacc1/process-compose	-	385	2026-10-14
+falconry/falcon	accepted	-	-	python	Native OpenTelemetry HTTP Tracing	falconry/falcon	-	158	2026-07-24
+fern-api/fern	draft	-	-	typescript	Support OpenAPI 3.2 documents in the OpenAPI importer	fern-api/fern	-	252	2026-08-03
+fission/fission	accepted	-	-	go	Exact, self-healing active-request accounting in the executor pool cache	fission/fission	-	624	2026-08-31
+fission/fission#1827	draft	-	-	go	[DEAD] Give topic deliveries CloudEvents attributes that survive the response round trip	fission/fission	https://github.com/fission/fission/issues/1827	712	2026-10-21
+fonttools/fonttools	draft	-	-	python	Read and write version 1 name tables with language tags	fonttools/fonttools	-	362	2026-10-30
+fonttools/fonttools#3558	accepted	-	-	python	Flatten seac glyphs in CFF fonts for subsetting, CFF2 conversion and variable-font builds	fonttools/fonttools	https://github.com/fonttools/fonttools/issues/3558	545	2026-09-24
+fuellabs/sway	draft	-	-	rust	Warn about unreachable or-pattern alternatives in match arms	fuellabs/sway	-	289	2026-10-25
+fullcalendar/fullcalendar	accepted	-	-	typescript	Time-grid views: extra time zone axes and a choice of axis side	fullcalendar/fullcalendar	-	252	2026-10-14
+fxamacker/cbor#268	draft	-	-	go	[DEAD] Decode and emit string references inside tag 256 namespaces	fxamacker/cbor	https://github.com/fxamacker/cbor/issues/268	534	2026-10-21
+genjidb/genji	accepted	-	-	go	Add JOIN support to the SELECT statement so a single query can combine rows from more than one table.	genjidb/genji	-	449	2026-06-24
+gentleman-programming/engram	draft	-	-	go	Add observation payload validation and quarantine routing to the mutation-push endpoint	gentleman-programming/engram	-	285	2026-06-23
+gentleman-programming/engram#587	accepted	-	-	go	Fork a project's memory into a separate data dir and merge it back without losing edits	gentleman-programming/engram	https://github.com/Gentleman-Programming/engram/issues/587	642	2026-08-12
+gentleman-programming/gentle-ai#4107	draft	-	-	go	Rename-aware changed-line accounting for review candidates	gentleman-programming/gentle-ai	https://github.com/Gentleman-Programming/gentle-ai/issues/4107	520	2026-09-07
+gfx-rs/wgpu	finalizing_review	-	-	rust	naga: skip index bounds checks proven in range	gfx-rs/wgpu	-	358	2026-10-25
+gfx-rs/wgpu#4343	accepted	-	-	rust	Support row_major and column_major matrix layouts in the naga GLSL front end	gfx-rs/wgpu	https://github.com/gfx-rs/wgpu/issues/4343	520	2026-09-25
+git-lfs/git-lfs	draft	-	-	go	Upload LFS objects with the multipart transfer mode	git-lfs/git-lfs	-	336	2026-10-21
+github/gh-ost	draft	-	-	go	Keep rolled-back binlog transactions out of the ghost table	github/gh-ost	-	221	2026-10-17
+gitui-org/gitui#865	draft	-	-	rust	Mark moved lines in asyncgit diffs like git's zebra mode	gitui-org/gitui	https://github.com/gitui-org/gitui/issues/865	385	2026-10-14
+gkjohnson/three-mesh-bvh	accepted	-	-	javascript	Incremental BVH updates after index edits	gkjohnson/three-mesh-bvh	-	231	2026-10-16
+gkjohnson/three-mesh-bvh	draft	-	-	javascript	Spatial splits for MeshBVH with a global duplication budget	gkjohnson/three-mesh-bvh	-	555	2026-09-28
+gkjohnson/three-mesh-bvh	draft	-	-	javascript	Add spatial splits to SAH BVH builds	gkjohnson/three-mesh-bvh	-	376	2026-10-13
+gleam-lang/gleam	draft	-	-	rust	repo probe: gleam	gleam-lang/gleam	-	10	2026-10-15
+go-gitea/gitea	draft	-	-	-	Untitled problem draft	go-gitea/gitea	-	0	2026-10-29
+go-gitea/gitea	accepted	-	-	go	Contribution Heatmap: Year Selection, Visibility Filtering, and Rebuild	go-gitea/gitea	-	629	2026-08-11
+go-gitea/gitea#38093	accepted	-	-	go	Admin API for System-Wide OAuth2 Application Management	go-gitea/gitea	https://github.com/go-gitea/gitea/issues/38093	144	2026-07-03
+go-ldap/ldap	draft	-	-	go	Follow LDAP referrals across servers when chasing is enabled	go-ldap/ldap	-	458	2026-10-27
+go-python/gpython#231	draft	-	-	go	Evaluate f-strings through format() and __format__	go-python/gpython	https://github.com/go-python/gpython/issues/231	392	2026-10-27
+gobuffalo/buffalo	accepted	-	-	go	Negotiate response format from the Accept header in auto rendering and error responses	gobuffalo/buffalo	-	810	2026-08-26
+gobuffalo/buffalo#2242	accepted	-	-	go	Run a queue's background jobs one at a time and flush them on stop	gobuffalo/buffalo	https://github.com/gobuffalo/buffalo/issues/2242	778	2026-09-23
+goccy/go-yaml	accepted	-	-	go	Support filter selectors in YAML paths	goccy/go-yaml	-	191	2026-10-14
+goccy/go-yaml	draft	-	-	go	Filter selectors for YAMLPath	goccy/go-yaml	-	682	2026-06-05
+gomods/athens	draft	-	-	go	resumable, lease-coordinated, atomically repaired module cache eviction with skew-hardened policy	gomods/athens	-	214	2026-04-22
+gomods/athens	draft	-	-	go	resumable, lease-coordinated, atomically repaired module cache eviction with skew-hardened policy	gomods/athens	-	1143	2026-04-20
+google/go-containerregistry#1328	accepted	-	-	go	Omit unchanged entries when appending layers	google/go-containerregistry	https://github.com/google/go-containerregistry/issues/1328	807	2026-09-24
+google/go-jsonnet#338	accepted	-	-	go	Lazy Host Values for Jsonnet Inputs	google/go-jsonnet	https://github.com/google/go-jsonnet/issues/338	216	2026-07-31
+google/gvisor	accepted	-	-	go	Keep probing unreachable neighbors in netstack's neighbor table	google/gvisor	-	494	2026-08-28
+google/gvisor#4046	accepted	-	-	go	Defend an assigned IPv6 address when a neighbour claims it	google/gvisor	https://github.com/google/gvisor/issues/4046	818	2026-09-21
+google/gvisor#8346	draft	-	-	go	Source-filtered multicast memberships	google/gvisor	https://github.com/google/gvisor/issues/8346	397	2026-10-05
+google/gvisor#995	accepted	-	-	go	Negotiate congestion notification and back off in proportion to the marks	google/gvisor	https://github.com/google/gvisor/issues/995	950	2026-09-23
+google/mangle	draft	-	-	go	Support composing multiple transforms in a single rul	google/mangle	-	468	2026-08-13
+google/osv.dev#3398	accepted	-	-	go	Keep subtree-imported histories out of a repository's affected commit ranges	google/osv.dev	https://github.com/google/osv.dev/issues/3398	463	2026-09-18
+google/syzkaller	finalizing_review	-	-	go	Resize the target of a length field when hints mutate it	google/syzkaller	-	295	2026-10-26
+google/syzkaller#1221	draft	-	-	go	syzlang: pass small structs to syscalls by value	google/syzkaller	https://github.com/google/syzkaller/issues/1221	391	2026-09-09
+google/syzkaller#2721	accepted	-	-	go	Treat union options as alternatives when resolving syscall resource dependencies	google/syzkaller	https://github.com/google/syzkaller/issues/2721	374	2026-10-22
+google/syzkaller#322	accepted	-	-	go	Multiple inheritance for syzlang resources	google/syzkaller	https://github.com/google/syzkaller/issues/322	791	2026-09-18
+google/syzkaller#7207	accepted	-	-	go	Configurable fuzzer behaviour profiles for probabilities and thresholds	google/syzkaller	https://github.com/google/syzkaller/issues/7207	690	2026-08-23
+googleapis/google-cloud-python#15699	draft	-	-	python	Stream BigQuery result rows to Arrow consumers without pyarrow	googleapis/google-cloud-python	https://github.com/googleapis/google-cloud-python/issues/15699	342	2026-10-06
+googlecontainertools/skaffold	draft	-	-	go	[DEAD] Resolve Dockerfile dependencies and sync map only from the stages the build target executes	googlecontainertools/skaffold	-	511	2026-10-21
+gotd/td	finalizing_review	-	-	go	Start, accept and talk in Telegram secret chats with in-order seq_no delivery	gotd/td	-	240	2026-10-26
+gotify/server	accepted	-	-	go	Notification History with Soft Delete and Auto-Pruning	gotify/server	-	358	2026-08-07
+gotify/server	accepted	-	-	go	Application Tags for Message Views	gotify/server	-	205	2026-08-14
+gotify/server	accepted	-	-	go	Configurable retention period for messages	gotify/server	-	685	2026-08-05
+gotify/server#820	revision_requested	-	-	go	Shared Applications for Multiple Users	gotify/server	https://github.com/gotify/server/issues/820	263	2026-07-04
+gotify/server#919	accepted	-	-	go	Per-Application Message Rate Limits	gotify/server	https://github.com/gotify/server/issues/919	135	2026-06-25
+gpac/mp4box.js#257	draft	-	-	typescript	Defragment a loaded fragmented MP4 into a progressive file	gpac/mp4box.js	https://github.com/gpac/mp4box.js/issues/257	384	2026-10-19
+gpustack/gpustack	accepted	-	-	python	Split fixed-size parallel deployments across partial worker GPU sets	gpustack/gpustack	-	597	2026-09-16
+graphile/crystal	accepted	-	-	typescript	Compact and coordinate Grafast execution	graphile/crystal	-	132	2026-07-27
+graphql-go/graphql	draft	-	-	go	[DEAD] Let interfaces implement other interfaces	graphql-go/graphql	-	233	2026-10-24
+grpc-ecosystem/grpc-gateway	accepted	-	-	go	Reject unreachable and order-dependent HTTP bindings in protoc-gen-grpc-gateway	grpc-ecosystem/grpc-gateway	-	564	2026-09-26
+gtsteffaniak/filebrowser#549	draft	-	-	go	Serve files over SFTP	gtsteffaniak/filebrowser	https://github.com/gtsteffaniak/filebrowser/issues/549	994	2026-08-27
+hacs/integration	draft	-	-	python	Transactional HACS downloads with staged content and recovery of interrupted operations	hacs/integration	-	619	2026-09-20
+hacs/integration	draft	-	-	-	Untitled problem draft	hacs/integration	-	0	2026-08-31
+hajimehoshi/ebiten#3142	draft	-	-	go	Compile Go switch statements in Kage shaders	hajimehoshi/ebiten	https://github.com/hajimehoshi/ebiten/issues/3142	389	2026-10-05
+harbor-framework/harbor	accepted	-	-	python	Resource-aware trial scheduling with CPU, memory and GPU budgets	harbor-framework/harbor	-	495	2026-09-19
+harehare/mq	accepted	-	-	rust	Add first-class Markdown definition lists	harehare/mq	-	233	2026-08-17
+hatchet-dev/hatchet	draft	-	-	-	Untitled problem draft	hatchet-dev/hatchet	-	0	2026-10-02
+hatchet-dev/hatchet	draft	-	-	go	Transactionally Consistent Task Invocation Across Application Transactions	hatchet-dev/hatchet	-	191	2026-04-18
+hatchet-dev/hatchet	accepted	-	-	go	Pause rate limit keys until a timestamp	hatchet-dev/hatchet	-	569	2026-09-12
+hatchet-dev/hatchet	accepted	-	-	go	Task-controlled retry timing: delay schedules and retry-after failures	hatchet-dev/hatchet	-	448	2026-09-08
+hickory-dns/hickory-dns#2106	accepted	-	-	rust	Serve expired cache entries when upstream resolution fails (RFC 8767)	hickory-dns/hickory-dns	https://github.com/hickory-dns/hickory-dns/issues/2106	202	2026-10-25
+hickory-dns/hickory-dns#2603	draft	-	-	rust	Reuse authenticated NSEC proofs across DNS queries	hickory-dns/hickory-dns	https://github.com/hickory-dns/hickory-dns/issues/2603	193	2026-10-15
+hickory-dns/hickory-dns#706	accepted	-	-	rust	Generate NSEC and NSEC3 denial records at query time	hickory-dns/hickory-dns	https://github.com/hickory-dns/hickory-dns/issues/706	845	2026-09-25
+holistics/dbml	accepted	-	-	typescript	Add support for declaring database Views in DBML	holistics/dbml	-	351	2026-07-17
+holmesgpt/holmesgpt#526	accepted	-	-	python	Reversible anonymization of sensitive identifiers in model requests	holmesgpt/holmesgpt	https://github.com/HolmesGPT/holmesgpt/issues/526	712	2026-09-07
+holoviz/holoviews#5663	draft	-	-	python	[DEAD] Masked and expression selection on gridded data	holoviz/holoviews	https://github.com/holoviz/holoviews/issues/5663	201	2026-10-24
+hoppscotch/hoppscotch	accepted	-	-	typescript	Import GraphQL schema files as GraphQL collections	hoppscotch/hoppscotch	-	318	2026-10-24
+hoppscotch/hoppscotch	accepted	-	-	typescript	Named script artifacts for collection runs	hoppscotch/hoppscotch	-	289	2026-08-09
+howardhinnant/date#794	draft	-	-	cpp	Apply the zoneinfo footer rule after the last recorded transition	howardhinnant/date	https://github.com/HowardHinnant/date/issues/794	349	2026-10-20
+ibis-project/ibis#9422	draft	-	-	python	Execute subqueries in the Polars backend	ibis-project/ibis	https://github.com/ibis-project/ibis/issues/9422	253	2026-08-30
+import-js/eslint-plugin-import	accepted	-	-	javascript	Sort an import/order block completely in a single autofix pass	import-js/eslint-plugin-import	-	552	2026-09-27
+influxdata/telegraf#9911	draft	-	-	go	[archive] Decode server-defined OPC UA structures into fields	influxdata/telegraf	https://github.com/influxdata/telegraf/issues/9911	309	2026-10-24
+isomorphic-git/isomorphic-git#1229	draft	-	-	javascript	Describe a commit by its closest reachable tag	isomorphic-git/isomorphic-git	https://github.com/isomorphic-git/isomorphic-git/issues/1229	339	2026-10-25
+isomorphic-git/isomorphic-git#979	accepted	-	-	javascript	Attribute every line of a file to the commit that introduced it	isomorphic-git/isomorphic-git	https://github.com/isomorphic-git/isomorphic-git/issues/979	621	2026-09-25
+istio/istio	accepted	-	-	go	Compress Proxy Agent Metrics to Reduce Scrape Traffic	istio/istio	-	80	2026-01-14
+jazzband/django-auditlog#240	accepted	-	-	python	Write one net audit log entry per object for each run of changes inside a commit-aware batch	jazzband/django-auditlog	https://github.com/jazzband/django-auditlog/issues/240	787	2026-09-28
+jazzband/django-recurrence	draft	-	-	python	Support RFC 7529 RSCALE and SKIP in recurrence rules	jazzband/django-recurrence	-	771	2026-10-01
+jazzband/django-silk	accepted	-	-	python	Request-scoped SQL collection across spawned worker threads	jazzband/django-silk	-	829	2026-09-24
+jazzband/django-silk#169	draft	-	-	python	Request-scoped SQL collection across spawned worker threads	jazzband/django-silk	https://github.com/jazzband/django-silk/issues/169	630	2026-09-21
+jetify-com/devbox	accepted	-	-	go	Canonical environment fingerprint and a bounded per-project environment cache	jetify-com/devbox	-	633	2026-09-08
+joeferner/redis-commander	accepted	-	-	typescript	Per-session redis connections for the web CLI	joeferner/redis-commander	-	532	2026-08-03
+johnste/finicky	draft	-	-	go	[DEAD - Scope Gate drop] Configurable URL shortener patterns for link expansion	johnste/finicky	-	583	2026-08-27
+josephburnett/jd	draft	-	-	go	Merge three versions of a JSON document as a git merge driver	josephburnett/jd	-	830	2026-09-28
+josstorer/rwkv-runner#297	draft	-	-	python	Add a Candle inference backend selectable through the model strategy	josstorer/rwkv-runner	https://github.com/josStorer/RWKV-Runner/issues/297	461	2026-08-15
+jpillora/chisel#126	accepted	-	-	go	Keep tunnelled connections alive across a transport reconnect	jpillora/chisel	https://github.com/jpillora/chisel/issues/126	341	2026-09-24
+jpillora/chisel#492	accepted	-	-	go	Spread connections across remotes that share a listening address	jpillora/chisel	https://github.com/jpillora/chisel/issues/492	464	2026-09-10
+jsdoc/jsdoc#2038	draft	-	-	javascript	Document ES module exports under the names the module exports	jsdoc/jsdoc	https://github.com/jsdoc/jsdoc/issues/2038	409	2026-10-28
+h2non/jsonpath-ng#223	draft	-	-	python	RFC 9535 filter functions	jsonpath-ng/jsonpath-ng	 https://github.com/h2non/jsonpath-ng/issues/223	192	2026-10-29
+jspm/jspm	accepted	-	-	typescript	Allow mixed module providers per package	jspm/jspm	-	666	2026-07-12
+jspm/jspm	rejected	-	-	python	Checkout: download full package contents from an import map to local disk	jspm/jspm	-	469	2026-07-17
+jsx-eslint/eslint-plugin-react	draft	-	-	-	Untitled problem draft	jsx-eslint/eslint-plugin-react	-	0	2026-10-26
+jsx-eslint/eslint-plugin-react	draft	-	-	javascript	Report setState calls reachable while a class component renders	jsx-eslint/eslint-plugin-react	-	360	2026-10-30
+juanfont/headscale#2912	draft	-	-	go	Allocate node IPv4 addresses from policy ipPool ranges and set them through the device API	juanfont/headscale	https://github.com/juanfont/headscale/issues/2912	378	2026-10-05
+juicedata/juicefs#774	draft	-	-	go	Report EDEADLK when blocked file lock requests wait for each other	juicedata/juicefs	https://github.com/juicedata/juicefs/issues/774	287	2026-09-13
+kcp-dev/kcp	draft	-	-	go	Complete value constraint comparison in the structural schema compatibility checker	kcp-dev/kcp	-	845	2026-09-24
+kedacore/keda#8056	accepted	-	-	go	Advance ScaledObject fallback when a trigger cannot report the metrics it publishes	kedacore/keda	https://github.com/kedacore/keda/issues/8056	295	2026-09-08
+kenn-io/agentsview#1451	accepted	-	-	go	Serve PostgreSQL usage reads from a normalized facts store	kenn-io/agentsview	https://github.com/kenn-io/agentsview/issues/1451	742	2026-08-30
+keploy/keploy#3724	accepted	-	-	go	Record one exchange per outstanding request on a shared connection	keploy/keploy	https://github.com/keploy/keploy/issues/3724	761	2026-09-21
+keploy/keploy#4349	accepted	-	-	go	Pair array elements as a whole when response comparison ignores order	keploy/keploy	https://github.com/keploy/keploy/issues/4349	814	2026-08-31
+kinto/kinto	accepted	-	-	python	SQLite support for the storage, permission and cache backends	kinto/kinto	-	221	2026-07-29
+kivy/python-for-android#2937	accepted	-	-	python	Define and enforce version constraint semantics in requirements parsing	kivy/python-for-android	https://github.com/kivy/python-for-android/issues/2937	453	2026-08-27
+kkdai/youtube	accepted	-	-	go	Download time sections of fragmented MP4 streams with a rewritten index and a gapless timeline	kkdai/youtube	-	555	2026-10-01
+knative/eventing	draft	-	-	go	Narrow event lineage event types with Subscriptions API trigger filters	knative/eventing	-	458	2026-09-05
+ko-build/ko#314	accepted	-	-	go	Compile compatible ko builds in shared go build invocations	ko-build/ko	https://github.com/ko-build/ko/issues/314	246	2026-10-14
+kofrasa/mingo	draft	-	-	typescript	[DEAD] Honour the collation in every string comparison	kofrasa/mingo	-	182	2026-10-24
+koxudaxi/datamodel-code-generator	draft	-	-	python	Support attrs.define class generation from JSON Schema	koxudaxi/datamodel-code-generator	-	320	2026-06-10
+kozea/weasyprint	draft	-	-	python	Support the CSS aspect-ratio property in layout	kozea/weasyprint	-	494	2026-09-23
+kozea/weasyprint#1688	draft	-	-	python	SVG text along referenced paths	kozea/weasyprint	https://github.com/Kozea/WeasyPrint/issues/1688	517	2026-10-18
+kubernetes-sigs/descheduler#725	accepted	-	-	go	HighNodeUtilization: consolidate when every node is underutilized	kubernetes-sigs/descheduler	https://github.com/kubernetes-sigs/descheduler/issues/725	299	2026-08-27
+kubernetes-sigs/gateway-api#2206	accepted	-	-	go	Account for every declined test in the conformance report	kubernetes-sigs/gateway-api	https://github.com/kubernetes-sigs/gateway-api/issues/2206	560	2026-09-18
+kubernetes-sigs/kind#1839	accepted	-	-	go	Address kubeadm arguments by name in JSON 6902 patch paths	kubernetes-sigs/kind	https://github.com/kubernetes-sigs/kind/issues/1839	622	2026-09-14
+kubernetes-sigs/kro	accepted	-	-	go	Support Conditional Drift Exclusion with Wildcard Paths (`ignoreDrift`)	kubernetes-sigs/kro	-	578	2026-06-02
+kubernetes-sigs/kro	draft	-	-	go	Support per-field ownership exclusion in ResourceGraphDefinition templates	kubernetes-sigs/kro	-	500	2026-07-22
+kubernetes-sigs/kro	accepted	-	-	go	Cluster-wide conventions for generated CRDs and instance children	kubernetes-sigs/kro	-	633	2026-06-17
+kubernetes-sigs/kro	draft	-	-	go	Cluster-aware client provider for multicluster KRO	kubernetes-sigs/kro	-	746	2026-06-26
+kubernetes-sigs/kueue	draft	-	-	go	Configurable queue-ordering strategies for the Kueue priority-booster	kubernetes-sigs/kueue	-	677	2026-06-26
+kubernetes-sigs/kueue#10574	accepted	-	-	go	Selectable TAS placement policy with optimal domain packing	kubernetes-sigs/kueue	https://github.com/kubernetes-sigs/kueue/issues/10574	390	2026-08-19
+kubernetes-sigs/kustomize#5904	draft	-	-	go	Preserve list order across strategic merge and three way merges in kyaml	kubernetes-sigs/kustomize	https://github.com/kubernetes-sigs/kustomize/issues/5904	348	2026-09-03
+kubernetes-sigs/metrics-server#1623	draft	-	-	go	[DEAD - Scope Gate drop] Report local ephemeral storage usage in the Metrics API	kubernetes-sigs/metrics-server	https://github.com/kubernetes-sigs/metrics-server/issues/1623	487	2026-08-27
+kubernetes-sigs/metrics-server#1736	draft	-	-	go	Repeat failed Kubelet requests within a scrape	kubernetes-sigs/metrics-server	https://github.com/kubernetes-sigs/metrics-server/issues/1736	323	2026-08-29
+kubernetes/kubernetes	accepted	-	-	go	kubeadm: graduate the structured output API to v1	kubernetes/kubernetes	-	280	2026-08-17
+kubeshark/kubeshark	accepted	-	-	go	Redact credentials from MCP tool results	kubeshark/kubeshark	-	429	2026-09-07
+kubeshark/kubeshark	accepted	-	-	go	CLI device authorization grant sign-in for a gated Hub	kubeshark/kubeshark	-	411	2026-09-04
+kubevela/kubevela#6979	draft	-	-	go	Detect CRD schema drift and inconsistent feature gates at controller startup	kubevela/kubevela	https://github.com/kubevela/kubevela/issues/6979	948	2026-08-27
+kubevirt/kubevirt	accepted	-	-	go	VirtualMachinePool proactive updates must not restart instances for live-updatable template changes	kubevirt/kubevirt	-	712	2026-09-09
+kubevirt/kubevirt	draft	-	-	go	Serve exported volumes as qcow2 images built on the fly	kubevirt/kubevirt	-	277	2026-10-25
+lance-format/lance#1549	accepted	-	-	rust	Answer integer arithmetic filters exactly from a BTree scalar index	lance-format/lance	https://github.com/lance-format/lance/issues/1549	579	2026-09-25
+lance-format/lance#5224	accepted	-	-	rust	Rank scalar indexes when more than one covers a column	lance-format/lance	https://github.com/lance-format/lance/issues/5224	389	2026-09-15
+lark-parser/lark	draft	-	-	python	Compile combinatorial rule groups through helper rules under an expansion limit	lark-parser/lark	-	399	2026-10-01
+lark-parser/lark	draft	-	-	python	Counterexamples for LALR grammar conflicts	lark-parser/lark	-	341	2026-10-27
+lark-parser/lark#1449	draft	-	-	python	Counterexamples for LALR grammar conflicts	lark-parser/lark	https://github.com/lark-parser/lark/issues/1449	490	2026-09-23
+learningcircuit/local-deep-research#5084	draft	-	-	python	Share one bounded DNS resolver across URL validation, egress classification and pinning	learningcircuit/local-deep-research	https://github.com/LearningCircuit/local-deep-research/issues/5084	330	2026-10-29
+learningcircuit/local-deep-research#5388	draft	-	-	python	Compact a report's numeric citations so every marker resolves	learningcircuit/local-deep-research	https://github.com/LearningCircuit/local-deep-research/issues/5388	365	2026-09-10
+lebab/lebab#168	draft	-	-	javascript	Don't convert bindings that can be used before their declaration runs (let and class)	lebab/lebab	https://github.com/lebab/lebab/issues/168	262	2026-10-30
+libp2p/go-libp2p#3370	draft	-	-	go	[DEAD] Outbound connection limit with dial queueing in the swarm	libp2p/go-libp2p	https://github.com/libp2p/go-libp2p/issues/3370	350	2026-10-21
+lightning-ai/lightning-thunder	accepted	-	-	python	Correct throw, close, and delegation semantics for suspended frames in the Thunder interpreter	lightning-ai/lightning-thunder	-	912	2026-09-24
+lightninglabs/neutrino#315	draft	-	-	go	Recover header stores left torn or out of step by a crash	lightninglabs/neutrino	https://github.com/lightninglabs/neutrino/issues/315	383	2026-10-14
+lightningnetwork/lnd	draft	-	-	go	Batch sweeper inputs with similar deadlines	lightningnetwork/lnd	-	715	2026-08-26
+lightningnetwork/lnd	draft	-	-	-	Untitled problem draft	lightningnetwork/lnd	-	0	2026-08-25
+linebender/resvg#414	draft	-	-	rust	[DEAD] Apply filter, clip, mask and opacity on tspan and textPath	linebender/resvg	https://github.com/linebender/resvg/issues/414	176	2026-10-24
+linebender/resvg#737	draft	-	-	rust	[DEAD] Honour non-scaling strokes in resvg	linebender/resvg	https://github.com/linebender/resvg/issues/737	179	2026-10-24
+lingui/js-lingui#2189	accepted	-	-	typescript	Write plurals embedded in longer messages as gettext plural entries	lingui/js-lingui	https://github.com/lingui/js-lingui/issues/2189	849	2026-09-26
+linkedin/goavro#207	draft	-	-	go	Decode binary data written with a writer schema into a reader schema's shape	linkedin/goavro	https://github.com/linkedin/goavro/issues/207	382	2026-10-19
+linkerd/linkerd2#15614	accepted	-	-	rust	Serve HTTPRoute and GRPCRoute rules in Gateway API matching-precedence order from the policy controller	linkerd/linkerd2	https://github.com/linkerd/linkerd2/issues/15614	527	2026-09-09
+lit/lit	accepted	-	-	typescript	Keep analyzer module models in step with program updates across their whole dependency closure	lit/lit	-	363	2026-10-17
+litestar-org/litestar	draft	-	-	python	Content negotiation through registrable media type codecs	litestar-org/litestar	-	149	2026-07-23
+lithammer/fuzzysearch#59	draft	-	-	go	Return Original Byte Ranges for Fuzzy Matches	lithammer/fuzzysearch	https://github.com/lithammer/fuzzysearch/issues/59	434	2026-09-08
+lmcache/lmcache	accepted	-	-	python	Derive a causal replay plan from an adapter-level trace	lmcache/lmcache	-	833	2026-09-01
+lnreader/lnreader	draft	-	-	typescript	Import an EPUB into an existing local novel	lnreader/lnreader	-	364	2026-10-18
+lnreader/lnreader	draft	-	-	typescript	Keep failed downloads and library updates in the task queue for retry	lnreader/lnreader	-	252	2026-10-18
+loft-sh/vcluster#894	accepted	-	-	go	Sync satisfiable pod disruption budgets to the host cluster by resolving virtual workload scale	loft-sh/vcluster	https://github.com/loft-sh/vcluster/issues/894	580	2026-09-04
+loov/goda	draft	-	-	go	Widen goos package sets to every architecture and build tag	loov/goda	-	289	2026-10-30
+lukeautry/tsoa	draft	-	-	typescript	OpenAPI 3.1 Type Coverage for tsoa	lukeautry/tsoa	-	523	2026-06-30
+lycheeverse/lychee	draft	-	-	rust	Rewrite permanently redirected links in checked files	lycheeverse/lychee	-	387	2026-10-30
+lycheeverse/lychee#2154	accepted	-	-	rust	Follow declarative refreshes as soft redirects	lycheeverse/lychee	https://github.com/lycheeverse/lychee/issues/2154	265	2026-10-14
+m3db/m3#1810	accepted	-	-	go	Order-independent glob matching for metric filters	m3db/m3	https://github.com/m3db/m3/issues/1810	473	2026-09-10
+m4b/goblin	draft	-	-	rust	[DEAD] Report Mach-O imports bound through chained fixups	m4b/goblin	-	604	2026-10-21
+m87-labs/moondream#246	accepted	-	-	python	Add batch inference support to the model's generation methods	m87-labs/moondream	https://github.com/m87-labs/moondream/issues/246	490	2026-08-19
+maartengr/bertopic	draft	-	-	-	ABANDONED probe draft - do not use	maartengr/bertopic	-	0	2026-08-18
+maartengr/bertopic#2431	accepted	-	-	python	Combine topic metadata when clusters are merged in merge_models	maartengr/bertopic	https://github.com/MaartenGr/BERTopic/issues/2431	658	2026-08-31
+mage-ai/mage-ai#4704	draft	-	-	python	Per-block trigger rules for upstream block outcomes	mage-ai/mage-ai	https://github.com/mage-ai/mage-ai/issues/4704	956	2026-08-29
+mailru/easyjson	accepted	-	-	go	Streaming JSON decoding from an io.Reader	mailru/easyjson	-	599	2026-08-08
+mani-skill/maniskill#872	accepted	-	-	python	Opt-in fixed joint merging for loaded robot articulations	mani-skill/maniskill	https://github.com/mani-skill/ManiSkill/issues/872	582	2026-09-08
+marin-community/marin	draft	-	-	python	Derive reader pushdown predicates from Python filter callables in Zephyr	marin-community/marin	-	985	2026-09-07
+markdoc/markdoc#357	draft	-	-	typescript	Report source columns in node and validation error locations	markdoc/markdoc	https://github.com/markdoc/markdoc/issues/357	384	2026-10-20
+matrixorigin/matrixone#10182	accepted	-	-	go	Add regression, correlation and covariance aggregates over one mergeable bivariate state	matrixorigin/matrixone	https://github.com/matrixorigin/matrixone/issues/10182	654	2026-09-26
+meizhong986/whisperjav#230	accepted	-	-	python	Standalone subtitle merging module for combining transcription tracks	meizhong986/whisperjav	https://github.com/meizhong986/WhisperJAV/issues/230	556	2026-09-18
+mesonbuild/meson	draft	-	-	python	Compiler checks go stale when a header they read changes	mesonbuild/meson	-	226	2026-10-28
+mesonbuild/meson#15768	accepted	-	-	python	Parse TAP version 14 subtests	mesonbuild/meson	https://github.com/mesonbuild/meson/issues/15768	977	2026-09-01
+mierak/rmpc	accepted	-	-	rust	Highlight enhanced LRC lyrics word by word and show background vocals under their line	mierak/rmpc	-	258	2026-10-12
+mikefarah/yq	draft	-	-	go	[DEAD] Read and write CBOR as an input and output format	mikefarah/yq	-	593	2026-10-21
+mikefarah/yq	accepted	-	-	go	Keep printed YAML anchors valid and meaning what they meant	mikefarah/yq	-	560	2026-09-16
+mikefarah/yq#1983	accepted	-	-	go	XML: keep the order of interleaved child elements	mikefarah/yq	https://github.com/mikefarah/yq/issues/1983	426	2026-09-07
+milescranmer/pysr	accepted	-	-	python	Generate shareable diagnostic bug reports	milescranmer/pysr	-	622	2026-08-05
+miniflux/v2	draft	-	-	go	[DEAD] Read h-feed microformats pages as feeds	miniflux/v2	-	759	2026-10-21
+miraclx/freyr-js	draft	-	-	javascript	Machine-readable output for the freyr CLI	miraclx/freyr-js	-	542	2026-07-26
+mitogen-hq/mitogen#1436	draft	-	-	python	[DEAD] Serve PEP 420 namespace packages to child contexts	mitogen-hq/mitogen	https://github.com/mitogen-hq/mitogen/issues/1436	201	2026-10-24
+mjl-/mox	draft	-	-	go	[archive] IMAP URLAUTH: authorized message URLs with GENURLAUTH, URLFETCH and RESETKEY	mjl-/mox	-	272	2026-10-24
+mjl-/mox#446	draft	-	-	go	[DEAD] Stamp scheduled messages at release, not submission	mjl-/mox	https://github.com/mjl-/mox/issues/446	215	2026-10-24
+mjl-/mox#446	draft	-	-	go	[DEAD] Stamp scheduled messages at release, not submission	mjl-/mox	https://github.com/mjl-/mox/issues/446	226	2026-10-25
+ml-explore/mlx-lm#1007	draft	-	-	python	[DEAD] Constrain server generation to a JSON schema through response_format	ml-explore/mlx-lm	https://github.com/ml-explore/mlx-lm/issues/1007	521	2026-10-21
+moby/swarmkit#1151	accepted	-	-	go	Support logical operators and grouping in placement constraint expressions	moby/swarmkit	https://github.com/moby/swarmkit/issues/1151	730	2026-08-18
+modelengine-group/nexent	draft	-	-	python	Expand ZIP and TAR bundles and dragged folders during knowledge-base file upload	modelengine-group/nexent	-	963	2026-08-30
+modelscope/ms-swift	accepted	-	-	python	Deterministic weighted dataset blending for CPT / mid-training	modelscope/ms-swift	-	583	2026-09-01
+montrealcorpustools/montreal-forced-aligner#675	accepted	-	-	python	Preserve transcript word case in aligned output	montrealcorpustools/montreal-forced-aligner	https://github.com/MontrealCorpusTools/Montreal-Forced-Aligner/issues/675	170	2026-10-13
+moonrepo/moon#2034	draft	-	-	rust	Per-file tasks: parameterize a task over matched files	moonrepo/moon	https://github.com/moonrepo/moon/issues/2034	878	2026-08-25
+moonshotai/kimi-cli	accepted	-	-	python	Attach and detach MCP servers on a running session	moonshotai/kimi-cli	-	703	2026-09-07
+mosn/mosn	draft	-	-	go	Run Istio ADS over the incremental DeltaAggregatedResources stream	mosn/mosn	-	314	2026-10-24
+mostlygeek/llama-swap#1004	draft	-	-	go	Memory budget router with per-model footprints, pinning and a concurrency ceiling	mostlygeek/llama-swap	https://github.com/mostlygeek/llama-swap/issues/1004	295	2026-09-08
+moul/assh	draft	-	-	go	Placeholder draft (withdrawn)	moul/assh	-	13	2026-10-28
+mozilla/pdf.js	accepted	-	-	javascript	Evaluate FormCalc and JavaScript predicate steps in XFA SOM expressions	mozilla/pdf.js	-	242	2026-10-12
+mpmath/mpmath#419	finalizing_review	-	-	python	Real-arithmetic Schur form and eigenvalues for real matrices	mpmath/mpmath	https://github.com/mpmath/mpmath/issues/419	193	2026-10-26
+mpmath/mpmath#619	draft	-	-	python	Generalized eigenvalue problem: QZ decomposition, infinite eigenvalues and reordering	mpmath/mpmath	https://github.com/mpmath/mpmath/issues/619	567	2026-09-25
+mrexodia/ida-pro-mcp	draft	-	-	python	Debounced instance discovery with owner heartbeats and GUI session health	mrexodia/ida-pro-mcp	-	704	2026-09-13
+mrlesk/backlog.md#730	accepted	-	-	typescript	Add a release grouping dimension alongside milestones	mrlesk/backlog.md	https://github.com/MrLesk/Backlog.md/issues/730	597	2026-08-17
+mudler/localai	draft	-	-	go	Distributed router load shaping	mudler/localai	-	488	2026-08-06
+napari/napari#5601	accepted	-	-	python	Polygon faces for Surface layers	napari/napari	https://github.com/napari/napari/issues/5601	331	2026-10-14
+nasa-ammos/3dtilesrendererjs	accepted	-	-	javascript	Add level-of-detail based point size scaling for point cloud tiles	nasa-ammos/3dtilesrendererjs	-	697	2026-07-31
+nasa-ammos/3dtilesrendererjs#235	accepted	-	-	javascript	Bound tiles with S2 cells and let implicit subtree metadata override tile heights	nasa-ammos/3dtilesrendererjs	https://github.com/NASA-AMMOS/3DTilesRendererJS/issues/235	787	2026-09-24
+nats-io/nats.go	accepted	-	-	go	Seekable and offset reads for JetStream object store results	nats-io/nats.go	-	363	2026-09-10
+nats-io/nats.go	accepted	-	-	go	Cursor-based pagination for JetStream key value and object store listings	nats-io/nats.go	-	637	2026-08-25
+nats-io/nats.go#1508	draft	-	-	go	[DEAD] Seek and range-read an object store result across its chunks	nats-io/nats.go	https://github.com/nats-io/nats.go/issues/1508	682	2026-10-21
+nektos/act#6124	draft	-	-	go	Support concurrent step execution in workflows	nektos/act	https://github.com/nektos/act/issues/6124	178	2026-07-13
+nesquena/hermes-webui	draft	-	-	python	[DEAD] Durable idempotency keys and result replay for POST /api/chat/start	nesquena/hermes-webui	-	652	2026-10-21
+netbox-community/netbox	draft	-	-	python	Take the device type and its modules and calculate the total power draw	netbox-community/netbox	-	263	2026-10-17
+netsampler/goflow2	draft	-	-	go	[archive] Decode IPFIX structured data lists into records, mappings and re-encoded output	netsampler/goflow2	-	0	2026-10-22
+newsboat/newsboat	accepted	-	-	cpp	Render Markdown article content, and fit tables to the available width	newsboat/newsboat	-	632	2026-08-13
+nushell/nushell#18876	accepted	-	-	rust	Translate where conditions on lazy SQLite queries into SQL	nushell/nushell	https://github.com/nushell/nushell/issues/18876	754	2026-09-27
+nvlabs/sana	draft	-	-	python	LoRA adapter support for SANA-Streaming video-to-video inference	nvlabs/sana	-	978	2026-08-30
+oasdiff/oasdiff	draft	-	-	go	Apply the deprecation and sunset lifecycle to removed schema properties	oasdiff/oasdiff	-	366	2026-08-20
+ogen-go/ogen#1480	finalizing_review	-	-	go	Route nested oneOf sums by JSON kind and leaf properties	ogen-go/ogen	https://github.com/ogen-go/ogen/issues/1480	341	2026-10-25
+omry/omegaconf	accepted	-	-	python	Add OmegaConf.detach for extracting a subtree as a standalone config	omry/omegaconf	-	277	2026-08-07
+omry/omegaconf	draft	-	-	python	Add protected node slots	omry/omegaconf	-	267	2026-08-24
+open-circle/valibot	draft	-	-	typescript	Configuration Loader for Valibot	open-circle/valibot	-	276	2026-06-14
+open-feature/flagd	accepted	-	-	go	Convert ISO 8601 date-time strings to Unix seconds in targeting rules	open-feature/flagd	-	328	2026-10-12
+open-policy-agent/opa	draft	-	-	go	Abandoned probe draft (created by CLI repo-eligibility probe) - safe to delete	open-policy-agent/opa	-	0	2026-08-30
+open-policy-agent/opa-envoy-plugin	draft	-	-	go	Parked draft - unassigned	open-policy-agent/opa-envoy-plugin	-	0	2026-09-08
+open-telemetry/opentelemetry-ebpf-profiler#1069	draft	-	-	go	Recover frame pointer stack deltas for code without unwind tables	open-telemetry/opentelemetry-ebpf-profiler	https://github.com/open-telemetry/opentelemetry-ebpf-profiler/issues/1069	977	2026-09-14
+open-telemetry/opentelemetry-operator	draft	-	-	python	Add Load-Aware Hashing to the Target Allocator	open-telemetry/opentelemetry-operator	-	617	2026-08-12
+open-telemetry/opentelemetry-operator	draft	-	-	go	Add Load-Aware Hashing to the Target Allocator	open-telemetry/opentelemetry-operator	-	625	2026-04-13
+open-telemetry/opentelemetry-python	draft	-	-	python	Register and unregister observable callbacks at runtime	open-telemetry/opentelemetry-python	-	548	2026-09-29
+opencontainers/umoci#213	accepted	-	-	go	Flatten image layers into one archive and squash them into one layer	opencontainers/umoci	https://github.com/opencontainers/umoci/issues/213	597	2026-09-24
+opencost/opencost	draft	-	-	go	Account for shared GPU allocations from fractional device plugins	opencost/opencost	-	806	2026-09-12
+openfga/openfga#1753	draft	-	-	go	Validate authorization model entrypoints and cycles once per model	openfga/openfga	https://github.com/openfga/openfga/issues/1753	340	2026-10-26
+opengemini/opengemini#555	draft	-	-	go	Calendar month and year buckets in GROUP BY time	opengemini/opengemini	https://github.com/openGemini/openGemini/issues/555	286	2026-10-30
+openmls/openmls	accepted	-	-	rust	Choose among contradicting pending proposals when building a commit	openmls/openmls	-	639	2026-09-28
+openmoss/moss-tts-nano	accepted	-	-	python	Export subtitle/timestamp files alongside synthesized audio	openmoss/moss-tts-nano	-	662	2026-07-23
+openonion/connectonion	draft	-	-	python	Decide credential access from the files a command opens, not from the words it carries	openonion/connectonion	-	976	2026-09-21
+openrlhf/openrlhf#1210	draft	-	-	python	Sandboxed execution for multi-turn agent rollouts - LOCAL	openrlhf/openrlhf	https://github.com/OpenRLHF/OpenRLHF/issues/1210	973	2026-08-24
+openziti/ziti#4257	draft	-	-	go	Hold circuits through transient router disconnects and reconcile them on reconnect	openziti/ziti	https://github.com/openziti/ziti/issues/4257	385	2026-10-06
+openziti/zrok	draft	-	-	go	Hardened Conventional Path Overrides for Public and Dynamic Proxy Shares	openziti/zrok	-	574	2026-04-27
+openziti/zrok	draft	-	-	go	Hardened Conventional Path Overrides for Public and Dynamic Proxy Shares	openziti/zrok	-	540	2026-04-28
+ory/hydra#3877	accepted	-	-	go	Janitor retention rule for login and consent flows	ory/hydra	https://github.com/ory/hydra/issues/3877	600	2026-09-04
+ory/keto	accepted	-	-	go	OPL: full permission expressions inside traverse callbacks	ory/keto	-	502	2026-09-26
+ory/oathkeeper#176	draft	-	-	go	Sign forwarded requests with RFC 9421 HTTP Message Signatures	ory/oathkeeper	https://github.com/ory/oathkeeper/issues/176	344	2026-10-30
+osrg/gobgp	draft	-	-	go	[DEAD] Negotiate BGP roles and stop route leaks with the Only-to-Customer attribute	osrg/gobgp	-	564	2026-10-21
+ovh/cds	accepted	-	-	go	Fail the queued jobs no worker model can run and wait only on registrations that can decide them	ovh/cds	-	863	2026-09-27
+owncast/owncast	accepted	-	-	go	Add SRT as an inbound broadcast protocol alongside RTMP	owncast/owncast	-	982	2026-09-07
+owncast/owncast	accepted	-	-	go	Autolink fediverse mentions in outbound federated posts	owncast/owncast	-	982	2026-09-27
+owncast/owncast	accepted	-	-	go	Serve the chat websocket as IRC with per-message metadata tags	owncast/owncast	-	880	2026-09-18
+parca-dev/parca	draft	-	-	go	[DEAD] Filter-query DSL for Parca profiles	parca-dev/parca	-	494	2026-10-21
+pdfcpu/pdfcpu#1318	draft	-	-	go	[DEAD] Carry page labels through page selection, merge and blank page insertion	pdfcpu/pdfcpu	https://github.com/pdfcpu/pdfcpu/issues/1318	616	2026-10-21
+pdfminer/pdfminer.six	draft	-	-	-	Untitled problem draft	pdfminer/pdfminer.six	-	0	2026-09-28
+pdfminer/pdfminer.six#1072	draft	-	-	python	[DEAD] Decode Type0 text through embedded Encoding CMaps and key Unicode by character code	pdfminer/pdfminer.six	https://github.com/pdfminer/pdfminer.six/issues/1072	362	2026-10-21
+penrose/penrose	accepted	-	-	typescript	Support first-class named index sets	penrose/penrose	-	386	2026-08-10
+perkeep/perkeep	accepted	-	-	go	Corpus candidate sources for camliContent type searches (is:image)	perkeep/perkeep	-	868	2026-09-09
+petgraph/petgraph	draft	-	-	rust	Define a consistent behavioral contract for public algorithms that accept caller-supplied node ids	petgraph/petgraph	-	587	2026-04-20
+php/frankenphp#2386	accepted	-	-	go	Limit concurrent callbacks per key with a blocking and rejecting guard	php/frankenphp	https://github.com/php/frankenphp/issues/2386	600	2026-09-28
+php/frankenphp#2603	accepted	-	-	go	Declare application metrics in the Caddyfile and write to them from PHP	php/frankenphp	https://github.com/php/frankenphp/issues/2603	678	2026-08-27
+pimutils/khal#524	accepted	-	-	python	Split a recurring event at an instance into past and future series	pimutils/khal	https://github.com/pimutils/khal/issues/524	782	2026-09-27
+pjialin/py12306	draft	-	-	python	Escalating train quarantine registry for stale-availability order failures	pjialin/py12306	-	951	2026-08-31
+podman-container-tools/buildah#5393	draft	-	-	go	Merge CycloneDX SBOMs by package URL and carry over the second document's dependencies	podman-container-tools/buildah	https://github.com/podman-container-tools/buildah/issues/5393	338	2026-10-29
+pomerium/pomerium#749	accepted	-	-	go	Trusted client certificates from a forwarded-client-cert header	pomerium/pomerium	https://github.com/pomerium/pomerium/issues/749	717	2026-09-10
+projectdiscovery/httpx	rejected	-	-	go	Comprehensive security.txt Discovery, Validation, and Classification	projectdiscovery/httpx	-	173	2026-07-04
+projectdiscovery/katana	accepted	-	-	go	Advanced URL Structure Filtering with DSL Integration	projectdiscovery/katana	-	136	2026-01-20
+projectdiscovery/katana	rejected	-	-	go	Advanced URL Structure Filtering with DSL Integration	projectdiscovery/katana	-	136	2026-01-19
+projectdiscovery/katana	accepted	-	-	go	Multi-Root Scope Tracking with Path-Based Boundaries	projectdiscovery/katana	-	155	2026-04-28
+projectdiscovery/nuclei	accepted	-	-	go	Hierarchical Configuration for Nuclei CLI	projectdiscovery/nuclei	-	130	2026-01-22
+projectdiscovery/nuclei	rejected	-	-	go	Hierarchical Configuration for Nuclei CLI	projectdiscovery/nuclei	-	130	2026-01-21
+proptest-rs/proptest	draft	-	-	rust	Support anchors and word boundaries in regex string strategies	proptest-rs/proptest	-	373	2026-10-14
+protomaps/go-pmtiles#105	draft	-	-	go	Merge overlapping raster archives by painting later inputs on top	protomaps/go-pmtiles	https://github.com/protomaps/go-pmtiles/issues/105	369	2026-10-14
+proullon/ramsql#12	draft	-	-	go	Outer joins in SELECT: LEFT, RIGHT and FULL JOIN with NULL padding	proullon/ramsql	https://github.com/proullon/ramsql/issues/12	379	2026-10-19
+proullon/ramsql#7	accepted	-	-	go	GROUP BY is a syntax error	proullon/ramsql	https://github.com/proullon/ramsql/issues/7	232	2026-10-24
+prowler-cloud/prowler#7114	draft	-	-	python	[DEAD] Decide a request against the control policies along an account's organization path	prowler-cloud/prowler	https://github.com/prowler-cloud/prowler/issues/7114	655	2026-10-21
+prql/prql#4487	accepted	-	-	rust	Drop unused left joins onto relations that are unique on the join columns	prql/prql	https://github.com/PRQL/prql/issues/4487	642	2026-09-24
+pwndbg/pwndbg	accepted	-	-	python	Decode a glibc tcache from raw memory instead of trusting the first heap chunk	pwndbg/pwndbg	-	685	2026-09-08
+pwndbg/pwndbg#4191	accepted	-	-	python	Shorten C++ standard library symbol names reversibly with a simplify command	pwndbg/pwndbg	https://github.com/pwndbg/pwndbg/issues/4191	388	2026-10-03
+pydantic/logfire	draft	-	-	python	WebAssembly-safe Logfire import and offline bootstrap	pydantic/logfire	-	413	2026-05-26
+pydantic/pydantic-settings	accepted	-	-	python	CLI Help Should Show All Discriminator Literal Choices for Discriminated Unions	pydantic/pydantic-settings	-	51	2026-01-22
+pyinfra-dev/pyinfra#468	accepted	-	-	python	Configurable merging of nested data in the inventory data hierarchy	pyinfra-dev/pyinfra	https://github.com/pyinfra-dev/pyinfra/issues/468	614	2026-09-02
+pyomo/pyomo#2944	draft	-	-	python	[DEAD] Max and min of variable expressions throughout Pyomo	pyomo/pyomo	https://github.com/Pyomo/pyomo/issues/2944	206	2026-10-24
+python-attrs/attrs	draft	-	-	python	Descriptor fields for attrs classes	python-attrs/attrs	-	985	2026-08-29
+python-hyper/h2	draft	-	-	python	Gracefully Drain HTTP/2 Connections After GOAWAY	python-hyper/h2	-	132	2026-08-20
+python-hyper/h2#1181	draft	-	-	python	Drain open streams after a NO_ERROR GOAWAY instead of closing the connection	python-hyper/h2	https://github.com/python-hyper/h2/issues/1181	524	2026-09-25
+python/mypy#14310	draft	-	-	python	Condition-aware possibly-undefined analysis for guarded uses	python/mypy	https://github.com/python/mypy/issues/14310	973	2026-09-26
+q00/ouroboros#1802	draft	-	-	python	Reclaim managed worktrees of finished runs at MCP server startup	q00/ouroboros	https://github.com/Q00/ouroboros/issues/1802	378	2026-10-05
+qax-os/excelize	draft	-	-	go	Support the LET formula function and keep LET names intact through workbook edits	qax-os/excelize	-	596	2026-09-29
+qax-os/excelize#129	accepted	-	-	go	Sort a worksheet cell range by key columns	qax-os/excelize	https://github.com/qax-os/excelize/issues/129	483	2026-09-26
+qdm12/gluetun#1856	accepted	-	-	go	Ignore health check failures while the VPN interface still carries traffic	qdm12/gluetun	https://github.com/qdm12/gluetun/issues/1856	788	2026-09-09
+quic-go/quic-go	draft	-	-	go	Resume a connection's congestion window from an earlier connection's measurements	quic-go/quic-go	-	484	2026-09-24
+quic-go/quic-go	draft	-	-	go	Adapt the acknowledgement cadence to the congestion window and round-trip time	quic-go/quic-go	-	606	2026-09-14
+quic-go/quic-go	draft	-	-	-	Untitled problem draft	quic-go/quic-go	-	0	2026-09-14
+quic-go/quic-go#5757	accepted	-	-	go	Undo the congestion window cut when the loss that caused it was not real	quic-go/quic-go	https://github.com/quic-go/quic-go/issues/5757	625	2026-09-27
+quint-co/quint	draft	-	-	rust	Minimize invariant violation traces found by quint run	quint-co/quint	-	404	2026-10-20
+radius-project/radius	draft	-	-	go	Typed operator expressions and fail-fast errors for direct-module recipe parameters	radius-project/radius	-	309	2026-10-20
+ray-project/kuberay#5211	accepted	-	-	go	RayJob BlockingRecreate retry strategy and execution-attempt metadata	ray-project/kuberay	https://github.com/ray-project/kuberay/issues/5211	891	2026-09-24
+react-hook-form/resolvers	accepted	-	-	typescript	Cross-Field Validation Errors Missing Field References	react-hook-form/resolvers	-	241	2026-08-06
+regclient/regclient#966	draft	-	-	go	[DEAD] Flatten image layers into one layer above an optional kept base	regclient/regclient	https://github.com/regclient/regclient/issues/966	519	2026-10-21
+requests-cache/requests-cache	draft	-	-	python	Preserve Cache Isolation Across Stateful Redirect Chains	requests-cache/requests-cache	-	384	2026-10-09
+restic/restic	draft	-	-	go	Directory-only filter patterns with a trailing slash	restic/restic	-	214	2026-10-30
+restic/restic#2226	accepted	-	-	go	backup: import a tar archive from stdin as a file tree	restic/restic	https://github.com/restic/restic/issues/2226	589	2026-09-24
+rfjakob/gocryptfs	accepted	-	-	go	Offline name and path tooling for `gocryptfs-xray`	rfjakob/gocryptfs	-	569	2026-06-06
+rhettbull/osxphotos#622	accepted	-	-	python	Scope album, keyword, person and label template fields to what the query matched	rhettbull/osxphotos	https://github.com/RhetTbull/osxphotos/issues/622	307	2026-10-19
+rhysd/actionlint	accepted	-	-	go	Strict type check for the `github.event` payload	rhysd/actionlint	-	697	2026-08-06
+rilldata/rill#5430	accepted	-	-	go	Support filtering and searching list-typed metrics view dimensions without unnest	rilldata/rill	https://github.com/rilldata/rill/issues/5430	754	2026-09-20
+rlinf/rlinf	rejected	-	-	python	Support training and evaluation on the RLBench manipulation benchmark	rlinf/rlinf	-	379	2026-07-15
+robertkrimen/otto#515	draft	-	-	go	[DEAD - Scope Gate drop] Add block-scoped let and const declarations with a persistent script-level environment	robertkrimen/otto	https://github.com/robertkrimen/otto/issues/515	384	2026-10-19
+robotframework/robotframework#4068	draft	-	-	python	Return plain-text result messages and add html_message	robotframework/robotframework	https://github.com/robotframework/robotframework/issues/4068	144	2026-10-19
+robotframework/robotframework#4068	draft	-	-	python	Return plain-text result messages and add html_message	robotframework/robotframework	https://github.com/robotframework/robotframework/issues/4068	144	2026-10-20
+runatlantis/atlantis	draft	-	-	go	Optional MCP Server for Atlantis	runatlantis/atlantis	-	288	2026-06-30
+rustic-rs/rustic#1876	draft	-	-	rust	[DEAD] Back up the entries of an uncompressed tar as a snapshot tree	rustic-rs/rustic	https://github.com/rustic-rs/rustic/issues/1876	384	2026-10-21
+rustls/rustls	draft	-	-	rust	Request a client certificate on an established TLS 1.3 connection	rustls/rustls	-	383	2026-10-16
+salsa-rs/salsa	accepted	-	-	rust	Preserve Tracked Values Across Cancelled Query Retries	salsa-rs/salsa	-	126	2026-08-03
+salsa-rs/salsa	draft	-	-	rust	Iterate a query cycle when any member declares fixpoint recovery	salsa-rs/salsa	-	199	2026-09-20
+salsa-rs/salsa	accepted	-	-	rust	Backdating for queries that participate in a fixpoint cycle	salsa-rs/salsa	-	349	2026-08-17
+salsa-rs/salsa	draft	-	-	python	Add graceful cancellation for native awaitables and subprocesses	salsa-rs/salsa	-	384	2026-08-14
+saltstack/salt	draft	-	-	python	Minion resumes in-flight jobs after unclean shutdown, capped by a retry budget	saltstack/salt	-	457	2026-08-31
+sbdchd/squawk	accepted	-	-	rust	Report data statements that run while the transaction holds a blocking table lock	sbdchd/squawk	-	219	2026-10-20
+sbdchd/squawk#1136	draft	-	-	rust	[DEAD] Flag foreign key actions that write NULL into columns that are NOT NULL at the end of a migration	sbdchd/squawk	https://github.com/sbdchd/squawk/issues/1136	608	2026-10-21
+schemathesis/schemathesis	accepted	-	-	python	Method Mismatch in CLI Output	schemathesis/schemathesis	-	94	2025-12-16
+scons/scons	draft	-	-	python	Forced-include headers as dependencies of C and C++ objects	scons/scons	-	217	2026-10-29
+scons/scons	draft	-	-	python	[DEAD] Expand macros like a C preprocessor when scanning #if conditions	scons/scons	-	525	2026-10-21
+scons/scons#1581	draft	-	-	python	[DEAD] Let --implicit-cache notice moved search paths and shadowing files	scons/scons	https://github.com/SCons/scons/issues/1581	217	2026-10-24
+scons/scons#1581	draft	-	-	python	[DEAD] Let --implicit-cache notice moved search paths and shadowing files	scons/scons	https://github.com/SCons/scons/issues/1581	210	2026-10-24
+scverse/anndata#1118	draft	-	-	python	Keep every modification made through an AnnData view copy-on-write	scverse/anndata	https://github.com/scverse/anndata/issues/1118	417	2026-09-28
+seaql/sea-orm#2358	accepted	-	-	rust	Generate a reverse relation for every foreign key, with unique names	seaql/sea-orm	https://github.com/SeaQL/sea-orm/issues/2358	922	2026-09-24
+sharkdp/numbat#347	draft	-	-	rust	[DEAD] Anonymous functions that capture their surroundings	sharkdp/numbat	https://github.com/sharkdp/numbat/issues/347	211	2026-10-24
+siliconcompiler/siliconcompiler	accepted	-	-	python	Apply ordered source patches to collected filesets	siliconcompiler/siliconcompiler	-	383	2026-08-22
+siliconcompiler/siliconcompiler#2784	accepted	-	-	python	Hand a task only the manifest keys its driver declared	siliconcompiler/siliconcompiler	https://github.com/siliconcompiler/siliconcompiler/issues/2784	357	2026-09-20
+simonw/datasette#916	draft	-	-	python	Reverse pagination for the table API	simonw/datasette	https://github.com/simonw/datasette/issues/916	351	2026-08-30
+sktime/pytorch-forecasting	accepted	-	-	python	Truncated backpropagation through time for recurrent forecasters	sktime/pytorch-forecasting	-	415	2026-08-12
+smacke/ffsubsync#14	accepted	-	-	python	Snap synchronized subtitle timings to video keyframes	smacke/ffsubsync	https://github.com/smacke/ffsubsync/issues/14	983	2026-08-24
+smallstep/certificates	draft	-	-	go	Constrain issued certificate validity to the certificate authority's own issuance window	smallstep/certificates	-	477	2026-09-10
+smoltcp-rs/smoltcp#241	draft	-	-	rust	IPv6 neighbor reachability and probe scheduling	smoltcp-rs/smoltcp	https://github.com/smoltcp-rs/smoltcp/issues/241	176	2026-10-15
+smoltcp-rs/smoltcp#241	draft	-	-	rust	Detect unreachable neighbors with RFC 4861 states for ARP and NDP	smoltcp-rs/smoltcp	https://github.com/smoltcp-rs/smoltcp/issues/241	192	2026-10-16
+smoltcp-rs/smoltcp#594	draft	-	-	rust	Let applications purge stuck transmit-queue packets and bound how long they wait for neighbor discovery	smoltcp-rs/smoltcp	https://github.com/smoltcp-rs/smoltcp/issues/594	432	2026-10-29
+smoltcp-rs/smoltcp#594	draft	-	-	rust	Keep UDP, ICMP and raw sockets sending while a queued packet waits for its neighbor	smoltcp-rs/smoltcp	https://github.com/smoltcp-rs/smoltcp/issues/594	259	2026-10-16
+snakemake/snakemake	draft	-	-	python	Resolve jobs that list the same output file after ruleorder selection	snakemake/snakemake	-	624	2026-09-28
+snakemake/snakemake#1896	accepted	-	-	python	Cap how many files of a temporary output are held at once	snakemake/snakemake	https://github.com/snakemake/snakemake/issues/1896	692	2026-09-26
+snap-stanford/biomni	accepted	-	-	python	Add multi-root, resource-limited execution isolation to the A1 agent's code-execution tools	snap-stanford/biomni	-	811	2026-08-09
+sooperset/mcp-atlassian	accepted	-	-	python	Read Jira and Confluence write-tool bodies from files	sooperset/mcp-atlassian	-	932	2026-08-29
+souzatharsis/podcastfy#130	accepted	-	-	python	Support conversations with more than two speakers	souzatharsis/podcastfy	https://github.com/souzatharsis/podcastfy/issues/130	839	2026-08-18
+sparkjsdev/spark	draft	-	-	rust	build-lod should be able to output a 3D Tiles tileset that contains tiles with KHR_gaussian_splatting GLBs.	sparkjsdev/spark	-	279	2026-10-14
+sparkjsdev/spark	accepted	-	-	rust	allow build-lod to write out a bundled sog file using the --sog flag	sparkjsdev/spark	-	237	2026-10-14
+speechbrain/speechbrain#2301	accepted	-	-	python	Batch the transducer beam search and make it respect utterance lengths	speechbrain/speechbrain	https://github.com/speechbrain/speechbrain/issues/2301	599	2026-09-12
+speedyapply/jobspy	accepted	-	-	python	Add an async scraping API with concurrency limits and failure isolation.	speedyapply/jobspy	-	216	2026-08-03
+spesmilo/electrum	draft	-	-	python	abandoned probe draft - do not use	spesmilo/electrum	-	0	2026-09-10
+spesmilo/electrum#6167	draft	-	-	python	Fee bumping that accounts for unconfirmed parents	spesmilo/electrum	https://github.com/spesmilo/electrum/issues/6167	533	2026-09-11
+spf13/afero	draft	-	-	go	Symbolic links in MemMapFs	spf13/afero	-	262	2026-09-08
+spf13/cast	accepted	-	-	go	Dynamic Casting and Generic Slice/Map Converters	spf13/cast	-	582	2026-07-13
+spf13/cast	accepted	-	-	go	Give cast a matchable error contract	spf13/cast	-	493	2026-08-24
+sql-formatter-org/sql-formatter	draft	-	-	typescript	Add Apache Flink SQL dialect support	sql-formatter-org/sql-formatter	-	458	2026-06-30
+sqlc-dev/sqlc	draft	-	-	go	[DEAD] Merged join columns for USING and NATURAL joins	sqlc-dev/sqlc	-	443	2026-10-21
+sqlc-dev/sqlc	draft	-	-	go	eligibility probe sqlc-dev_sqlc	sqlc-dev/sqlc	-	0	2026-09-09
+sqlfluff/sqlfluff	draft	-	-	python	Report outer joins whose null-extended rows a later filter always discards	sqlfluff/sqlfluff	-	600	2026-10-04
+stablyai/orca	draft	-	-	typescript	Add a local Agent Customizations inventory - LOCAL	stablyai/orca	-	986	2026-08-24
+stacklok/toolhive#6134	accepted	-	-	go	Reconcile tool filtering and per-tool rate limits with mutating-webhook rewrites	stacklok/toolhive	https://github.com/stacklok/toolhive/issues/6134	610	2026-08-26
+stackstorm/st2#5829	accepted	-	-	python	Generate orquesta rehearsal test cases from a recorded workflow execution	stackstorm/st2	https://github.com/StackStorm/st2/issues/5829	582	2026-08-31
+stakater/reloader	draft	-	-	go	Collect a workload's configuration changes into a single rollout	stakater/reloader	-	291	2026-09-08
+stellar/go-stellar-sdk	accepted	-	-	go	Stream the differences between two checkpoints from CheckpointChangeReader	stellar/go-stellar-sdk	-	585	2026-09-28
+stephenafamo/bob	draft	-	-	go	PostgreSQL Optimizer Hint Support	stephenafamo/bob	-	504	2026-07-02
+stoplightio/prism	draft	-	-	typescript	Produce an API coverage report while proxying	stoplightio/prism	-	738	2026-07-21
+strawberry-graphql/strawberry#3343	draft	-	-	python	Request-time schema visibility filters	strawberry-graphql/strawberry	https://github.com/strawberry-graphql/strawberry/issues/3343	500	2026-09-25
+style-dictionary/style-dictionary	draft	-	-	javascript	Support DTCG JSON Pointer references ($ref)	style-dictionary/style-dictionary	-	244	2026-10-29
+stylelint/stylelint	draft	-	-	javascript	Add `media-feature-range-context-notation` rule	stylelint/stylelint	-	312	2026-09-21
+supabase/pg_graphql	draft	-	-	rust	Validate executable GraphQL documents before execution	supabase/pg_graphql	-	240	2026-07-27
+supabase/supabase-py	accepted	-	-	python	Resource Embedding Support for Write Operations in PostgREST-py	supabase/supabase-py	-	88	2026-01-04
+superfly/litefs#178	draft	-	-	go	Operator expressions for config variable expansion	superfly/litefs	https://github.com/superfly/litefs/issues/178	518	2026-09-08
+superplanehq/superplane	draft	-	-	go	Organization-Aware Worker Admission	superplanehq/superplane	-	300	2026-09-10
+surgedm/surge	accepted	-	-	go	Add configurable keymap presets with custom preset files and CLI/env overrides	surgedm/surge	-	753	2026-07-28
+surgedm/surge	accepted	-	-	go	Native multi-URL segmented download with sequential merge	surgedm/surge	-	344	2026-07-02
+surgedm/surge	accepted	-	-	go	Connect (gRPC/JSON) API for the Download Service	surgedm/surge	-	640	2026-06-27
+surgedm/surge#509	draft	-	-	go	CLI ability to manage settings	surgedm/surge	https://github.com/SurgeDM/Surge/issues/509	584	2026-06-28
+sveltia/sveltia-cms	accepted	-	-	javascript	Compare an unpublished entry with its published version field by field	sveltia/sveltia-cms	-	346	2026-10-21
+sveltia/sveltia-cms	accepted	-	-	javascript	Enable Multiple Image Support in Rich Text Editor	sveltia/sveltia-cms	-	113	2026-01-13
+swe-bench/swe-bench	draft	-	-	python	Harden the evaluation harness's grading pipeline against tampered test output and mid-run test file modification	swe-bench/swe-bench	-	655	2026-08-12
+tafia/quick-xml	accepted	-	-	rust	Stream the text content of an element through std::io::Read	tafia/quick-xml	-	867	2026-09-26
+tamasfe/taplo#605	accepted	-	-	rust	Add filesystem-aware URI-reference language features	tamasfe/taplo	https://github.com/tamasfe/taplo/issues/605	301	2026-08-27
+tamasfe/taplo#851	draft	-	-	rust	[DEAD] Alphabetize TOML table sections without disturbing array elements	tamasfe/taplo	https://github.com/tamasfe/taplo/issues/851	693	2026-10-21
+tempoxyz/tempo#1159	draft	-	-	rust	Reject repeated DKG dealer logs within a block's ancestry	tempoxyz/tempo	https://github.com/tempoxyz/tempo/issues/1159	273	2026-10-29
+textx/textx	draft	-	-	python	[DEAD] Add support for indentation-sensitive languages	textx/textx	-	191	2026-10-21
+the-pr-agent/pr-agent	accepted	-	-	python	Per-directory .pr_agent.toml merging for monorepos	the-pr-agent/pr-agent	-	956	2026-09-29
+theupdateframework/python-tuf#1082	accepted	-	-	python	Resolve TAP 3 multi-role delegations by the earliest agreeing member	theupdateframework/python-tuf	https://github.com/theupdateframework/python-tuf/issues/1082	277	2026-10-22
+thu-ml/tianshou#486	accepted	-	-	python	Sequence-aware recurrent training for A2C, PPO and NPG	thu-ml/tianshou	https://github.com/thu-ml/tianshou/issues/486	223	2026-10-19
+tidwall/gjson	accepted	-	-	go	Combine multiple conditions in a gjson array query	tidwall/gjson	-	399	2026-09-10
+tikv/pd	draft	-	-	go	Weight-aware hot region scheduling	tikv/pd	-	443	2026-10-18
+tikv/pd	draft	-	-	go	Region range aggregation with current-root publication	tikv/pd	-	107	2026-10-30
+tomschimansky/customtkinter	accepted	-	-	python	Keyboard focus traversal with tab order for CustomTkinter widgets	tomschimansky/customtkinter	-	845	2026-09-26
+traefik/yaegi#1704	draft	-	-	go	[DEAD] Complete generic type parameter inference and enable the standard library slices API	traefik/yaegi	https://github.com/traefik/yaegi/issues/1704	602	2026-10-21
+transloadit/uppy	draft	-	-	typescript	Support S3 additional checksums in @uppy/aws-s3 and Companion	transloadit/uppy	-	279	2026-10-15
+travisjeffery/jocko#87	accepted	-	-	go	Keep raft logs and stable state in the commit log instead of bolt	travisjeffery/jocko	https://github.com/travisjeffery/jocko/issues/87	598	2026-10-01
+treeverse/dvc	accepted	-	-	python	Predict what each stage of a reproduction would do in a dry run	treeverse/dvc	-	181	2026-10-14
+trekhleb/javascript-algorithms	draft	-	-	-	Resumable Deterministic Path Enumeration for Directed Graphs	trekhleb/javascript-algorithms	-	298	2026-09-26
+tudelft-cns-atm/bluesky#501	accepted	-	-	python	Fly racetrack holding patterns over waypoints	tudelft-cns-atm/bluesky	https://github.com/TUDelft-CNS-ATM/bluesky/issues/501	324	2026-10-19
+twin/gatus	accepted	-	-	go	Group endpoint availability by calendar period	twin/gatus	-	872	2026-09-08
+typeorm/typeorm#12699	finalizing_review	-	-	typescript	Load relations with a single JSON-aggregating statement on PostgreSQL	typeorm/typeorm	https://github.com/typeorm/typeorm/issues/12699	317	2026-10-26
+typescript-eslint/typescript-eslint#4300	accepted	-	-	typescript	Add a no-unsafe-callback rule for any-typed values reaching typed callback parameters	typescript-eslint/typescript-eslint	https://github.com/typescript-eslint/typescript-eslint/issues/4300	983	2026-09-28
+typescripttolua/typescripttolua	draft	-	-	typescript	[DEAD] Generator return() and throw(), and for...of closing	typescripttolua/typescripttolua	-	193	2026-10-24
+typestack/class-validator	accepted	-	-	typescript	Conditional Custom Validation with Selective Validator Ignoring	typestack/class-validator	-	245	2025-12-21
+typestack/class-validator	accepted	-	-	typescript	Group Validation Intersection Mode	typestack/class-validator	-	79	2025-12-20
+u-root/u-root#1226	draft	-	-	go	[DEAD] Apply device tree overlays to a parsed flattened device tree	u-root/u-root	https://github.com/u-root/u-root/issues/1226	483	2026-10-21
+uber-go/nilaway	accepted	-	-	go	Evaluate nested and negated short-circuit guards outside conditionals	uber-go/nilaway	-	825	2026-09-27
+uniswap-python/uniswap-python	draft	-	-	python	Find the optimal trade route across Uniswap v2 and v3 pools	uniswap-python/uniswap-python	-	299	2026-07-27
+unjs/jiti	draft	-	-	typescript	TypeScript Paths Support for Jiti	unjs/jiti	-	106	2025-12-19
+untrivial-ai/agent-orchestrator#4861	draft	-	-	go	Hold queued chat work when a turn does not complete	untrivial-ai/agent-orchestrator	https://github.com/Untrivial-ai/agent-orchestrator/issues/4861	918	2026-09-12
+updatecli/updatecli	accepted	-	-	go	Woodpecker CI Autodiscovery Support	updatecli/updatecli	-	137	2026-04-21
+urllib3/urllib3	draft	-	-	python	Resume interrupted response bodies with conditional range requests	urllib3/urllib3	-	275	2026-10-25
+urllib3/urllib3#3488	draft	-	-	python	Answer proxy Digest and Basic authentication challenges in ProxyManager	urllib3/urllib3	https://github.com/urllib3/urllib3/issues/3488	545	2026-09-26
+usekaneo/kaneo	draft	-	-	typescript	Implement Custom Fields Configuration	usekaneo/kaneo	-	508	2026-08-04
+vale-cli/vale	draft	-	-	go	Lint Markdoc documents, including prose in tags and tag attributes	vale-cli/vale	-	227	2026-10-25
+vale-cli/vale	accepted	-	-	go	Report configuration entries that a word boundary can never match	vale-cli/vale	-	793	2026-09-02
+version-fox/vfox	draft	-	-	go	Support Namespaced Plugin Configuration	version-fox/vfox	-	365	2026-09-02
+version-fox/vfox	accepted	-	-	go	Expose typed plugin-scoped configuration to Lua hooks	version-fox/vfox	-	253	2026-08-21
+versity/versitygw	draft	-	-	go	Verify SigV4a (ECDSA P-256) signatures on every S3 and IAM authentication path	versity/versitygw	-	349	2026-10-27
+visactor/vtable	accepted	-	-	typescript	Support asynchronous custom functions in vtable-sheet formulas	visactor/vtable	-	580	2026-08-13
+vishvananda/netlink#622	accepted	-	-	go	tc: add extended match (ematch) expression encoding	vishvananda/netlink	https://github.com/vishvananda/netlink/issues/622	479	2026-09-16
+visjs/vis-network	draft	-	-	javascript	Group-based node clustering layout for vis-network	visjs/vis-network	-	545	2026-07-17
+vitali87/code-graph-rag#2842	draft	-	-	python	Link Python method calls on conditionally reassigned locals to every class that can reach them	vitali87/code-graph-rag	https://github.com/vitali87/code-graph-rag/issues/2842	382	2026-10-05
+vitessio/vitess	draft	-	-	go	Split ALTER TABLE diffs into changes that apply one at a time	vitessio/vitess	-	280	2026-10-28
+vitessio/vitess#9928	draft	-	-	go	Cross-shard GROUP_CONCAT with ORDER BY, DISTINCT and SEPARATOR in vtgate	vitessio/vitess	https://github.com/vitessio/vitess/issues/9928	385	2026-09-24
+vllm-project/aibrix	accepted	-	-	go	Support drain-aware RoleSet rollout and scale-in	vllm-project/aibrix	-	482	2026-07-12
+vllm-project/llm-compressor	accepted	-	-	python	Native intra-calibration resume in the sequential calibration pipeline	vllm-project/llm-compressor	-	461	2026-08-02
+vllm-project/vllm-omn	draft	-	-	python	unused empty draft - created by an accidental probe, safe to discard	vllm-project/vllm-omn	-	0	2026-08-30
+vmagamedov/grpclib	draft	-	-	python	[archive] Retry client calls from a gRPC service config retry policy	vmagamedov/grpclib	-	317	2026-10-22
+volcano-sh/volcano#5889	draft	-	-	go	Priority-aware bin packing for the Volcano scheduler's binpack plugin	volcano-sh/volcano	https://github.com/volcano-sh/volcano/issues/5889	497	2026-08-27
+volcengine/minecontext	accepted	-	-	typescript	Manual Screenshot Shortcut and Adaptive Context Capture	volcengine/minecontext	-	600	2026-08-13
+vouch/vouch-proxy	accepted	-	-	go	Subdomain-Specific Whitelists for Vouch Proxy	vouch/vouch-proxy	-	154	2026-06-27
+vouch/vouch-proxy	draft	-	-	go	Invalid node identifiers: consistent handling	vouch/vouch-proxy	-	581	2026-06-16
+vuejs/eslint-plugin-vue#1172	accepted	-	-	typescript	Report computed getters that depend on non-reactive component state	vuejs/eslint-plugin-vue	https://github.com/vuejs/eslint-plugin-vue/issues/1172	963	2026-09-26
+wandb/wandb#9549	accepted	-	-	go	Wildcard metric definitions with specificity precedence and chained step metrics	wandb/wandb	https://github.com/wandb/wandb/issues/9549	987	2026-09-15
+web-infra-dev/modern.js	draft	-	-	typescript	Apollo Client SSR with Loader-Dependent Queries in Modern.js	web-infra-dev/modern.js	-	134	2026-04-09
+wgsl-analyzer/wgsl-analyzer	accepted	-	-	rust	Alias analysis for pointer arguments at WGSL function calls	wgsl-analyzer/wgsl-analyzer	-	574	2026-09-27
+wgsl-analyzer/wgsl-analyzer	accepted	-	-	rust	Report WGSL memory and struct nesting limits as diagnostics	wgsl-analyzer/wgsl-analyzer	-	348	2026-10-20
+wgsl-analyzer/wgsl-analyzer#1369	draft	-	-	rust	[DEAD] Report derivative builtins reachable from vertex and compute entry points	wgsl-analyzer/wgsl-analyzer	https://github.com/wgsl-analyzer/wgsl-analyzer/issues/1369	212	2026-10-24
+yamlresume/yamlresume#167	accepted	-	-	typescript	Add a Typst layout engine to YAMLResume	yamlresume/yamlresume	https://github.com/yamlresume/yamlresume/issues/167	662	2026-08-16
+yusufkaraaslan/skill_seekers	draft	-	-	-	Untitled problem draft	yusufkaraaslan/skill_seekers	-	0	2026-09-08
+yusufkaraaslan/skill_seekers	draft	-	-	python	[droppped] Replay tracked skill mutations onto a regenerated document	yusufkaraaslan/skill_seekers	-	269	2026-10-24
+yusufkaraaslan/skill_seekers#329	draft	-	-	python	Re-apply recorded SKILL.md edits when a skill is rebuilt	yusufkaraaslan/skill_seekers	https://github.com/yusufkaraaslan/skill_seekers/issues/329	285	2026-10-15
+zalando/skipper	accepted	-	-	go	Warn about racing routes in the routing table	zalando/skipper	-	326	2026-10-26
+zulip/zulip	draft	-	-	python	Hide direct message conversations from the left sidebar	zulip/zulip	-	234	2026-08-15
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-09-27
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-09-26
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-09-23
+-	draft	-	-	typescript	-	-	-	0	2026-09-28
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-09-28
+-	draft	-	-	go	-	-	-	0	2026-09-28
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-09-26
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-09-28
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-10-02
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-09-27
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-09-28
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-09-28
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-10-03
+-	draft	-	-	-	for checking rough draft	-	-	0	2026-10-28
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-09-21
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-06-16
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-10-30
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-09-15
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-10-04
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-08-20
+-	draft	-	-	go	Server Preferred Address Migration	-	-	0	2026-08-28
+-	draft	-	-	go	[archive]	-	-	0	2026-10-24
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-08-27
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-08-20
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-07-01
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-08-28
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-08-27
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-08-16
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-08-22
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-08-24
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-09-07
+-	draft	-	-	-	-	-	-	0	2026-08-14
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-08-26
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-09-05
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-08-28
+-	draft	-	-	go	-	-	-	0	2026-08-20
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-07-02
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-08-30
+-	draft	-	-	go	Abandoned probe draft (created by CLI repo-eligibility probe) - safe to delete	-	-	0	2026-08-30
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-07-02
+-	draft	-	-	-	Untitled problem draft	-	-	0	2026-07-29
+-	draft	-	-	go	probe	-	-	0	2026-08-26
+-	draft	-	-	-	probe2	-	-	0	2026-08-26

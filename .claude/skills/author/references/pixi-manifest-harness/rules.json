@@ -1,0 +1,15 @@
+{
+ "an extra that nothing names goes when emptied": [["python/extras/none/other/last", "lacks", "\ntest ="], ["python/groups/none/other/last", "lacks", "\ntest ="]],
+ "an extra that something names stays": [["python/extras/key/other/last", "ok"], ["python/groups/env/other/last", "ok"]],
+ "a feature that nothing names goes when emptied": [["entry/env/none/last/table", "lacks", "[feature.b"], ["entry/env/none/last/whole", "lacks", "b ="]],
+ "a feature that the key names stays when emptied": [["entry/task/key/last/table", "ok"], ["entry/dep/unused/last/root", "ok"], ["entry/env/key/last/root", "ok"]],
+ "the same after two edits": [["twice/dep/used", "ok"], ["twice/task/unused", "ok"]],
+ "the same with a platform given twice": [["platform/used", "ok"], ["platform/unused", "ok"]],
+ "a name twice in the key is an error": [["load/twice in the key", "is", "NOLOAD"]],
+ "comments inside the key's list stay": [["list/key/one", "has", "# tail"], ["list/keyinline/last", "has", "# why x"]],
+ "comments inside an environment's list stay": [["list/plain/last", "has", "# why x"]],
+ "the same when the list is emptied": [["list/table/one/sg", "has", "# tail"]],
+ "environment left with only no-default-feature loads": [["env/inline/one/nodef", "ok"], ["env/table/one/nodef", "ok"]],
+ "environment left with only empty tables loads": [["env/inline/one/tasks0", "ok"], ["env/table/one/target0", "ok"]],
+ "a group that another one includes stays": [["python/groups/none/included/last", "ok"], ["python/extras/none/included/last", "ok"]]
+}

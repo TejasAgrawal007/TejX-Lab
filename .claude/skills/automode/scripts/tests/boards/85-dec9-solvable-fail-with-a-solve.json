@@ -1,0 +1,98 @@
+{
+ "_note": "2026-12-09 board with an Orion solve while the server reads solvable=fail: a real disagreement, not folded.",
+ "_expect": "BOARD_HOLD",
+ "_expectPlan": "",
+ "runs": [],
+ "version": 1,
+ "criteria": {
+  "olympusV2": true,
+  "olympusV2Pools": {
+   "nova": {
+    "codename": "Nova",
+    "working": 0,
+    "passes": 0,
+    "passRate": null,
+    "running": 0,
+    "measured": 0,
+    "avgSequenceLength": null,
+    "minSequenceLength": null,
+    "passesMeasured": 0,
+    "avgPassSequenceLength": null,
+    "minPassSequenceLength": null
+   },
+   "orion": {
+    "codename": "Orion",
+    "working": 4,
+    "passes": 1,
+    "passRate": 0.25,
+    "running": 0,
+    "measured": 4,
+    "avgSequenceLength": 260000,
+    "minSequenceLength": 260000,
+    "passesMeasured": 1,
+    "avgPassSequenceLength": 300000,
+    "minPassSequenceLength": 300000
+   },
+   "vega": {
+    "codename": "Vega",
+    "working": 0,
+    "passes": 0,
+    "passRate": null,
+    "running": 0,
+    "measured": 0,
+    "avgSequenceLength": null,
+    "minSequenceLength": null,
+    "passesMeasured": 0,
+    "avgPassSequenceLength": null,
+    "minPassSequenceLength": null
+   }
+  },
+  "criteria": [
+   {
+    "id": "fair",
+    "label": "Fair task",
+    "status": "pass",
+    "description": "No agent run flagged the task as unfair or broken"
+   },
+   {
+    "id": "solvable",
+    "label": "Solvable",
+    "status": "fail",
+    "description": "Orion or Vega solves it in at least one run",
+    "detail": "Orion 0/4, Vega 0/0 solved"
+   },
+   {
+    "id": "codenameCoverage",
+    "label": "Rollouts on Orion",
+    "status": "pass",
+    "description": "At least 4 runs must complete on Orion",
+    "detail": "Orion 4/4",
+    "submitOnly": true
+   },
+   {
+    "id": "orionPassRate",
+    "label": "Orion rarely solves it",
+    "status": "pass",
+    "description": "Orion solves it in at most 25% of runs",
+    "submitOnly": true
+   },
+   {
+    "id": "passSequenceLength",
+    "label": "Long Orion runs",
+    "status": "pass",
+    "description": "Every Orion solve must be 256K tokens of sequence length. If there are no Orion solves, the shortest Orion run must be 256K"
+   },
+   {
+    "id": "noCheating",
+    "label": "No cheating",
+    "status": "pass"
+   },
+   {
+    "id": "noEnvBlocker",
+    "label": "No environment blockers",
+    "status": "pass"
+   }
+  ]
+ },
+ "_expectKind": "rows-differ"
+}

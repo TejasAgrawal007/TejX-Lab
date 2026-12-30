@@ -1,0 +1,159 @@
+# veins.txt — curated niche repositories whose cores are algorithmic: protocol state
+# machines, parsers and formats, query engines, schedulers, solvers, static analysis.
+# repo-draw.sh -c N samples N of these (seeded) beside the random star-band draws, after
+# subtracting disallowed-repos.txt, hunted-repos.txt and your seen.txt. The 2026-09-25 niche run drew its
+# winner (sqlalchemy/alembic#146) and both backups (python-hyper/h2#1181, osrg/gobgp#3244)
+# from this list, not from the random draws. Star bands here run 500-9000; big repos are
+# deliberately absent. One owner/repo per line; # comments ignored. This file ships with the
+# skill and is replaced by every new download: do not edit it. A vein you already hunted needs no
+# removal: hunted-repos.txt and your seen.txt subtract it.
+
+# Go — protocols, transports, networking
+twmb/franz-go
+xtaci/smux
+pion/ice
+pion/dtls
+pion/sctp
+pion/interceptor
+pion/turn
+libp2p/go-libp2p-pubsub
+libp2p/go-libp2p-kad-dht
+lni/dragonboat
+AdguardTeam/dnsproxy
+caddyserver/certmagic
+yl2chen/cidranger
+osrg/gobgp
+cloudflare/circl
+go-gost/gost
+
+# Go — parsers, formats, query and expression languages
+itchyny/gojq
+yuin/goldmark
+pelletier/go-toml
+goccy/go-yaml
+santhosh-tekuri/jsonschema
+RoaringBitmap/roaring
+klauspost/compress
+google/cel-go
+google/go-jsonnet
+google/starlark-go
+mvdan/sh
+tdewolff/minify
+Masterminds/semver
+dlclark/regexp2
+ohler55/ojg
+parquet-go/parquet-go
+jhump/protoreflect
+emicklei/proto
+bufbuild/protovalidate-go
+
+# Go — storage engines, indexes, caches, scheduling
+dolthub/go-mysql-server
+nutsdb/nutsdb
+tidwall/buntdb
+tidwall/btree
+dgraph-io/ristretto
+grafana/dskit
+go-co-op/gocron
+paulmach/orb
+
+# Python — protocols (sans-IO state machines)
+python-hyper/h2
+python-hyper/h11
+python-hyper/wsproto
+aiortc/aioquic
+aiortc/aiortc
+
+# Python — parsers, grammars, formats, query languages
+lark-parser/lark
+pyparsing/pyparsing
+pypa/packaging
+python-poetry/poetry-core
+seperman/deepdiff
+jmespath/jmespath.py
+mahmoud/glom
+python-jsonschema/jsonschema
+executablebooks/markdown-it-py
+lepture/mistune
+Python-Markdown/markdown
+facelessuser/soupsieve
+Kozea/tinycss2
+fonttools/fonttools
+mozman/ezdxf
+mikedh/trimesh
+collective/icalendar
+sqlfluff/sqlfluff
+kayak/pypika
+
+# Python — static analysis, type checking, code transforms
+PyCQA/pyflakes
+nedbat/coveragepy
+PyCQA/isort
+davidhalter/jedi
+davidhalter/parso
+Instagram/LibCST
+beartype/beartype
+agronholm/typeguard
+
+# Python — build systems, schedulers, resolvers, migrations, state machines
+pydoit/doit
+snakemake/snakemake
+SCons/scons
+mesonbuild/meson
+conan-io/conan
+jazzband/pip-tools
+sqlalchemy/alembic
+agronholm/apscheduler
+pytransitions/transitions
+python-statemachine/python-statemachine
+grantjenks/python-sortedcontainers
+tkem/cachetools
+python-trio/trio
+agronholm/anyio
+
+# Python — numerics, optimisation, probabilistic models
+online-ml/river
+hmmlearn/hmmlearn
+hgrecco/pint
+pyomo/pyomo
+coin-or/pulp
+pgmpy/pgmpy
+
+# Proven ground: repositories that already hold accepted problems (2026-10-14; a different subsystem
+# is a safe second pick; the lists still subtract what was already hunted). 500-20,000 stars.
+mierak/rmpc
+open-feature/flagd
+eclipse-langium/langium
+wgsl-analyzer/wgsl-analyzer
+django-components/django-components
+stellar/go-stellar-sdk
+qax-os/excelize
+grpc-ecosystem/grpc-gateway
+lingui/js-lingui
+tafia/quick-xml
+hickory-dns/hickory-dns
+prql/prql
+lance-format/lance
+egraphs-good/egg
+seaql/sea-orm
+buildpacks/pack
+google/osv.dev
+vishvananda/netlink
+bottlepy/bottle
+nats-io/nats.go
+perkeep/perkeep
+distribution/distribution
+kedacore/keda
+twin/gatus
+kubeshark/kubeshark
+jetify-com/devbox
+gotify/server
+projectdiscovery/katana
+cel-expr/cel-go
+google/go-jsonnet
+corazawaf/coraza
+salsa-rs/salsa
+apache/dubbo-go
+fonttools/fonttools
+isomorphic-git/isomorphic-git
+

@@ -1,0 +1,7 @@
+{
+ "error": "Server Error",
+ "_expect": "BOARD_HOLD",
+ "_name": "an error payload is not a board",
+ "_expectPlan": "",
+ "_expectKind": "no-pools"
+}
